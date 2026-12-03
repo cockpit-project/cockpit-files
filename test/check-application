@@ -3684,7 +3684,7 @@ class TestFiles(testlib.MachineCase):
 
         # normal filename
         create_symlink(test_filename)
-        b.wait_val("#target-name", test_filename)
+        b.wait_text("#target-name", test_filename)
         b.wait_val("#symlink-input", f"link to {test_filename}")
         b.set_checked("#absolute", val=True)
         b.assert_pixels(".file-symlink-modal", "create-link-dialog")
@@ -3727,10 +3727,11 @@ class TestFiles(testlib.MachineCase):
 
         # Relative
         create_symlink(test_filename)
-        b.wait_val("#target-name", test_filename)
+        b.wait_text("#target-name", test_filename)
         b.set_input_text("#symlink-input", "relative")
         self.assertTrue(b.get_checked("#relative"))
-        b.click(".pf-m-primary")
+        b.focus("#symlink-input")
+        b.key("Enter")
         b.wait_not_present(".pf-v6-c-modal-box")
         assert_link("/home/admin/relative",
                     test_filename,
@@ -3769,7 +3770,7 @@ class TestFiles(testlib.MachineCase):
 
         # directory
         create_symlink(test_directory)
-        b.wait_val("#target-name", test_directory)
+        b.wait_text("#target-name", test_directory)
         b.wait_val("#symlink-input", f"link to {test_directory}")
         b.set_checked("#absolute", val=True)
         b.click(".pf-m-primary")
@@ -3780,7 +3781,7 @@ class TestFiles(testlib.MachineCase):
 
         # symlinking to /opt/ errors out and does not create /opt/bar
         create_symlink(test_directory)
-        b.wait_val("#target-name", test_directory)
+        b.wait_text("#target-name", test_directory)
         b.set_input_text("#symlink-input", "/opt/")
         b.click(".pf-m-primary")
         self.wait_modal_inline_alert("ln: failed to create symbolic link '/opt/': File exists")

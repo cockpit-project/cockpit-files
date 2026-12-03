@@ -155,12 +155,8 @@ const CreateLinkModal = ({ dialogResult, path, selected } : {
                       return false;
                   }}
                 >
-                    <FormGroup fieldId="target-name" label={_("Target")}>
-                        <TextInput
-                          value={selected.name}
-                          readOnlyVariant="plain"
-                          id="target-name"
-                        />
+                    <FormGroup label={_("Target")} hasNoPaddingTop>
+                        <span id="target-name">{selected.name}</span>
                     </FormGroup>
                     <FormGroup fieldId="symlink-input" label={_("Symlink name")}>
                         <TextInput
