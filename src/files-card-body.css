@@ -186,6 +186,10 @@
         inline-size: 100%;
         margin: 0;
 
+        tbody {
+            user-select: none;
+        }
+
         th, td {
             padding: var(--pf-t--global--spacer--sm);
             border-block-start: none;
