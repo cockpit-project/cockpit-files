@@ -150,7 +150,7 @@ $(TARFILE): $(DIST_TEST) $(SPEC) packaging/arch/PKGBUILD packaging/debian/change
 		packaging/arch/PKGBUILD packaging/debian/changelog packaging/debian/copyright dist/
 
 $(NODE_CACHE): $(NODE_MODULES_TEST)
-	XZ_OPT=$${XZ_OPT--e} tools/node-archive --check-arch-independent --xz > '$@.tmp' && mv '$@.tmp' '$@'
+	XZ_OPT=$${XZ_OPT--e} tools/node-archive --check-arch-independent --xz -o '$@'
 
 node-cache: $(NODE_CACHE)
 
