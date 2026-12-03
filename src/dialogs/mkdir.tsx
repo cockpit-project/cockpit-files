@@ -75,6 +75,7 @@ const CreateDirectoryModal = ({ currentPath, dialogResult } : {
           position="top"
           isOpen
           onClose={() => dialogResult.resolve()}
+          elementToFocus="#create-directory-input"
           variant={ModalVariant.small}
         >
             <ModalHeader title={_("Create directory")} />
@@ -102,7 +103,7 @@ const CreateDirectoryModal = ({ currentPath, dialogResult } : {
                                   setErrorMessage(undefined);
                                   setName(val);
                               }}
-                              id="create-directory-input" autoFocus // eslint-disable-line jsx-a11y/no-autofocus
+                              id="create-directory-input"
                             />
                             <FormHelper fieldId="create-directory-input" helperTextInvalid={nameError} />
                         </FormGroup>

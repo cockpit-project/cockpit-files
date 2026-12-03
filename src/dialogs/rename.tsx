@@ -96,6 +96,7 @@ const RenameItemModal = ({ dialogResult, path, selected } : {
           variant={ModalVariant.small}
           isOpen
           onClose={() => dialogResult.resolve()}
+          elementToFocus="#rename-item-input"
         >
             <ModalHeader
               title={fmt_to_fragments(_("Rename $0?"), <b className="ct-heading-font-weight">{selected.name}</b>)}
@@ -121,7 +122,6 @@ const RenameItemModal = ({ dialogResult, path, selected } : {
                     >
                         <FormGroup fieldId="rename-item-input" label={label}>
                             <TextInput
-                              autoFocus // eslint-disable-line jsx-a11y/no-autofocus
                               value={name}
                               onChange={(_, val) => {
                                   setNameError(checkFilename(val, cwdInfo?.entries || {}, selected));
