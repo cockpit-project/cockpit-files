@@ -1963,6 +1963,7 @@ class TestFiles(testlib.MachineCase):
         b.mouse("[data-item='file2']", "click", shiftKey=True, synthetic=True)
         b.wait_visible("[data-item='file1'].row-selected")
         b.wait_visible("[data-item='file2'].row-selected")
+        self.assertEqual(b.eval_js("window.getSelection().toString()"), "")
         b.wait_not_present("[data-item='file3'].row-selected")
 
         # Shift-clicking above the anchor selects backwards
