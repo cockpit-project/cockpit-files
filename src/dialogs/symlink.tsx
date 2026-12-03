@@ -137,6 +137,7 @@ const CreateLinkModal = ({ dialogResult, path, selected } : {
           isOpen
           className="file-symlink-modal"
           onClose={() => dialogResult.resolve()}
+          elementToFocus="#symlink-input"
         >
             {modalHeader}
             <ModalBody>
@@ -171,7 +172,7 @@ const CreateLinkModal = ({ dialogResult, path, selected } : {
                               setErrorMessage(undefined);
                               setSymlinkName(val);
                           }}
-                          id="symlink-input" autoFocus // eslint-disable-line jsx-a11y/no-autofocus
+                          id="symlink-input"
                         />
                         <FormHelper fieldId="symlink-input" helperTextInvalid={symlinkError} />
                     </FormGroup>

@@ -144,6 +144,7 @@ const CreateFileModal = ({ dialogResult, path } : {
           position="top"
           isOpen
           onClose={() => dialogResult.resolve(null)}
+          elementToFocus="#file-name"
           variant={ModalVariant.large}
           className="file-create-modal"
           onEscapePress={handleEscape}
@@ -164,7 +165,6 @@ const CreateFileModal = ({ dialogResult, path } : {
                           fieldId="file-name"
                         >
                             <TextInput
-                              autoFocus // eslint-disable-line jsx-a11y/no-autofocus
                               id="file-name"
                               isRequired
                               value={filename}
