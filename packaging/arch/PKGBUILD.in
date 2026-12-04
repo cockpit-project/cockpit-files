@@ -5,7 +5,7 @@ pkgdesc='A filesystem browser for Cockpit'
 arch=('any')
 url='https://github.com/cockpit-project/cockpit-files'
 license=(LGPL-2.1-or-later)
-depends=("cockpit>=318")
+depends=(cockpit)
 makedepends=(nodejs esbuild)
 source=("SOURCE" "NODE_CACHE")
 sha256sums=('SKIP' 'SKIP')
