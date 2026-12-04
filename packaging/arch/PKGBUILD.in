@@ -6,13 +6,22 @@ arch=('any')
 url='https://github.com/cockpit-project/cockpit-files'
 license=(LGPL-2.1-or-later)
 depends=("cockpit>=318")
+makedepends=(nodejs esbuild)
 source=("SOURCE" "NODE_CACHE")
 sha256sums=('SKIP' 'SKIP')
 
-package() {
+prepare() {
   cd $pkgname
   ln -sf ../node_modules
   rm -rf dist runtime-npm-modules.txt metafile.json
+}
+
+build() {
+  cd $pkgname
   NODE_ENV=production NODE_PATH=/usr/lib/node_modules ./build.js
+}
+
+package() {
+  cd $pkgname
   make DESTDIR="$pkgdir" install PREFIX=/usr
 }
