@@ -180,7 +180,7 @@ rpm: $(TARFILE) $(NODE_CACHE) $(SPEC)
 ifeq ("$(TEST_SCENARIO)","ws-container")
 VM_INSTALL = --upload $(TARFILE):/var/tmp/ --script $(CURDIR)/test/vm-ws.install
 else
-VM_INSTALL = --upload $(NODE_CACHE):/var/tmp/ --build $(TARFILE) --script $(CURDIR)/test/vm.install
+VM_INSTALL = --build '$(TARFILE) $(NODE_CACHE)' --script $(CURDIR)/test/vm.install
 endif
 
 # build a VM with locally built distro pkgs installed
