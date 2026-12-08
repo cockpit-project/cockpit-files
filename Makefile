@@ -7,6 +7,7 @@ TEST_OS = fedora-45
 endif
 export TEST_OS
 TARFILE=$(RPM_NAME)-$(VERSION).tar.xz
+ESBUILD_CACHE=$(RPM_NAME)-esbuild-$(VERSION).tar.xz
 NODE_CACHE=$(RPM_NAME)-node-$(VERSION).tar.xz
 SPEC=$(RPM_NAME).spec
 PREFIX ?= /usr/local
@@ -134,7 +135,7 @@ devel-uninstall:
 print-version:
 	@echo "$(VERSION)"
 
-dist: $(TARFILE) $(NODE_CACHE)
+dist: $(TARFILE) $(NODE_CACHE) $(ESBUILD_CACHE)
 	@ls -1 $(TARFILE)
 
 # when building a distribution tarball, call bundler with a 'production' environment
@@ -153,6 +154,12 @@ $(NODE_CACHE): $(NODE_MODULES_TEST)
 	XZ_OPT=$${XZ_OPT--e} tools/node-archive --check-arch-independent --xz -o '$@'
 
 node-cache: $(NODE_CACHE)
+
+ESBUILD_PACKAGES = esbuild esbuild-wasm @esbuild/linux-x64
+$(ESBUILD_CACHE): $(NODE_MODULES_TEST)
+	XZ_OPT=$${XZ_OPT--e} tools/node-archive --xz -o '$@' $(ESBUILD_PACKAGES)
+
+esbuild-cache: $(ESBUILD_CACHE)
 
 # convenience target for developers
 srpm: $(TARFILE) $(NODE_CACHE) $(SPEC)
@@ -180,13 +187,13 @@ rpm: $(TARFILE) $(NODE_CACHE) $(SPEC)
 ifeq ("$(TEST_SCENARIO)","ws-container")
 VM_INSTALL = --upload $(TARFILE):/var/tmp/ --script $(CURDIR)/test/vm-ws.install
 else
-VM_INSTALL = --build '$(TARFILE) $(NODE_CACHE)' --script $(CURDIR)/test/vm.install
+VM_INSTALL = --build '$(TARFILE) $(NODE_CACHE) $(ESBUILD_CACHE)' --script $(CURDIR)/test/vm.install
 endif
 
 # build a VM with locally built distro pkgs installed
 # disable networking, VM images have mock/pbuilder with the common build dependencies pre-installed
 $(VM_IMAGE): export XZ_OPT=-0
-$(VM_IMAGE): $(TARFILE) $(NODE_CACHE) packaging/arch/PKGBUILD bots test/vm.install test/vm-ws.install
+$(VM_IMAGE): $(TARFILE) $(NODE_CACHE) $(ESBUILD_CACHE) packaging/arch/PKGBUILD bots test/vm.install test/vm-ws.install
 	bots/image-customize --no-network --fresh $(VM_CUSTOMIZE_FLAGS) $(VM_INSTALL) $(TEST_OS)
 
 # convenience target for the above
