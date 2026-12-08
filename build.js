@@ -6,6 +6,7 @@ import { createRequire } from 'node:module';
 import os from 'node:os';
 import path from 'node:path';
 import process from 'node:process';
+import url from 'node:url';
 
 import { sassPlugin } from 'esbuild-sass-plugin';
 
@@ -15,7 +16,7 @@ import { cleanPlugin } from './pkg/lib/esbuild-cleanup-plugin.js';
 import { cockpitCompressPlugin } from './pkg/lib/esbuild-compress-plugin.js';
 import { filetype_plugin } from './src/filetype-plugin.js';
 
-const srcdir = import.meta.dirname;
+const srcdir = import.meta.dirname || path.dirname(url.fileURLToPath(import.meta.url));
 const useWasm = os.arch() !== 'x64';
 
 const esbuild = await (async () => {
