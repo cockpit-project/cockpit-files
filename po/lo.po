@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-22 10:16+0000\n"
+"POT-Creation-Date: 2026-12-07 12:04+0000\n"
 "PO-Revision-Date: 2026-05-07 03:59+0000\n"
 "Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://translate.fedoraproject.org/projects/cockpit/"
@@ -30,63 +30,63 @@ msgstr ""
 msgid "Cockpit Files"
 msgstr "Cockpit Files"
 
-#: src/files-card-body.tsx:506
+#: src/files-card-body.tsx:550
 msgid "No matching results"
 msgstr "ບໍ່ພົບຜົນລັບທີ່ກົງກັນ"
 
-#: src/files-card-body.tsx:507
+#: src/files-card-body.tsx:551
 msgid "Clear filter"
 msgstr "ລຶບຕົວຕອງ"
 
-#: src/files-card-body.tsx:514
+#: src/files-card-body.tsx:558
 msgid "Directory is empty"
 msgstr "ໄດເຣັກທໍຣີວ່າງເປົ່າ"
 
-#: src/files-card-body.tsx:519
+#: src/files-card-body.tsx:563
 msgid "$0 item is hidden"
 msgid_plural "$0 items are hidden"
 msgstr[0] "$0 ລາຍການຖືກເຊື່ອງໄວ້"
 
-#: src/files-card-body.tsx:522 src/header.tsx:271
+#: src/files-card-body.tsx:566 src/header.tsx:271
 msgid "Show hidden items"
 msgstr "ສະແດງລາຍການທີ່ຖືກເຊື່ອງ"
 
-#: src/files-card-body.tsx:534 src/header.tsx:53
+#: src/files-card-body.tsx:578 src/header.tsx:53
 msgid "Name"
 msgstr "ຊື່"
 
-#: src/files-card-body.tsx:535 src/files-card-body.tsx:652 src/header.tsx:64
+#: src/files-card-body.tsx:579 src/files-card-body.tsx:696 src/header.tsx:64
 msgid "Size"
 msgstr "ຂະໜາດ"
 
-#: src/files-card-body.tsx:539 src/files-card-body.tsx:659 src/header.tsx:75
+#: src/files-card-body.tsx:583 src/files-card-body.tsx:703 src/header.tsx:75
 msgid "Modified"
 msgstr "ແກ້ໄຂເມື່ອ"
 
-#: src/files-card-body.tsx:544 src/files-card-body.tsx:591
-#: src/files-card-body.tsx:667 src/header.tsx:86 src/files-footer-detail.tsx:80
+#: src/files-card-body.tsx:588 src/files-card-body.tsx:635
+#: src/files-card-body.tsx:711 src/header.tsx:86 src/files-footer-detail.tsx:80
 #: src/dialogs/permissions.tsx:319 src/dialogs/create-file.tsx:185
 msgid "Owner"
 msgstr "ເຈົ້າຂອງ"
 
-#: src/files-card-body.tsx:549 src/files-card-body.tsx:674 src/header.tsx:97
+#: src/files-card-body.tsx:593 src/files-card-body.tsx:718 src/header.tsx:97
 msgid "Permissions"
 msgstr "ການອະນຸຍາດ"
 
-#: src/files-card-body.tsx:578
+#: src/files-card-body.tsx:622
 msgid "Folder"
 msgstr "ໂຟນເດີ"
 
-#: src/files-card-body.tsx:580
+#: src/files-card-body.tsx:624
 msgid "File"
 msgstr "ໄຟລ໌"
 
-#: src/files-card-body.tsx:591 src/files-footer-detail.tsx:80
+#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
 #: src/files-footer-detail.tsx:152 src/dialogs/permissions.tsx:334
 msgid "Group"
 msgstr "ກຸ່ມ"
 
-#: src/files-card-body.tsx:591 src/files-footer-detail.tsx:80
+#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
 msgid "Others"
 msgstr "ອື່ນໆ"
 
@@ -209,8 +209,8 @@ msgid "Keep original"
 msgstr "ຮັກສາແບບເດີມໄວ້"
 
 #: src/upload-button.tsx:146 src/dialogs/delete.tsx:97
-#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:233
-#: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:137
+#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:234
+#: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:138
 #: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/editor.tsx:270
 #: src/dialogs/editor.tsx:336 src/dialogs/create-file.tsx:211
 msgid "Cancel"
@@ -361,11 +361,11 @@ msgstr "\"$0\" ມີຢູ່ແລ້ວ, ຈະບໍ່ວາງທັບ."
 msgid "Paste"
 msgstr "ວາງ (Paste)"
 
-#: src/menu.tsx:107 src/dialogs/mkdir.tsx:80
+#: src/menu.tsx:107 src/dialogs/mkdir.tsx:81
 msgid "Create directory"
 msgstr "ສ້າງໄດເຣັກທໍຣີ"
 
-#: src/menu.tsx:112 src/dialogs/create-file.tsx:151
+#: src/menu.tsx:112 src/dialogs/create-file.tsx:152
 msgid "Create file"
 msgstr "ສ້າງໄຟລ໌"
 
@@ -397,7 +397,7 @@ msgstr "ລຶບ"
 msgid "Download"
 msgstr "ດາວໂຫຼດ"
 
-#: src/menu.tsx:198 src/dialogs/symlink.tsx:231
+#: src/menu.tsx:198 src/dialogs/symlink.tsx:232
 msgid "Create link"
 msgstr "ສ້າງລິ້ງ"
 
@@ -561,23 +561,23 @@ msgstr "ລິ້ງໄປຫາ $0"
 msgid "Create link to $0"
 msgstr "ສ້າງລິ້ງໄປຫາ $0"
 
-#: src/dialogs/symlink.tsx:157
+#: src/dialogs/symlink.tsx:158
 msgid "Target"
 msgstr "ເປົ້າໝາຍ"
 
-#: src/dialogs/symlink.tsx:164
+#: src/dialogs/symlink.tsx:165
 msgid "Symlink name"
 msgstr "ຊື່ Symlink"
 
-#: src/dialogs/symlink.tsx:180
+#: src/dialogs/symlink.tsx:181
 msgid "Type"
 msgstr "ປະເພດ"
 
-#: src/dialogs/symlink.tsx:184
+#: src/dialogs/symlink.tsx:185
 msgid "Absolute vs. Relative"
 msgstr "ແບບສົມບູນ (Absolute) ທຽບກັບ ແບບສຳພັດ (Relative)"
 
-#: src/dialogs/symlink.tsx:188
+#: src/dialogs/symlink.tsx:189
 msgid ""
 "Absolute symlinks are ideal when referring to files or directories that "
 "won't move, such as system files."
@@ -585,7 +585,7 @@ msgstr ""
 "Symlink ແບບສົມບູນ (Absolute) ແມ່ນເໝາະສົມເມື່ອອ້າງອີງເຖິງໄຟລ໌ ຫຼື ໄດເຣັກທໍຣີທີ່ຈະບໍ່ມີການຍ້າຍ, ເຊັ່ນ "
 "ໄຟລ໌ລະບົບ."
 
-#: src/dialogs/symlink.tsx:191
+#: src/dialogs/symlink.tsx:192
 msgid ""
 "Relative symlinks are useful when both a symlink and target might move at "
 "the same time, such as when renaming or moving a parent directory."
@@ -593,11 +593,11 @@ msgstr ""
 "Symlink ແບບສຳພັດ (Relative) ແມ່ນມີປະໂຫຍດເມື່ອທັງ symlink ແລະ "
 "ເປົ້າໝາຍອາດຈະຍ້າຍໄປພ້ອມກັນ, ເຊັ່ນ ເມື່ອມີການປ່ຽນຊື່ ຫຼື ຍ້າຍໄດເຣັກທໍຣີແມ່."
 
-#: src/dialogs/symlink.tsx:202
+#: src/dialogs/symlink.tsx:203
 msgid "Absolute"
 msgstr "ສົມບູນ (Absolute)"
 
-#: src/dialogs/symlink.tsx:209
+#: src/dialogs/symlink.tsx:210
 msgid "Relative"
 msgstr "ແບບສຳພັດ (Relative)"
 
@@ -614,7 +614,7 @@ msgstr "ຊື່ໄຟລ໌ໃໝ່"
 msgid "New name"
 msgstr "ຊື່ໃໝ່"
 
-#: src/dialogs/rename.tsx:101
+#: src/dialogs/rename.tsx:102
 msgid "Rename $0?"
 msgstr "ປ່ຽນຊື່ $0 ບໍ່?"
 
@@ -630,15 +630,15 @@ msgstr "ຊື່ໄດເຣັກທໍຣີຍາວເກີນໄປ"
 msgid "Directory name cannot include a /"
 msgstr "ຊື່ໄດເຣັກທໍຣີບໍ່ສາມາດມີເຄື່ອງໝາຍ /"
 
-#: src/dialogs/mkdir.tsx:96
+#: src/dialogs/mkdir.tsx:97
 msgid "Directory name"
 msgstr "ຊື່ໄດເຣັກທໍຣີ"
 
-#: src/dialogs/mkdir.tsx:110
+#: src/dialogs/mkdir.tsx:111
 msgid "Directory owner"
 msgstr "ເຈົ້າຂອງໄດເຣັກທໍຣີ"
 
-#: src/dialogs/mkdir.tsx:135 src/dialogs/create-file.tsx:208
+#: src/dialogs/mkdir.tsx:136 src/dialogs/create-file.tsx:208
 msgid "Create"
 msgstr "ສ້າງ"
 
@@ -786,7 +786,7 @@ msgstr "$0 ມີການປ່ຽນແປງທີ່ຍັງບໍ່ທັ
 msgid "Discard"
 msgstr "ຖິ້ມໄປ"
 
-#: src/dialogs/create-file.tsx:163
+#: src/dialogs/create-file.tsx:164
 msgid "File name"
 msgstr "ຊື່ໄຟລ໌"
 

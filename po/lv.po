@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-22 10:16+0000\n"
-"PO-Revision-Date: 2026-11-22 16:20+0000\n"
+"POT-Creation-Date: 2026-12-07 12:04+0000\n"
+"PO-Revision-Date: 2026-12-03 15:52+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-files/lv/>\n"
@@ -18,71 +18,71 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: src/index.html:8
 msgid "Cockpit Files"
-msgstr "Cockpit faili"
+msgstr "Cockpit datnes"
 
-#: src/files-card-body.tsx:506
+#: src/files-card-body.tsx:550
 msgid "No matching results"
 msgstr "Nav atbilstošu rezultātu"
 
-#: src/files-card-body.tsx:507
+#: src/files-card-body.tsx:551
 msgid "Clear filter"
 msgstr "Notīrīt filtru"
 
-#: src/files-card-body.tsx:514
+#: src/files-card-body.tsx:558
 msgid "Directory is empty"
-msgstr "Direktorija ir tukša"
+msgstr "Mape ir tukša"
 
-#: src/files-card-body.tsx:519
+#: src/files-card-body.tsx:563
 msgid "$0 item is hidden"
 msgid_plural "$0 items are hidden"
 msgstr[0] "Slēpti $0 vienumu"
 msgstr[1] "Slēpts $0 vienums"
 msgstr[2] "Slēpti $0 vienumi"
 
-#: src/files-card-body.tsx:522 src/header.tsx:271
+#: src/files-card-body.tsx:566 src/header.tsx:271
 msgid "Show hidden items"
 msgstr "Rādīt slēptos vienumus"
 
-#: src/files-card-body.tsx:534 src/header.tsx:53
+#: src/files-card-body.tsx:578 src/header.tsx:53
 msgid "Name"
 msgstr "Nosaukums"
 
-#: src/files-card-body.tsx:535 src/files-card-body.tsx:652 src/header.tsx:64
+#: src/files-card-body.tsx:579 src/files-card-body.tsx:696 src/header.tsx:64
 msgid "Size"
 msgstr "Izmērs"
 
-#: src/files-card-body.tsx:539 src/files-card-body.tsx:659 src/header.tsx:75
+#: src/files-card-body.tsx:583 src/files-card-body.tsx:703 src/header.tsx:75
 msgid "Modified"
 msgstr "Mainīts"
 
-#: src/files-card-body.tsx:544 src/files-card-body.tsx:591
-#: src/files-card-body.tsx:667 src/header.tsx:86 src/files-footer-detail.tsx:80
+#: src/files-card-body.tsx:588 src/files-card-body.tsx:635
+#: src/files-card-body.tsx:711 src/header.tsx:86 src/files-footer-detail.tsx:80
 #: src/dialogs/permissions.tsx:319 src/dialogs/create-file.tsx:185
 msgid "Owner"
 msgstr "Īpašnieks"
 
-#: src/files-card-body.tsx:549 src/files-card-body.tsx:674 src/header.tsx:97
+#: src/files-card-body.tsx:593 src/files-card-body.tsx:718 src/header.tsx:97
 msgid "Permissions"
 msgstr "Atļaujas"
 
-#: src/files-card-body.tsx:578
+#: src/files-card-body.tsx:622
 msgid "Folder"
 msgstr "Mape"
 
-#: src/files-card-body.tsx:580
+#: src/files-card-body.tsx:624
 msgid "File"
-msgstr "Fails"
+msgstr "Datne"
 
-#: src/files-card-body.tsx:591 src/files-footer-detail.tsx:80
+#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
 #: src/files-footer-detail.tsx:152 src/dialogs/permissions.tsx:334
 msgid "Group"
 msgstr "Grupa"
 
-#: src/files-card-body.tsx:591 src/files-footer-detail.tsx:80
+#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
 msgid "Others"
 msgstr "Citi"
 
@@ -128,11 +128,11 @@ msgstr "Visšaurākās atļaujas"
 
 #: src/header.tsx:152
 msgid "Show keyboard shortcuts"
-msgstr "Rādīt īsinājumtaustiņus"
+msgstr "Rādīt saīsnes"
 
 #: src/header.tsx:177
 msgid "Filter directory"
-msgstr "Filtrēt direktoriju"
+msgstr "Filtrēt mapi"
 
 #: src/header.tsx:240
 msgid "Display as a list"
@@ -152,15 +152,15 @@ msgstr "Slēpt slēptos vienumus"
 
 #: src/files-footer-detail.tsx:36
 msgid "$0 files selected"
-msgstr "Atlasīti faili: $0"
+msgstr "Atlasītas datnes: $0"
 
 #: src/files-footer-detail.tsx:64
 msgid "Directory contains $0 directories, $1 files"
-msgstr "Direktorijā ir direktorijas: $0, faili: $1"
+msgstr "Mapē ir mapes: $0, datnes: $1"
 
 #: src/files-footer-detail.tsx:65
 msgid "Directory contains $0 directories, $1 files, $2 hidden"
-msgstr "Direktorijā ir direktorijas: $0, faili: $1, slēpti: $2"
+msgstr "Mapē ir mapes: $0, datnes: $1, slēpti: $2"
 
 #: src/files-footer-detail.tsx:144
 msgid "User"
@@ -168,7 +168,7 @@ msgstr "Lietotājs"
 
 #: src/upload-button.tsx:56
 msgid "$0 files"
-msgstr "Faili: $0"
+msgstr "Datnes: $0"
 
 #: src/upload-button.tsx:60
 msgid "Uploaded as $0, $1"
@@ -176,27 +176,27 @@ msgstr "Augšupielādēts kā $0, $1"
 
 #: src/upload-button.tsx:95
 msgid "Replace file $0?"
-msgstr "Aizstāt failu $0?"
+msgstr "Aizstāt datni $0?"
 
 #: src/upload-button.tsx:102
 msgid ""
 "A file with the same name already exists in \"$0\". Replacing it will "
 "overwrite its content."
 msgstr ""
-"Fails ar tādu pašu nosaukumu jau eksistē „$0”. Aizstājot tiks pārrakstīts tā "
+"Datne ar tādu pašu nosaukumu jau eksistē „$0”. Aizstājot tiks pārrakstīts tā "
 "saturs."
 
 #: src/upload-button.tsx:123
 msgid "New file"
-msgstr "Jauns fails"
+msgstr "Jauna datne"
 
 #: src/upload-button.tsx:128
 msgid "Original file on server"
-msgstr "Sākotnējais fails serverī"
+msgstr "Sākotnējā datne serverī"
 
 #: src/upload-button.tsx:137
 msgid "Apply this action to all conflicting files"
-msgstr "Lietot šo darbību visiem konfliktējošajiem failiem"
+msgstr "Lietot šo darbību visām konfliktējošajām datnēm"
 
 #: src/upload-button.tsx:143
 msgid "Replace"
@@ -207,8 +207,8 @@ msgid "Keep original"
 msgstr "Paturēt sākotnējo"
 
 #: src/upload-button.tsx:146 src/dialogs/delete.tsx:97
-#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:233
-#: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:137
+#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:234
+#: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:138
 #: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/editor.tsx:270
 #: src/dialogs/editor.tsx:336 src/dialogs/create-file.tsx:211
 msgid "Cancel"
@@ -224,7 +224,7 @@ msgstr "Augšupielādes kļūda"
 
 #: src/upload-button.tsx:324
 msgid "Unable to move uploaded file to final destination"
-msgstr "Neizdodas pārvietot augšupielādēto failu uz galamērķi"
+msgstr "Neizdodas pārvietot augšupielādēto datni uz mērķi"
 
 #: src/upload-button.tsx:346
 msgid "Cancelled"
@@ -236,11 +236,11 @@ msgstr "Atcelta $0 augšupielāde"
 
 #: src/upload-button.tsx:374
 msgid "File uploaded"
-msgstr "Fails augšupielādēts"
+msgstr "Datne augšupielādēta"
 
 #: src/upload-button.tsx:374
 msgid "Files uploaded"
-msgstr "Faili augšupielādēti"
+msgstr "Datnes augšupielādētas"
 
 #: src/upload-button.tsx:405
 msgid "Change permissions"
@@ -305,7 +305,7 @@ msgstr "Rakstzīmju ierīce"
 
 #: src/common.ts:62
 msgid "Directory"
-msgstr "Direktorija"
+msgstr "Mape"
 
 #: src/common.ts:63
 msgid "Named pipe"
@@ -317,7 +317,7 @@ msgstr "Simboliskā saite"
 
 #: src/common.ts:65
 msgid "Regular file"
-msgstr "Parasts fails"
+msgstr "Parasta datne"
 
 #: src/common.ts:66
 msgid "Socket"
@@ -337,15 +337,15 @@ msgstr "Nosaukumā nedrīkst būt /"
 
 #: src/common.ts:110
 msgid "Filename is the same as original name"
-msgstr "Faila nosaukums ir tāds pats kā sākotnējais"
+msgstr "Datnes nosaukums ir tāds pats kā sākotnējais"
 
 #: src/common.ts:113 src/dialogs/symlink.tsx:39
 msgid "Directory with the same name exists"
-msgstr "Direktorija ar tādu pašu nosaukumu eksistē"
+msgstr "Mape ar tādu pašu nosaukumu eksistē"
 
 #: src/common.ts:115 src/dialogs/symlink.tsx:41
 msgid "File exists"
-msgstr "Fails eksistē"
+msgstr "Datne eksistē"
 
 #: src/menu.tsx:51 src/dialogs/copyPasteOwnership.tsx:56
 msgid "Pasting failed"
@@ -359,13 +359,13 @@ msgstr "„$0” eksistē, ielīmējot netiek pārrakstīts."
 msgid "Paste"
 msgstr "Ielīmēt"
 
-#: src/menu.tsx:107 src/dialogs/mkdir.tsx:80
+#: src/menu.tsx:107 src/dialogs/mkdir.tsx:81
 msgid "Create directory"
-msgstr "Izveidot direktoriju"
+msgstr "Izveidot mapi"
 
-#: src/menu.tsx:112 src/dialogs/create-file.tsx:151
+#: src/menu.tsx:112 src/dialogs/create-file.tsx:152
 msgid "Create file"
-msgstr "Izveidot failu"
+msgstr "Izveidot datni"
 
 #: src/menu.tsx:118 src/menu.tsx:158 src/menu.tsx:225
 msgid "Edit permissions"
@@ -377,7 +377,7 @@ msgstr "Atvērt terminālī"
 
 #: src/menu.tsx:144
 msgid "Open text file"
-msgstr "Atvērt teksta failu"
+msgstr "Atvērt teksta datni"
 
 #: src/menu.tsx:152 src/menu.tsx:206
 msgid "Copy"
@@ -395,17 +395,17 @@ msgstr "Dzēst"
 msgid "Download"
 msgstr "Lejupielādēt"
 
-#: src/menu.tsx:198 src/dialogs/symlink.tsx:231
+#: src/menu.tsx:198 src/dialogs/symlink.tsx:232
 msgid "Create link"
 msgstr "Izveidot saiti"
 
 #: src/files-folder-view.tsx:156
 msgid "Drop files to upload"
-msgstr "Nometiet failus, lai augšupielādētu"
+msgstr "Nometiet datnes, lai augšupielādētu"
 
 #: src/files-folder-view.tsx:164
 msgid "Cannot drop files, another upload is already in progress"
-msgstr "Nevar nomest failus, jau notiek cita augšupielāde"
+msgstr "Nevar nomest datnes, jau notiek cita augšupielāde"
 
 #: src/files-breadcrumbs.tsx:46
 msgid "Home"
@@ -413,11 +413,11 @@ msgstr "Mājas"
 
 #: src/files-breadcrumbs.tsx:94
 msgid "Unable to create bookmark directory"
-msgstr "Neizdodas izveidot grāmatzīmju direktoriju"
+msgstr "Neizdodas izveidot grāmatzīmju mapi"
 
 #: src/files-breadcrumbs.tsx:117
 msgid "Unable to save bookmark file"
-msgstr "Neizdodas saglabāt grāmatzīmju failu"
+msgstr "Neizdodas saglabāt grāmatzīmju datni"
 
 #: src/files-breadcrumbs.tsx:139
 msgid "Remove from bookmarks"
@@ -441,7 +441,7 @@ msgstr "Nav grāmatzīmēs"
 
 #: src/files-breadcrumbs.tsx:236
 msgid "Filesystem"
-msgstr "Failu sistēma"
+msgstr "Datņu sistēma"
 
 #: src/files-breadcrumbs.tsx:303 src/dialogs/keyboardShortcutsHelp.tsx:87
 msgid "Edit path"
@@ -457,11 +457,11 @@ msgstr "Dzēst vienumus ($0)?"
 
 #: src/dialogs/delete.tsx:40
 msgid "Force delete file $0?"
-msgstr "Piespiedu kārtā dzēst failu $0?"
+msgstr "Piespiedu kārtā dzēst datni $0?"
 
 #: src/dialogs/delete.tsx:40
 msgid "Delete file $0?"
-msgstr "Dzēst failu $0?"
+msgstr "Dzēst datni $0?"
 
 #: src/dialogs/delete.tsx:44
 msgid "Force delete link $0?"
@@ -473,11 +473,11 @@ msgstr "Dzēst saiti $0?"
 
 #: src/dialogs/delete.tsx:48
 msgid "Force delete directory $0?"
-msgstr "Piespiedu kārtā dzēst direktoriju $0?"
+msgstr "Piespiedu kārtā dzēst mapi $0?"
 
 #: src/dialogs/delete.tsx:48
 msgid "Delete directory $0?"
-msgstr "Dzēst direktoriju $0?"
+msgstr "Dzēst mapi $0?"
 
 #: src/dialogs/delete.tsx:51
 msgid "Force delete $0"
@@ -501,7 +501,7 @@ msgstr "Sakļaut"
 
 #: src/dialogs/permissions.tsx:286
 msgid "Show all files"
-msgstr "Rādīt visus failus"
+msgstr "Rādīt visas datnes"
 
 #: src/dialogs/permissions.tsx:304
 msgid "$0 permissions"
@@ -509,7 +509,7 @@ msgstr "$0 atļaujas"
 
 #: src/dialogs/permissions.tsx:305
 msgid "Permissions for $0 files"
-msgstr "$0 failu atļaujas"
+msgstr "$0 datņu atļaujas"
 
 #: src/dialogs/permissions.tsx:318
 msgid "Ownership"
@@ -545,7 +545,7 @@ msgstr "Mainīt"
 
 #: src/dialogs/permissions.tsx:422
 msgid "Change permissions for enclosed files"
-msgstr "Mainīt atļaujas ietvertajiem failiem"
+msgstr "Mainīt atļaujas ietvertajām datnēm"
 
 #: src/dialogs/symlink.tsx:53
 msgid "link to $0"
@@ -555,44 +555,43 @@ msgstr "saite uz $0"
 msgid "Create link to $0"
 msgstr "Izveidot saiti uz $0"
 
-#: src/dialogs/symlink.tsx:157
+#: src/dialogs/symlink.tsx:158
 msgid "Target"
 msgstr "Mērķis"
 
-#: src/dialogs/symlink.tsx:164
+#: src/dialogs/symlink.tsx:165
 msgid "Symlink name"
 msgstr "Simboliskās saites nosaukums"
 
-#: src/dialogs/symlink.tsx:180
+#: src/dialogs/symlink.tsx:181
 msgid "Type"
 msgstr "Tips"
 
-#: src/dialogs/symlink.tsx:184
+#: src/dialogs/symlink.tsx:185
 msgid "Absolute vs. Relative"
 msgstr "Absolūtā vai relatīvā"
 
-#: src/dialogs/symlink.tsx:188
+#: src/dialogs/symlink.tsx:189
 msgid ""
 "Absolute symlinks are ideal when referring to files or directories that "
 "won't move, such as system files."
 msgstr ""
-"Absolūtās simboliskās saites ir ideālas, ja tās norāda uz failiem vai "
-"direktorijām, kas netiks pārvietotas, piemēram, sistēmas failiem."
+"Absolūtās simboliskās saites ir ideālas, ja tās norāda uz datnēm vai mapēm, "
+"kas netiks pārvietotas, piemēram, sistēmas datnēm."
 
-#: src/dialogs/symlink.tsx:191
+#: src/dialogs/symlink.tsx:192
 msgid ""
 "Relative symlinks are useful when both a symlink and target might move at "
 "the same time, such as when renaming or moving a parent directory."
 msgstr ""
 "Relatīvās simboliskās saites noder, ja gan simboliskā saite, gan mērķis var "
-"tikt pārvietoti vienlaikus, piemēram, pārdēvējot vai pārvietojot "
-"vecākdirektoriju."
+"tikt pārvietoti vienlaikus, piemēram, pārdēvējot vai pārvietojot vecākmapi."
 
-#: src/dialogs/symlink.tsx:202
+#: src/dialogs/symlink.tsx:203
 msgid "Absolute"
 msgstr "Absolūtā"
 
-#: src/dialogs/symlink.tsx:209
+#: src/dialogs/symlink.tsx:210
 msgid "Relative"
 msgstr "Relatīvā"
 
@@ -603,37 +602,37 @@ msgstr "Pārrakstīt"
 
 #: src/dialogs/rename.tsx:91
 msgid "New filename"
-msgstr "Jaunais faila nosaukums"
+msgstr "Jaunais datnes nosaukums"
 
 #: src/dialogs/rename.tsx:91
 msgid "New name"
 msgstr "Jaunais nosaukums"
 
-#: src/dialogs/rename.tsx:101
+#: src/dialogs/rename.tsx:102
 msgid "Rename $0?"
 msgstr "Pārdēvēt $0?"
 
 #: src/dialogs/mkdir.tsx:31
 msgid "Directory name cannot be empty"
-msgstr "Direktorijas nosaukums nevar būt tukšs"
+msgstr "Mapes nosaukums nevar būt tukšs"
 
 #: src/dialogs/mkdir.tsx:33
 msgid "Directory name too long"
-msgstr "Direktorijas nosaukums ir pārāk garš"
+msgstr "Mapes nosaukums ir pārāk garš"
 
 #: src/dialogs/mkdir.tsx:35
 msgid "Directory name cannot include a /"
-msgstr "Direktorijas nosaukumā nedrīkst būt /"
+msgstr "Mapes nosaukumā nedrīkst būt /"
 
-#: src/dialogs/mkdir.tsx:96
+#: src/dialogs/mkdir.tsx:97
 msgid "Directory name"
-msgstr "Direktorijas nosaukums"
+msgstr "Mapes nosaukums"
 
-#: src/dialogs/mkdir.tsx:110
+#: src/dialogs/mkdir.tsx:111
 msgid "Directory owner"
-msgstr "Direktorijas īpašnieks"
+msgstr "Mapes īpašnieks"
 
-#: src/dialogs/mkdir.tsx:135 src/dialogs/create-file.tsx:208
+#: src/dialogs/mkdir.tsx:136 src/dialogs/create-file.tsx:208
 msgid "Create"
 msgstr "Izveidot"
 
@@ -654,8 +653,8 @@ msgid ""
 "Files being pasted have a different owner. By default, ownership will be "
 "changed to match the destination directory."
 msgstr ""
-"Ielīmējamajiem failiem ir cits īpašnieks. Pēc noklusējuma īpašumtiesības "
-"tiks mainītas atbilstoši mērķa direktorijai."
+"Ielīmējamajām datnēm ir cits īpašnieks. Pēc noklusējuma īpašumtiesības tiks "
+"mainītas atbilstoši mērķa mapei."
 
 #: src/dialogs/copyPasteOwnership.tsx:190
 msgid "New owner"
@@ -667,7 +666,7 @@ msgstr "Aizvērt"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:55
 msgid "Go up a directory"
-msgstr "Uz augšu par vienu direktoriju"
+msgstr "Uz augšu par vienu mapi"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:61
 msgid "Go back"
@@ -680,31 +679,31 @@ msgstr "Uz priekšu"
 #: src/dialogs/keyboardShortcutsHelp.tsx:73
 #: src/dialogs/keyboardShortcutsHelp.tsx:79
 msgid "Activate selected item, enter directory"
-msgstr "Aktivizēt atlasīto vienumu, ieiet direktorijā"
+msgstr "Aktivizēt atlasīto vienumu, ieiet mapē"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:95
 msgid "Rename selected file or directory"
-msgstr "Pārdēvēt atlasīto failu vai direktoriju"
+msgstr "Pārdēvēt atlasīto datni vai mapi"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:102
 msgid "Create new directory"
-msgstr "Izveidot jaunu direktoriju"
+msgstr "Izveidot jaunu mapi"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:108
 msgid "Copy selected file or directory"
-msgstr "Kopēt atlasīto failu vai direktoriju"
+msgstr "Kopēt atlasīto datni vai mapi"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:114
 msgid "Paste file or directory"
-msgstr "Ielīmēt failu vai direktoriju"
+msgstr "Ielīmēt datni vai mapi"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:120
 msgid "Select all"
-msgstr "Atlasīt visas"
+msgstr "Atlasīt visu"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:131
 msgid "Save current file"
-msgstr "Saglabāt pašreizējo failu"
+msgstr "Saglabāt pašreizējo datni"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:135
 msgid "Close editor"
@@ -712,7 +711,7 @@ msgstr "Aizvērt redaktoru"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:148
 msgid "Keyboard shortcuts"
-msgstr "Īsinājumtaustiņi"
+msgstr "Saīsnes"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:152
 msgid "Navigation"
@@ -728,11 +727,11 @@ msgstr "Redaktors"
 
 #: src/dialogs/editor.tsx:48 src/dialogs/editor.tsx:221
 msgid "The file has been removed on disk"
-msgstr "Fails ir noņemts no diska"
+msgstr "Datne ir noņemta no diska"
 
 #: src/dialogs/editor.tsx:50
 msgid "The existing file changed unexpectedly"
-msgstr "Esošais fails negaidīti mainījās"
+msgstr "Esošā datne negaidīti mainījās"
 
 #. Translators: This is the title of a modal dialog.  $0 represents a filename.
 #: src/dialogs/editor.tsx:187
@@ -745,7 +744,7 @@ msgstr "Skatīt $0"
 
 #: src/dialogs/editor.tsx:222
 msgid "The file has changed on disk"
-msgstr "Fails diskā ir mainījies"
+msgstr "Datne diskā ir mainījusies"
 
 #: src/dialogs/editor.tsx:227
 msgid "Reload"
@@ -766,12 +765,12 @@ msgstr "Saglabāt izmaiņas?"
 #: src/dialogs/editor.tsx:290
 msgid "The file was deleted after it was opened, saving will recreate it."
 msgstr ""
-"Fails tika izdzēsts pēc tā atvēršanas; saglabājot tas tiks izveidots no "
+"Datne tika izdzēsta pēc tās atvēršanas; saglabājot tas tiks izveidots no "
 "jauna."
 
 #: src/dialogs/editor.tsx:291
 msgid "The file has changed on disk between when it was opened and now"
-msgstr "Fails diskā ir mainījies kopš tā atvēršanas"
+msgstr "Datne diskā ir mainījusies kopš tās atvēršanas"
 
 #: src/dialogs/editor.tsx:296
 msgid "$0 has unsaved changes and which will be permanently lost if discarded."
@@ -783,13 +782,13 @@ msgstr ""
 msgid "Discard"
 msgstr "Atmest"
 
-#: src/dialogs/create-file.tsx:163
+#: src/dialogs/create-file.tsx:164
 msgid "File name"
-msgstr "Faila nosaukums"
+msgstr "Datnes nosaukums"
 
 #: src/dialogs/create-file.tsx:228
 msgid "Cannot create file in current directory"
-msgstr "Pašreizējā direktorijā nevar izveidot failu"
+msgstr "Pašreizējā mapē nevar izveidot datni"
 
 #: src/dialogs/create-file.tsx:230
 msgid "Permission denied"
@@ -797,11 +796,11 @@ msgstr "Atļauja liegta"
 
 #: src/manifest.json:0
 msgid "File browser"
-msgstr "Failu pārlūks"
+msgstr "Datņu pārlūks"
 
 #: src/manifest.json:0
 msgid "files"
-msgstr "faili"
+msgstr "datnes"
 
 #: src/manifest.json:0
 msgid "explorer"
@@ -809,15 +808,15 @@ msgstr "pārlūks"
 
 #: src/manifest.json:0
 msgid "filesystem"
-msgstr "failu sistēma"
+msgstr "datņu sistēma"
 
 #: org.cockpit_project.files.metainfo.xml:5
 msgid "Files"
-msgstr "Faili"
+msgstr "Datnes"
 
 #: org.cockpit_project.files.metainfo.xml:6
 msgid "Manage your files"
-msgstr "Pārvaldiet savus failus"
+msgstr "Pārvaldiet savas datnes"
 
 #: org.cockpit_project.files.metainfo.xml:8
 msgid ""
@@ -825,8 +824,8 @@ msgid ""
 "download files, and change their properties. It also includes a simple file "
 "editor."
 msgstr ""
-"Cockpit failu sistēmas saskarne. Varat pārlūkot direktorijas, augšupielādēt "
-"un lejupielādēt failus un mainīt to īpašības. Ietverts arī vienkāršs failu "
+"Cockpit datņu sistēmas saskarne. Varat pārlūkot mapes, augšupielādēt un "
+"lejupielādēt datnes un mainīt to īpašības. Ietverts arī vienkāršs datņu "
 "redaktors."
 
 #: org.cockpit_project.files.metainfo.xml:21
