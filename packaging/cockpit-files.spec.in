@@ -5,13 +5,15 @@ Summary: A filesystem browser for Cockpit
 License: LGPL-2.1-or-later
 URL:     https://github.com/cockpit-project/cockpit-files/
 
-# distributions which ship nodejs-esbuild can rebuild the bundle during package build
+# distributions which ship nodejs-esbuild can use it instead of the release artifact version
 %if 0%{?fedora} >= 42
-%define rebuild_bundle 1
+%define system_esbuild 1
 %endif
 
 Source0: https://github.com/cockpit-project/%{name}/releases/download/%{version}/%{name}-%{version}.tar.xz
 Source1: https://github.com/cockpit-project/%{name}/releases/download/%{version}/%{name}-node-%{version}.tar.xz
+# https://docs.fedoraproject.org/en-US/packaging-guidelines/SourceURL/#_do_not_conditionalize_sources
+Source2: https://github.com/cockpit-project/%{name}/releases/download/%{version}/%{name}-esbuild-%{version}.tar.xz
 
 BuildArch: noarch
 BuildRequires: make
@@ -22,8 +24,8 @@ BuildRequires:  appstream-glib
 BuildRequires:  libappstream-glib
 %endif
 BuildRequires: gettext
-%if %{defined rebuild_bundle}
 BuildRequires: /usr/bin/node
+%if %{defined system_esbuild}
 BuildRequires: nodejs-esbuild
 %endif
 
@@ -39,17 +41,21 @@ A filesystem browser for Cockpit
 
 %prep
 %setup -q -n %{name}
-%if %{defined rebuild_bundle}
 %setup -q -D -T -a 1 -n %{name}
+%if !%{defined system_esbuild}
+%setup -q -D -T -a 2 -n %{name}
+
+# Here's the part where we use sed from a spec file to polyfill some javascript
+# bridging required to get golang's runtime working in wasm on an ancient
+# nodejs (v16.20.2) on RHEL to unbreak our s390x builds.  The runtime wants to
+# seed its hash tables so esbuild can do some (deterministic) web bundling.
+# Such a beautiful tower we humans have built for ourselves.
+sed -i 's/getRandomValues/randomFillSync/' node_modules/esbuild-wasm/wasm_exec.js
 %endif
 
 %build
-%if %{defined rebuild_bundle}
 rm -rf dist
 NODE_ENV=production NODE_PATH=/usr/lib/node_modules ./build.js
-%else
-# Use pre-built bundle on distributions without nodejs-esbuild
-%endif
 
 %install
 %make_install PREFIX=/usr
