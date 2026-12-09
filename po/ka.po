@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-22 10:16+0000\n"
+"POT-Creation-Date: 2026-12-07 12:04+0000\n"
 "PO-Revision-Date: 2026-06-21 14:10+0000\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <https://translate.fedoraproject.org/projects/"
@@ -30,64 +30,64 @@ msgstr ""
 msgid "Cockpit Files"
 msgstr "Cockpit Files"
 
-#: src/files-card-body.tsx:506
+#: src/files-card-body.tsx:550
 msgid "No matching results"
 msgstr "პასუხები არაა"
 
-#: src/files-card-body.tsx:507
+#: src/files-card-body.tsx:551
 msgid "Clear filter"
 msgstr "ფილტრის გასუფთავება"
 
-#: src/files-card-body.tsx:514
+#: src/files-card-body.tsx:558
 msgid "Directory is empty"
 msgstr "საქაღალდე ცარიელია"
 
-#: src/files-card-body.tsx:519
+#: src/files-card-body.tsx:563
 msgid "$0 item is hidden"
 msgid_plural "$0 items are hidden"
 msgstr[0] "$0 ელემენტი დამალულია"
 msgstr[1] "$0 ელემენტი დამალულია"
 
-#: src/files-card-body.tsx:522 src/header.tsx:271
+#: src/files-card-body.tsx:566 src/header.tsx:271
 msgid "Show hidden items"
 msgstr "დამალული ელემენტების ჩვენება"
 
-#: src/files-card-body.tsx:534 src/header.tsx:53
+#: src/files-card-body.tsx:578 src/header.tsx:53
 msgid "Name"
 msgstr "სახელი"
 
-#: src/files-card-body.tsx:535 src/files-card-body.tsx:652 src/header.tsx:64
+#: src/files-card-body.tsx:579 src/files-card-body.tsx:696 src/header.tsx:64
 msgid "Size"
 msgstr "ზომა"
 
-#: src/files-card-body.tsx:539 src/files-card-body.tsx:659 src/header.tsx:75
+#: src/files-card-body.tsx:583 src/files-card-body.tsx:703 src/header.tsx:75
 msgid "Modified"
 msgstr "შეცვლილია"
 
-#: src/files-card-body.tsx:544 src/files-card-body.tsx:591
-#: src/files-card-body.tsx:667 src/header.tsx:86 src/files-footer-detail.tsx:80
+#: src/files-card-body.tsx:588 src/files-card-body.tsx:635
+#: src/files-card-body.tsx:711 src/header.tsx:86 src/files-footer-detail.tsx:80
 #: src/dialogs/permissions.tsx:319 src/dialogs/create-file.tsx:185
 msgid "Owner"
 msgstr "მფლობელი"
 
-#: src/files-card-body.tsx:549 src/files-card-body.tsx:674 src/header.tsx:97
+#: src/files-card-body.tsx:593 src/files-card-body.tsx:718 src/header.tsx:97
 msgid "Permissions"
 msgstr "წვდომები"
 
-#: src/files-card-body.tsx:578
+#: src/files-card-body.tsx:622
 msgid "Folder"
 msgstr "საქაღალდე"
 
-#: src/files-card-body.tsx:580
+#: src/files-card-body.tsx:624
 msgid "File"
 msgstr "ფაილი"
 
-#: src/files-card-body.tsx:591 src/files-footer-detail.tsx:80
+#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
 #: src/files-footer-detail.tsx:152 src/dialogs/permissions.tsx:334
 msgid "Group"
 msgstr "ჯგუფი"
 
-#: src/files-card-body.tsx:591 src/files-footer-detail.tsx:80
+#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
 msgid "Others"
 msgstr "სხვები"
 
@@ -212,8 +212,8 @@ msgid "Keep original"
 msgstr "ორიგინალის შენარჩუნება"
 
 #: src/upload-button.tsx:146 src/dialogs/delete.tsx:97
-#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:233
-#: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:137
+#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:234
+#: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:138
 #: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/editor.tsx:270
 #: src/dialogs/editor.tsx:336 src/dialogs/create-file.tsx:211
 msgid "Cancel"
@@ -364,11 +364,11 @@ msgstr "\"$0\" არსებობს. ჩასმით მას თავ�
 msgid "Paste"
 msgstr "ჩასმა"
 
-#: src/menu.tsx:107 src/dialogs/mkdir.tsx:80
+#: src/menu.tsx:107 src/dialogs/mkdir.tsx:81
 msgid "Create directory"
 msgstr "საქაღალდის შექმნა"
 
-#: src/menu.tsx:112 src/dialogs/create-file.tsx:151
+#: src/menu.tsx:112 src/dialogs/create-file.tsx:152
 msgid "Create file"
 msgstr "ფაილის შექმნა"
 
@@ -400,7 +400,7 @@ msgstr "წაშლა"
 msgid "Download"
 msgstr "გადმოწერა"
 
-#: src/menu.tsx:198 src/dialogs/symlink.tsx:231
+#: src/menu.tsx:198 src/dialogs/symlink.tsx:232
 msgid "Create link"
 msgstr "ბმულის შექმნა"
 
@@ -560,23 +560,23 @@ msgstr "ბმული $0-ზე"
 msgid "Create link to $0"
 msgstr "ბმულის შექმნა $0-მდე"
 
-#: src/dialogs/symlink.tsx:157
+#: src/dialogs/symlink.tsx:158
 msgid "Target"
 msgstr "სამიზნე"
 
-#: src/dialogs/symlink.tsx:164
+#: src/dialogs/symlink.tsx:165
 msgid "Symlink name"
 msgstr "სიმბმულის სახელი"
 
-#: src/dialogs/symlink.tsx:180
+#: src/dialogs/symlink.tsx:181
 msgid "Type"
 msgstr "ტიპი"
 
-#: src/dialogs/symlink.tsx:184
+#: src/dialogs/symlink.tsx:185
 msgid "Absolute vs. Relative"
 msgstr "აბსოლუტური vs ფარდობითი"
 
-#: src/dialogs/symlink.tsx:188
+#: src/dialogs/symlink.tsx:189
 msgid ""
 "Absolute symlinks are ideal when referring to files or directories that "
 "won't move, such as system files."
@@ -584,7 +584,7 @@ msgstr ""
 "აბსოლუტური სიმბმულები იდეალურია, როცა მიმართავთ ფაილებს, ან საქაღალდეებს, "
 "რომლის გადატანაც არ მოხდება. მაგ: სისტემური ფაილები."
 
-#: src/dialogs/symlink.tsx:191
+#: src/dialogs/symlink.tsx:192
 msgid ""
 "Relative symlinks are useful when both a symlink and target might move at "
 "the same time, such as when renaming or moving a parent directory."
@@ -593,11 +593,11 @@ msgstr ""
 "შეიძლება, ერთდროულად იქნეს გადაადგილებული. მაგალითად, როცა სახელს არქმევთ, "
 "ან გადაგაგაქვთ მშობელი საქაღალდე."
 
-#: src/dialogs/symlink.tsx:202
+#: src/dialogs/symlink.tsx:203
 msgid "Absolute"
 msgstr "აბსოლუტური"
 
-#: src/dialogs/symlink.tsx:209
+#: src/dialogs/symlink.tsx:210
 msgid "Relative"
 msgstr "შედარებითი"
 
@@ -614,7 +614,7 @@ msgstr "ახალი ფაილის სახელი"
 msgid "New name"
 msgstr "ახალი სახელი"
 
-#: src/dialogs/rename.tsx:101
+#: src/dialogs/rename.tsx:102
 msgid "Rename $0?"
 msgstr "გადავარქვა სახელი ფაილს $0?"
 
@@ -630,15 +630,15 @@ msgstr "საქაღალდის სახელი ძალიან გ
 msgid "Directory name cannot include a /"
 msgstr "საქაღალდის სახელი, არ შეიძლება, სიმბოლოს '/' შეიცავდეს"
 
-#: src/dialogs/mkdir.tsx:96
+#: src/dialogs/mkdir.tsx:97
 msgid "Directory name"
 msgstr "საქაღალდის სახელი"
 
-#: src/dialogs/mkdir.tsx:110
+#: src/dialogs/mkdir.tsx:111
 msgid "Directory owner"
 msgstr "საქაღალდის მფლობელი"
 
-#: src/dialogs/mkdir.tsx:135 src/dialogs/create-file.tsx:208
+#: src/dialogs/mkdir.tsx:136 src/dialogs/create-file.tsx:208
 msgid "Create"
 msgstr "შექმნა"
 
@@ -786,7 +786,7 @@ msgstr ""
 msgid "Discard"
 msgstr "მოცილება"
 
-#: src/dialogs/create-file.tsx:163
+#: src/dialogs/create-file.tsx:164
 msgid "File name"
 msgstr "ფაილის სახელი"
 

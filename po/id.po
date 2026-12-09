@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-22 10:16+0000\n"
+"POT-Creation-Date: 2026-12-07 12:04+0000\n"
 "PO-Revision-Date: 2026-10-21 08:18+0000\n"
 "Last-Translator: Arif Budiman <arifpedia@gmail.com>\n"
 "Language-Team: Indonesian <https://translate.fedoraproject.org/projects/"
@@ -30,63 +30,63 @@ msgstr ""
 msgid "Cockpit Files"
 msgstr "Berkas Cockpit"
 
-#: src/files-card-body.tsx:506
+#: src/files-card-body.tsx:550
 msgid "No matching results"
 msgstr "Tidak ada hasil yang cocok"
 
-#: src/files-card-body.tsx:507
+#: src/files-card-body.tsx:551
 msgid "Clear filter"
 msgstr "Hapus filter"
 
-#: src/files-card-body.tsx:514
+#: src/files-card-body.tsx:558
 msgid "Directory is empty"
 msgstr "Direktori kosong"
 
-#: src/files-card-body.tsx:519
+#: src/files-card-body.tsx:563
 msgid "$0 item is hidden"
 msgid_plural "$0 items are hidden"
 msgstr[0] "$0 item tersembunyi"
 
-#: src/files-card-body.tsx:522 src/header.tsx:271
+#: src/files-card-body.tsx:566 src/header.tsx:271
 msgid "Show hidden items"
 msgstr "Tampilkan item tersembunyi"
 
-#: src/files-card-body.tsx:534 src/header.tsx:53
+#: src/files-card-body.tsx:578 src/header.tsx:53
 msgid "Name"
 msgstr "Nama"
 
-#: src/files-card-body.tsx:535 src/files-card-body.tsx:652 src/header.tsx:64
+#: src/files-card-body.tsx:579 src/files-card-body.tsx:696 src/header.tsx:64
 msgid "Size"
 msgstr "Ukuran"
 
-#: src/files-card-body.tsx:539 src/files-card-body.tsx:659 src/header.tsx:75
+#: src/files-card-body.tsx:583 src/files-card-body.tsx:703 src/header.tsx:75
 msgid "Modified"
 msgstr "Diubah"
 
-#: src/files-card-body.tsx:544 src/files-card-body.tsx:591
-#: src/files-card-body.tsx:667 src/header.tsx:86 src/files-footer-detail.tsx:80
+#: src/files-card-body.tsx:588 src/files-card-body.tsx:635
+#: src/files-card-body.tsx:711 src/header.tsx:86 src/files-footer-detail.tsx:80
 #: src/dialogs/permissions.tsx:319 src/dialogs/create-file.tsx:185
 msgid "Owner"
 msgstr "Pemilik"
 
-#: src/files-card-body.tsx:549 src/files-card-body.tsx:674 src/header.tsx:97
+#: src/files-card-body.tsx:593 src/files-card-body.tsx:718 src/header.tsx:97
 msgid "Permissions"
 msgstr "Izin"
 
-#: src/files-card-body.tsx:578
+#: src/files-card-body.tsx:622
 msgid "Folder"
 msgstr "Folder"
 
-#: src/files-card-body.tsx:580
+#: src/files-card-body.tsx:624
 msgid "File"
 msgstr "Berkas"
 
-#: src/files-card-body.tsx:591 src/files-footer-detail.tsx:80
+#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
 #: src/files-footer-detail.tsx:152 src/dialogs/permissions.tsx:334
 msgid "Group"
 msgstr "Grup"
 
-#: src/files-card-body.tsx:591 src/files-footer-detail.tsx:80
+#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
 msgid "Others"
 msgstr "Lainnya"
 
@@ -211,8 +211,8 @@ msgid "Keep original"
 msgstr "Pertahankan yang asli"
 
 #: src/upload-button.tsx:146 src/dialogs/delete.tsx:97
-#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:233
-#: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:137
+#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:234
+#: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:138
 #: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/editor.tsx:270
 #: src/dialogs/editor.tsx:336 src/dialogs/create-file.tsx:211
 msgid "Cancel"
@@ -363,11 +363,11 @@ msgstr "\"$0\" sudah ada, tidak menimpa dengan tempel (paste)."
 msgid "Paste"
 msgstr "Tempel"
 
-#: src/menu.tsx:107 src/dialogs/mkdir.tsx:80
+#: src/menu.tsx:107 src/dialogs/mkdir.tsx:81
 msgid "Create directory"
 msgstr "Buat direktori"
 
-#: src/menu.tsx:112 src/dialogs/create-file.tsx:151
+#: src/menu.tsx:112 src/dialogs/create-file.tsx:152
 msgid "Create file"
 msgstr "Buat berkas"
 
@@ -399,7 +399,7 @@ msgstr "Hapus"
 msgid "Download"
 msgstr "Unduh"
 
-#: src/menu.tsx:198 src/dialogs/symlink.tsx:231
+#: src/menu.tsx:198 src/dialogs/symlink.tsx:232
 msgid "Create link"
 msgstr "Buat tautan"
 
@@ -559,23 +559,23 @@ msgstr "tautkan ke $0"
 msgid "Create link to $0"
 msgstr "Buat tautan ke $0"
 
-#: src/dialogs/symlink.tsx:157
+#: src/dialogs/symlink.tsx:158
 msgid "Target"
 msgstr "Target"
 
-#: src/dialogs/symlink.tsx:164
+#: src/dialogs/symlink.tsx:165
 msgid "Symlink name"
 msgstr "Nama tautan simbolik"
 
-#: src/dialogs/symlink.tsx:180
+#: src/dialogs/symlink.tsx:181
 msgid "Type"
 msgstr "Jenis"
 
-#: src/dialogs/symlink.tsx:184
+#: src/dialogs/symlink.tsx:185
 msgid "Absolute vs. Relative"
 msgstr "Absolut vs. Relatif"
 
-#: src/dialogs/symlink.tsx:188
+#: src/dialogs/symlink.tsx:189
 msgid ""
 "Absolute symlinks are ideal when referring to files or directories that "
 "won't move, such as system files."
@@ -583,7 +583,7 @@ msgstr ""
 "Tautan simbolik absolut ideal digunakan untuk merujuk pada berkas atau "
 "direktori yang tidak akan berpindah, seperti berkas sistem."
 
-#: src/dialogs/symlink.tsx:191
+#: src/dialogs/symlink.tsx:192
 msgid ""
 "Relative symlinks are useful when both a symlink and target might move at "
 "the same time, such as when renaming or moving a parent directory."
@@ -591,11 +591,11 @@ msgstr ""
 "Tautan simbolik relatif berguna ketika tautan dan target dapat berpindah "
 "bersamaan, seperti saat mengganti nama atau memindahkan direktori induk."
 
-#: src/dialogs/symlink.tsx:202
+#: src/dialogs/symlink.tsx:203
 msgid "Absolute"
 msgstr "Absolut"
 
-#: src/dialogs/symlink.tsx:209
+#: src/dialogs/symlink.tsx:210
 msgid "Relative"
 msgstr "Relatif"
 
@@ -612,7 +612,7 @@ msgstr "Nama berkas baru"
 msgid "New name"
 msgstr "Nama baru"
 
-#: src/dialogs/rename.tsx:101
+#: src/dialogs/rename.tsx:102
 msgid "Rename $0?"
 msgstr "Ganti nama $0?"
 
@@ -628,15 +628,15 @@ msgstr "Nama direktori terlalu panjang"
 msgid "Directory name cannot include a /"
 msgstr "Nama direktori tidak boleh mengandung /"
 
-#: src/dialogs/mkdir.tsx:96
+#: src/dialogs/mkdir.tsx:97
 msgid "Directory name"
 msgstr "Nama direktori"
 
-#: src/dialogs/mkdir.tsx:110
+#: src/dialogs/mkdir.tsx:111
 msgid "Directory owner"
 msgstr "Pemilik direktori"
 
-#: src/dialogs/mkdir.tsx:135 src/dialogs/create-file.tsx:208
+#: src/dialogs/mkdir.tsx:136 src/dialogs/create-file.tsx:208
 msgid "Create"
 msgstr "Buat"
 
@@ -784,7 +784,7 @@ msgstr ""
 msgid "Discard"
 msgstr "Buang"
 
-#: src/dialogs/create-file.tsx:163
+#: src/dialogs/create-file.tsx:164
 msgid "File name"
 msgstr "Nama berkas"
 
