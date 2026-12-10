@@ -36,7 +36,7 @@ jobs:
           git fetch --force origin ${TAG_VERSION}:refs/tags/${TAG_VERSION}
 
       - name: Build release
-        run: make dist node-cache
+        run: make dist
 
       - name: Create a release
         run: |

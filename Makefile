@@ -134,7 +134,7 @@ devel-uninstall:
 print-version:
 	@echo "$(VERSION)"
 
-dist: $(TARFILE)
+dist: $(TARFILE) $(NODE_CACHE)
 	@ls -1 $(TARFILE)
 
 # when building a distribution tarball, call bundler with a 'production' environment

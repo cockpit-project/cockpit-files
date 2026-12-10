@@ -18,7 +18,7 @@ srpm_build_deps:
 
 actions:
   post-upstream-clone:
-    - make node-cache dist
+    - make dist
 
   fix-spec-file:
     # our locally built tarballs are not on the upstream releases page, point to the local files
