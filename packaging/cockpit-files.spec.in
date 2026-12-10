@@ -54,7 +54,6 @@ sed -i 's/getRandomValues/randomFillSync/' node_modules/esbuild-wasm/wasm_exec.j
 %endif
 
 %build
-rm -rf dist
 NODE_ENV=production NODE_PATH=/usr/lib/node_modules ./build.js
 
 %install

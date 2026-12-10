@@ -148,7 +148,7 @@ $(TARFILE): $(DIST_TEST) $(SPEC) packaging/arch/PKGBUILD packaging/debian/change
 		--exclude packaging/$(SPEC).in --exclude test/reference \
 		$$(git ls-files | grep -v node_modules) \
 		$(COCKPIT_REPO_FILES) $(NODE_MODULES_TEST) $(DIST_TEST) $(SPEC) \
-		packaging/arch/PKGBUILD packaging/debian/changelog packaging/debian/copyright dist/
+		packaging/arch/PKGBUILD packaging/debian/changelog packaging/debian/copyright
 
 $(NODE_CACHE): $(NODE_MODULES_TEST)
 	XZ_OPT=$${XZ_OPT--e} tools/node-archive --check-arch-independent --xz -o '$@'
