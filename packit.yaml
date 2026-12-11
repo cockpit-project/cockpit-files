@@ -18,7 +18,7 @@ srpm_build_deps:
 
 actions:
   post-upstream-clone:
-    - make node-cache dist
+    - make dist
 
   fix-spec-file:
     # our locally built tarballs are not on the upstream releases page, point to the local files
@@ -58,6 +58,7 @@ jobs:
       fix-spec-file:
         - sh -exc "curl -L --fail -O https://github.com/cockpit-project/cockpit-files/releases/download/${PACKIT_PROJECT_VERSION}/${PACKIT_PROJECT_NAME_VERSION}.tar.xz"
         - sh -exc "curl -L --fail -O https://github.com/cockpit-project/cockpit-files/releases/download/${PACKIT_PROJECT_VERSION}/cockpit-files-node-${PACKIT_PROJECT_VERSION}.tar.xz"
+        - sh -exc "curl -L --fail -O https://github.com/cockpit-project/cockpit-files/releases/download/${PACKIT_PROJECT_VERSION}/cockpit-files-esbuild-${PACKIT_PROJECT_VERSION}.tar.xz"
 
   - job: copr_build
     trigger: commit
