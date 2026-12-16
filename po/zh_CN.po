@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 12:04+0000\n"
+"POT-Creation-Date: 2026-12-14 17:58+0000\n"
 "PO-Revision-Date: 2026-10-06 14:17+0000\n"
 "Last-Translator: Kung Kun <kun17.kung317@silomails.com>\n"
 "Language-Team: Chinese (Simplified) <https://translate.fedoraproject.org/"
@@ -209,7 +209,7 @@ msgid "Keep original"
 msgstr "保留原本的"
 
 #: src/upload-button.tsx:146 src/dialogs/delete.tsx:97
-#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:234
+#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:230
 #: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:138
 #: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/editor.tsx:270
 #: src/dialogs/editor.tsx:336 src/dialogs/create-file.tsx:211
@@ -396,7 +396,7 @@ msgstr "删除"
 msgid "Download"
 msgstr "下载"
 
-#: src/menu.tsx:198 src/dialogs/symlink.tsx:232
+#: src/menu.tsx:198 src/dialogs/symlink.tsx:228
 msgid "Create link"
 msgstr "创建链接"
 
@@ -564,36 +564,36 @@ msgstr "创建到 $0 的链接"
 msgid "Target"
 msgstr "目标"
 
-#: src/dialogs/symlink.tsx:165
+#: src/dialogs/symlink.tsx:161
 msgid "Symlink name"
 msgstr "符号链接名称"
 
-#: src/dialogs/symlink.tsx:181
+#: src/dialogs/symlink.tsx:177
 msgid "Type"
 msgstr "类型"
 
-#: src/dialogs/symlink.tsx:185
+#: src/dialogs/symlink.tsx:181
 msgid "Absolute vs. Relative"
 msgstr "绝对 vs. 相对"
 
-#: src/dialogs/symlink.tsx:189
+#: src/dialogs/symlink.tsx:185
 msgid ""
 "Absolute symlinks are ideal when referring to files or directories that "
 "won't move, such as system files."
 msgstr "绝对符号链接适合指向不会被移动的文件或目录，例如系统文件。"
 
-#: src/dialogs/symlink.tsx:192
+#: src/dialogs/symlink.tsx:188
 msgid ""
 "Relative symlinks are useful when both a symlink and target might move at "
 "the same time, such as when renaming or moving a parent directory."
 msgstr ""
 "相对符号链接适合符号链接与目标同时移动的场景，例如重命名或移动一父目录时。"
 
-#: src/dialogs/symlink.tsx:203
+#: src/dialogs/symlink.tsx:199
 msgid "Absolute"
 msgstr "绝对"
 
-#: src/dialogs/symlink.tsx:210
+#: src/dialogs/symlink.tsx:206
 msgid "Relative"
 msgstr "相对"
 

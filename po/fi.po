@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 12:04+0000\n"
+"POT-Creation-Date: 2026-12-14 17:58+0000\n"
 "PO-Revision-Date: 2026-08-06 13:17+0000\n"
 "Last-Translator: Jan Kuparinen <copper_fin@hotmail.com>\n"
 "Language-Team: Finnish <https://translate.fedoraproject.org/projects/cockpit/"
@@ -212,7 +212,7 @@ msgid "Keep original"
 msgstr "Säilytä alkuperäinen"
 
 #: src/upload-button.tsx:146 src/dialogs/delete.tsx:97
-#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:234
+#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:230
 #: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:138
 #: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/editor.tsx:270
 #: src/dialogs/editor.tsx:336 src/dialogs/create-file.tsx:211
@@ -400,7 +400,7 @@ msgstr "Poista"
 msgid "Download"
 msgstr "Lataus"
 
-#: src/menu.tsx:198 src/dialogs/symlink.tsx:232
+#: src/menu.tsx:198 src/dialogs/symlink.tsx:228
 msgid "Create link"
 msgstr "Luo linkki"
 
@@ -564,19 +564,19 @@ msgstr "Luo linkki $0:iin"
 msgid "Target"
 msgstr "Kohde"
 
-#: src/dialogs/symlink.tsx:165
+#: src/dialogs/symlink.tsx:161
 msgid "Symlink name"
 msgstr "Symbolisen linkin nimi"
 
-#: src/dialogs/symlink.tsx:181
+#: src/dialogs/symlink.tsx:177
 msgid "Type"
 msgstr "Tyyppi"
 
-#: src/dialogs/symlink.tsx:185
+#: src/dialogs/symlink.tsx:181
 msgid "Absolute vs. Relative"
 msgstr "Absoluuttinen vs. suhteellinen"
 
-#: src/dialogs/symlink.tsx:189
+#: src/dialogs/symlink.tsx:185
 msgid ""
 "Absolute symlinks are ideal when referring to files or directories that "
 "won't move, such as system files."
@@ -584,7 +584,7 @@ msgstr ""
 "Absoluuttiset symbolilinkit ovat ihanteellisia, kun viitataan tiedostoihin "
 "tai hakemistoihin, jotka eivät liiku, kuten järjestelmätiedostot."
 
-#: src/dialogs/symlink.tsx:192
+#: src/dialogs/symlink.tsx:188
 msgid ""
 "Relative symlinks are useful when both a symlink and target might move at "
 "the same time, such as when renaming or moving a parent directory."
@@ -593,11 +593,11 @@ msgstr ""
 "että kohde voivat liikkua samanaikaisesti, esimerkiksi kun nimetään "
 "uudelleen tai siirretään ylähakemistoa."
 
-#: src/dialogs/symlink.tsx:203
+#: src/dialogs/symlink.tsx:199
 msgid "Absolute"
 msgstr "Absoluuttinen"
 
-#: src/dialogs/symlink.tsx:210
+#: src/dialogs/symlink.tsx:206
 msgid "Relative"
 msgstr "Suhteellinen"
 
