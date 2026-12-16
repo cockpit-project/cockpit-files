@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 12:04+0000\n"
+"POT-Creation-Date: 2026-12-14 17:58+0000\n"
 "PO-Revision-Date: 2025-07-18 05:53+0000\n"
 "Last-Translator: Abdullah Albaroty <albaroty@gmail.com>\n"
 "Language-Team: Arabic <https://translate.fedoraproject.org/projects/cockpit/"
@@ -218,7 +218,7 @@ msgid "Keep original"
 msgstr "حافظ على الأصل"
 
 #: src/upload-button.tsx:146 src/dialogs/delete.tsx:97
-#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:234
+#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:230
 #: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:138
 #: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/editor.tsx:270
 #: src/dialogs/editor.tsx:336 src/dialogs/create-file.tsx:211
@@ -406,7 +406,7 @@ msgstr "حذف"
 msgid "Download"
 msgstr "نزِّل"
 
-#: src/menu.tsx:198 src/dialogs/symlink.tsx:232
+#: src/menu.tsx:198 src/dialogs/symlink.tsx:228
 msgid "Create link"
 msgstr "إنشاء رابط"
 
@@ -574,19 +574,19 @@ msgstr "إنشاء رابط إلى $0"
 msgid "Target"
 msgstr "الهدف"
 
-#: src/dialogs/symlink.tsx:165
+#: src/dialogs/symlink.tsx:161
 msgid "Symlink name"
 msgstr "اسم الرابط الرمزي"
 
-#: src/dialogs/symlink.tsx:181
+#: src/dialogs/symlink.tsx:177
 msgid "Type"
 msgstr "النوع"
 
-#: src/dialogs/symlink.tsx:185
+#: src/dialogs/symlink.tsx:181
 msgid "Absolute vs. Relative"
 msgstr "المطلق مقابل النسبي"
 
-#: src/dialogs/symlink.tsx:189
+#: src/dialogs/symlink.tsx:185
 msgid ""
 "Absolute symlinks are ideal when referring to files or directories that "
 "won't move, such as system files."
@@ -594,7 +594,7 @@ msgstr ""
 "تعتبر الروابط الرمزية المطلقة نموذجية عند الإشارة إلى الملفات أو الدلائل "
 "التي لن تتحرك، مثل ملفات النظام."
 
-#: src/dialogs/symlink.tsx:192
+#: src/dialogs/symlink.tsx:188
 msgid ""
 "Relative symlinks are useful when both a symlink and target might move at "
 "the same time, such as when renaming or moving a parent directory."
@@ -602,11 +602,11 @@ msgstr ""
 "الروابط الرمزية النسبية مفيدة عندما يكون كلٌ من الرابط والهدف معرضين للحركة "
 "في نفس الوقت، كما هو الحال عند إعادة تسمية أو نقل الدليل الأب."
 
-#: src/dialogs/symlink.tsx:203
+#: src/dialogs/symlink.tsx:199
 msgid "Absolute"
 msgstr "مطلق"
 
-#: src/dialogs/symlink.tsx:210
+#: src/dialogs/symlink.tsx:206
 msgid "Relative"
 msgstr "نسبي"
 

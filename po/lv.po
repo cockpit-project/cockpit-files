@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 12:04+0000\n"
-"PO-Revision-Date: 2026-12-03 15:52+0000\n"
+"POT-Creation-Date: 2026-12-14 17:58+0000\n"
+"PO-Revision-Date: 2026-12-11 17:08+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-files/lv/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src/index.html:8
 msgid "Cockpit Files"
@@ -207,7 +207,7 @@ msgid "Keep original"
 msgstr "Paturēt sākotnējo"
 
 #: src/upload-button.tsx:146 src/dialogs/delete.tsx:97
-#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:234
+#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:230
 #: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:138
 #: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/editor.tsx:270
 #: src/dialogs/editor.tsx:336 src/dialogs/create-file.tsx:211
@@ -224,7 +224,7 @@ msgstr "Augšupielādes kļūda"
 
 #: src/upload-button.tsx:324
 msgid "Unable to move uploaded file to final destination"
-msgstr "Neizdodas pārvietot augšupielādēto datni uz mērķi"
+msgstr "Neizdodas pārvietot augšupielādēto datni uz galamērķi"
 
 #: src/upload-button.tsx:346
 msgid "Cancelled"
@@ -395,7 +395,7 @@ msgstr "Dzēst"
 msgid "Download"
 msgstr "Lejupielādēt"
 
-#: src/menu.tsx:198 src/dialogs/symlink.tsx:232
+#: src/menu.tsx:198 src/dialogs/symlink.tsx:228
 msgid "Create link"
 msgstr "Izveidot saiti"
 
@@ -559,19 +559,19 @@ msgstr "Izveidot saiti uz $0"
 msgid "Target"
 msgstr "Mērķis"
 
-#: src/dialogs/symlink.tsx:165
+#: src/dialogs/symlink.tsx:161
 msgid "Symlink name"
 msgstr "Simboliskās saites nosaukums"
 
-#: src/dialogs/symlink.tsx:181
+#: src/dialogs/symlink.tsx:177
 msgid "Type"
 msgstr "Tips"
 
-#: src/dialogs/symlink.tsx:185
+#: src/dialogs/symlink.tsx:181
 msgid "Absolute vs. Relative"
 msgstr "Absolūtā vai relatīvā"
 
-#: src/dialogs/symlink.tsx:189
+#: src/dialogs/symlink.tsx:185
 msgid ""
 "Absolute symlinks are ideal when referring to files or directories that "
 "won't move, such as system files."
@@ -579,7 +579,7 @@ msgstr ""
 "Absolūtās simboliskās saites ir ideālas, ja tās norāda uz datnēm vai mapēm, "
 "kas netiks pārvietotas, piemēram, sistēmas datnēm."
 
-#: src/dialogs/symlink.tsx:192
+#: src/dialogs/symlink.tsx:188
 msgid ""
 "Relative symlinks are useful when both a symlink and target might move at "
 "the same time, such as when renaming or moving a parent directory."
@@ -587,11 +587,11 @@ msgstr ""
 "Relatīvās simboliskās saites noder, ja gan simboliskā saite, gan mērķis var "
 "tikt pārvietoti vienlaikus, piemēram, pārdēvējot vai pārvietojot vecākmapi."
 
-#: src/dialogs/symlink.tsx:203
+#: src/dialogs/symlink.tsx:199
 msgid "Absolute"
 msgstr "Absolūtā"
 
-#: src/dialogs/symlink.tsx:210
+#: src/dialogs/symlink.tsx:206
 msgid "Relative"
 msgstr "Relatīvā"
 
@@ -654,7 +654,7 @@ msgid ""
 "changed to match the destination directory."
 msgstr ""
 "Ielīmējamajām datnēm ir cits īpašnieks. Pēc noklusējuma īpašumtiesības tiks "
-"mainītas atbilstoši mērķa mapei."
+"mainītas atbilstoši galamērķa mapei."
 
 #: src/dialogs/copyPasteOwnership.tsx:190
 msgid "New owner"

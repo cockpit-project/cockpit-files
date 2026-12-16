@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 12:04+0000\n"
+"POT-Creation-Date: 2026-12-14 17:58+0000\n"
 "PO-Revision-Date: 2026-12-04 20:18+0000\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <https://translate.fedoraproject.org/projects/"
@@ -214,7 +214,7 @@ msgid "Keep original"
 msgstr "Păstrează originalul"
 
 #: src/upload-button.tsx:146 src/dialogs/delete.tsx:97
-#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:234
+#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:230
 #: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:138
 #: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/editor.tsx:270
 #: src/dialogs/editor.tsx:336 src/dialogs/create-file.tsx:211
@@ -402,7 +402,7 @@ msgstr "Șterge"
 msgid "Download"
 msgstr "Descărcare"
 
-#: src/menu.tsx:198 src/dialogs/symlink.tsx:232
+#: src/menu.tsx:198 src/dialogs/symlink.tsx:228
 msgid "Create link"
 msgstr "Creează o legătură"
 
@@ -566,19 +566,19 @@ msgstr "Creează o legătură la $0"
 msgid "Target"
 msgstr "Ținta"
 
-#: src/dialogs/symlink.tsx:165
+#: src/dialogs/symlink.tsx:161
 msgid "Symlink name"
 msgstr "Nume legătură simbolică"
 
-#: src/dialogs/symlink.tsx:181
+#: src/dialogs/symlink.tsx:177
 msgid "Type"
 msgstr "Tip"
 
-#: src/dialogs/symlink.tsx:185
+#: src/dialogs/symlink.tsx:181
 msgid "Absolute vs. Relative"
 msgstr "Absolută vs. relativă"
 
-#: src/dialogs/symlink.tsx:189
+#: src/dialogs/symlink.tsx:185
 msgid ""
 "Absolute symlinks are ideal when referring to files or directories that "
 "won't move, such as system files."
@@ -586,7 +586,7 @@ msgstr ""
 "Legăturile simbolice absolute sunt ideale atunci când se face referire la "
 "fișiere sau directoare care nu se vor muta, cum ar fi fișierele de sistem."
 
-#: src/dialogs/symlink.tsx:192
+#: src/dialogs/symlink.tsx:188
 msgid ""
 "Relative symlinks are useful when both a symlink and target might move at "
 "the same time, such as when renaming or moving a parent directory."
@@ -595,11 +595,11 @@ msgstr ""
 "simbolică, cât și destinația pot fi mutate în același timp, de exemplu "
 "atunci când se redenumește sau se mută un director părinte."
 
-#: src/dialogs/symlink.tsx:203
+#: src/dialogs/symlink.tsx:199
 msgid "Absolute"
 msgstr "Absolută"
 
-#: src/dialogs/symlink.tsx:210
+#: src/dialogs/symlink.tsx:206
 msgid "Relative"
 msgstr "Relativă"
 

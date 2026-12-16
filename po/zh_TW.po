@@ -14,8 +14,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 12:04+0000\n"
-"PO-Revision-Date: 2026-10-23 09:18+0000\n"
+"POT-Creation-Date: 2026-12-14 17:58+0000\n"
+"PO-Revision-Date: 2026-12-15 17:01+0000\n"
 "Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
 "memory@weblate.org>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
@@ -25,7 +25,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.10.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: src/index.html:8
 msgid "Cockpit Files"
@@ -58,7 +58,7 @@ msgstr "名稱"
 
 #: src/files-card-body.tsx:579 src/files-card-body.tsx:696 src/header.tsx:64
 msgid "Size"
-msgstr "大小"
+msgstr "占用大小"
 
 #: src/files-card-body.tsx:583 src/files-card-body.tsx:703 src/header.tsx:75
 msgid "Modified"
@@ -68,7 +68,7 @@ msgstr "被修改"
 #: src/files-card-body.tsx:711 src/header.tsx:86 src/files-footer-detail.tsx:80
 #: src/dialogs/permissions.tsx:319 src/dialogs/create-file.tsx:185
 msgid "Owner"
-msgstr "擁有者"
+msgstr "擁有人"
 
 #: src/files-card-body.tsx:593 src/files-card-body.tsx:718 src/header.tsx:97
 msgid "Permissions"
@@ -79,8 +79,6 @@ msgid "Folder"
 msgstr "折疊"
 
 #: src/files-card-body.tsx:624
-#, fuzzy
-#| msgid "Files"
 msgid "File"
 msgstr "檔案"
 
@@ -212,7 +210,7 @@ msgid "Keep original"
 msgstr "保留原本的"
 
 #: src/upload-button.tsx:146 src/dialogs/delete.tsx:97
-#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:234
+#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:230
 #: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:138
 #: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/editor.tsx:270
 #: src/dialogs/editor.tsx:336 src/dialogs/create-file.tsx:211
@@ -221,7 +219,7 @@ msgstr "取消"
 
 #: src/upload-button.tsx:278
 msgid "Failed"
-msgstr "失敗"
+msgstr "己失敗"
 
 #: src/upload-button.tsx:322 src/upload-button.tsx:352
 msgid "Upload error"
@@ -400,7 +398,7 @@ msgstr "刪除"
 msgid "Download"
 msgstr "下載"
 
-#: src/menu.tsx:198 src/dialogs/symlink.tsx:232
+#: src/menu.tsx:198 src/dialogs/symlink.tsx:228
 msgid "Create link"
 msgstr "建立連結"
 
@@ -437,16 +435,12 @@ msgid "Bookmarks"
 msgstr "書籤"
 
 #: src/files-breadcrumbs.tsx:161
-#, fuzzy
-#| msgid "Bookmarks"
 msgid "Bookmarked"
 msgstr "書籤"
 
 #: src/files-breadcrumbs.tsx:161
-#, fuzzy
-#| msgid "Add to bookmarks"
 msgid "Not bookmarked"
-msgstr "新增至書籤"
+msgstr "尚未加入書籤"
 
 #: src/files-breadcrumbs.tsx:236
 msgid "Filesystem"
@@ -494,7 +488,7 @@ msgstr "強制刪除 $0"
 
 #: src/dialogs/delete.tsx:51
 msgid "Delete $0?"
-msgstr "刪除 $0 ？"
+msgstr "刪除 $0?"
 
 #: src/dialogs/permissions.tsx:235
 msgid "No access"
@@ -568,25 +562,25 @@ msgstr "建立至 $0 的連結"
 msgid "Target"
 msgstr "目標"
 
-#: src/dialogs/symlink.tsx:165
+#: src/dialogs/symlink.tsx:161
 msgid "Symlink name"
 msgstr "符號連結名稱"
 
-#: src/dialogs/symlink.tsx:181
+#: src/dialogs/symlink.tsx:177
 msgid "Type"
 msgstr "類型"
 
-#: src/dialogs/symlink.tsx:185
+#: src/dialogs/symlink.tsx:181
 msgid "Absolute vs. Relative"
 msgstr "絕對 vs. 相對"
 
-#: src/dialogs/symlink.tsx:189
+#: src/dialogs/symlink.tsx:185
 msgid ""
 "Absolute symlinks are ideal when referring to files or directories that "
 "won't move, such as system files."
 msgstr "絕對符號連結適合指向不會被移動的檔案或目錄，例如系統檔案。"
 
-#: src/dialogs/symlink.tsx:192
+#: src/dialogs/symlink.tsx:188
 msgid ""
 "Relative symlinks are useful when both a symlink and target might move at "
 "the same time, such as when renaming or moving a parent directory."
@@ -594,11 +588,11 @@ msgstr ""
 "相對符號連結在符號連結與目標同時都可能被移動時相當有用，如重新命名或移動上層"
 "目錄時。"
 
-#: src/dialogs/symlink.tsx:203
+#: src/dialogs/symlink.tsx:199
 msgid "Absolute"
 msgstr "絕對"
 
-#: src/dialogs/symlink.tsx:210
+#: src/dialogs/symlink.tsx:206
 msgid "Relative"
 msgstr "相對"
 
@@ -709,10 +703,8 @@ msgid "Select all"
 msgstr "全選"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:131
-#, fuzzy
-#| msgid "Remove current directory"
 msgid "Save current file"
-msgstr "移除目前的目錄"
+msgstr "儲存目前的檔案"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:135
 msgid "Close editor"
@@ -776,10 +768,8 @@ msgid "The file was deleted after it was opened, saving will recreate it."
 msgstr "該檔案在開啟後已遭刪除，若進行儲存操作，系統將自動重新建立該檔案。"
 
 #: src/dialogs/editor.tsx:291
-#, fuzzy
-#| msgid "The file has changed on disk"
 msgid "The file has changed on disk between when it was opened and now"
-msgstr "該檔案已在磁碟上被變更"
+msgstr "自檔案開啟以來，該檔案在磁碟上的內容已發生變更"
 
 #: src/dialogs/editor.tsx:296
 msgid "$0 has unsaved changes and which will be permanently lost if discarded."
