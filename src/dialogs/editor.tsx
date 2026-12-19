@@ -19,16 +19,31 @@ import { debounce } from "throttle-debounce";
 
 import cockpit from 'cockpit';
 import { EventEmitter } from 'cockpit/event.ts';
-import { basename } from "cockpit-path";
+import { basename, dirname } from "cockpit-path";
 import type { Dialogs, DialogResult } from 'dialogs';
 import { fmt_to_fragments } from 'utils';
+
+import type { FolderFileInfo } from '../common.ts';
+import { downloadFile } from '../download.tsx';
 
 import "./editor.css";
 
 const _ = cockpit.gettext;
 
 // 1MB
-export const MAX_EDITOR_FILE_SIZE = 1000000;
+const MAX_EDITOR_FILE_SIZE = 1000000;
+
+// Only allow code, text and unknown file types as we detect things by
+// extensions, so not allowing unknown file types would disallow one
+// from editing for example /etc/hostname
+const EDITABLE_CATEGORY_CLASSES = ["code-file", "text-file", "file"];
+
+export function can_open_in_editor(file: FolderFileInfo): boolean {
+    return file.type === "reg" &&
+        EDITABLE_CATEGORY_CLASSES.includes(file.category?.class || "") &&
+        file.size !== undefined &&
+        file.size < MAX_EDITOR_FILE_SIZE;
+}
 
 class EditorState {
     /* eslint-disable-next-line @typescript-eslint/no-explicit-any */
@@ -39,6 +54,7 @@ class EditorState {
     tag_now: string | null = null; // the one on disk
     basename: string = '';
     content: string = '';
+    binary: boolean = false; // content looks binary
     writable: boolean = false;
 }
 
@@ -53,9 +69,27 @@ function translate_error(error: any) {
     }
 }
 
+// Binary = a NUL byte or undecodable UTF-8, the heuristic git uses for buffers.
+function buffer_is_binary(bytes: Uint8Array): boolean {
+    if (bytes.includes(0))
+        return true;
+
+    try {
+        new TextDecoder("utf-8", { fatal: true }).decode(bytes);
+        return false;
+    } catch {
+        return true;
+    }
+}
+
+function decode_text(bytes: Uint8Array): string {
+    return new TextDecoder().decode(bytes);
+}
+
 class Editor extends EventEmitter<{ updated(state: EditorState): void }> {
-    file: cockpit.FileHandle<string>;
+    file: cockpit.FileHandle<Uint8Array>;
     state: EditorState;
+    bytes: Uint8Array | null = null; // kept for "Open anyway"
 
     update(updates: Partial<EditorState>) {
         Object.assign(this.state, updates);
@@ -69,15 +103,28 @@ class Editor extends EventEmitter<{ updated(state: EditorState): void }> {
     load_file() {
         // Can't do this async because we can't get the tag via await
         this.file.read()
-                .then(((content: string, tag: string) => {
-                    this.update({ content, tag_now: tag, tag_at_load: tag, error: null });
+                .then(((bytes: Uint8Array, tag: string) => {
+                    this.bytes = bytes;
+                    const binary = buffer_is_binary(bytes);
+                    this.update({
+                        content: binary ? "" : decode_text(bytes),
+                        binary,
+                        tag_now: tag,
+                        tag_at_load: tag,
+                        error: null
+                    });
                 }) as any /* eslint-disable-line @typescript-eslint/no-explicit-any */)
                 .catch(error => this.update({ error }));
     }
 
+    open_anyway() {
+        if (this.bytes)
+            this.update({ content: decode_text(this.bytes), binary: false });
+    }
+
     constructor(filename: string) {
         super();
-        this.file = cockpit.file(filename, { max_read_size: MAX_EDITOR_FILE_SIZE, superuser: "try" });
+        this.file = cockpit.file(filename, { binary: true, max_read_size: MAX_EDITOR_FILE_SIZE, superuser: "try" });
         this.state = new EditorState();
         this.state.basename = basename(filename);
 
@@ -87,7 +134,7 @@ class Editor extends EventEmitter<{ updated(state: EditorState): void }> {
                 .then(() => this.update({ writable: true }))
                 .catch(() => this.update({ writable: false }));
 
-        const handle_watch = debounce(500, (_content: string | null, tag_now: string | null) => {
+        const handle_watch = debounce(500, (_content: Uint8Array | null, tag_now: string | null) => {
             this.update({ tag_now });
         });
 
@@ -105,7 +152,7 @@ class Editor extends EventEmitter<{ updated(state: EditorState): void }> {
             const content_with_nl = content && !content.endsWith('\n') ? content + '\n' : content;
 
             this.update({ saving: true });
-            const tag = await this.file.replace(content_with_nl, this.state.tag_now);
+            const tag = await this.file.replace(new TextEncoder().encode(content_with_nl), this.state.tag_now);
             this.update({ saving: false, modified: false, tag_now: tag, tag_at_load: tag });
         } catch (exc: any /* eslint-disable-line @typescript-eslint/no-explicit-any */) {
             this.update({ error: exc, saving: false });
@@ -117,13 +164,16 @@ class Editor extends EventEmitter<{ updated(state: EditorState): void }> {
     }
 }
 
-export const EditFileModal = ({ dialogResult, editor } : {
+export const EditFileModal = ({ dialogResult, editor, path } : {
     dialogResult: DialogResult<void>,
     editor: Editor,
+    path: string,
 }) => {
     const [last_tag, setLastTag] = React.useState<string | null>(null);
     const [state, setState] = React.useState(editor.state);
     const [promptDiscardChanges, setPromptDiscardChanges] = React.useState(false);
+    // Download deferred until the dialog really closes
+    const downloadAfterClose = React.useRef(false);
 
     React.useEffect(() => {
         editor.on("updated", (state) => {
@@ -147,18 +197,39 @@ export const EditFileModal = ({ dialogResult, editor } : {
         }
     }, [modified]);
 
+    const closeEditor = React.useCallback(() => {
+        const wantDownload = downloadAfterClose.current;
+        downloadAfterClose.current = false;
+        dialogResult.resolve();
+        if (wantDownload)
+            downloadFile(dirname(path), { name: state.basename });
+    }, [dialogResult, path, state.basename]);
+
     const tryClose = React.useCallback(() => {
         if (state?.modified) {
             setTimeout(setPromptDiscardChanges, 0, true);
         } else {
-            dialogResult.resolve();
+            closeEditor();
         }
-    }, [state, setPromptDiscardChanges, dialogResult]);
+    }, [state, setPromptDiscardChanges, closeEditor]);
 
     const saveThenClose = React.useCallback(async () => {
         await editor.save();
+        closeEditor();
+    }, [editor, closeEditor]);
+
+    const startDownload = React.useCallback(() => {
+        downloadAfterClose.current = true;
+        if (state?.modified)
+            setTimeout(setPromptDiscardChanges, 0, true);
+        else
+            closeEditor();
+    }, [state, setPromptDiscardChanges, closeEditor]);
+
+    const downloadAndClose = React.useCallback(() => {
         dialogResult.resolve();
-    }, [editor, dialogResult]);
+        downloadFile(dirname(path), { name: state.basename });
+    }, [dialogResult, path, state.basename]);
 
     React.useEffect(() => {
         const onKeyDown = promptDiscardChanges
@@ -171,7 +242,8 @@ export const EditFileModal = ({ dialogResult, editor } : {
             : function (event: KeyboardEvent) {
                 if ((event.ctrlKey || event.metaKey) && ["s", "S"].includes(event.key)) {
                     event.preventDefault();
-                    editor.save();
+                    if (!editor.state.binary)
+                        editor.save();
                 }
             };
 
@@ -232,43 +304,85 @@ export const EditFileModal = ({ dialogResult, editor } : {
                               </>
                           }
                         />}
+                        {state.binary &&
+                        <Alert
+                          className="file-editor-alert"
+                          variant="warning"
+                          isInline
+                          title={_("This doesn't appear to be a text file")}
+                        >
+                            {fmt_to_fragments(
+                                /* Translators: $0 represents a filename */
+                                _("Editing $0 in the text editor may damage its contents. Open anyway?"),
+                                boldBasename
+                            )}
+                        </Alert>}
+                        {!state.binary &&
                         <TextArea
                           id="editor-text-area"
                           className="file-editor"
                           isDisabled={!state.writable}
                           value={state.content}
                           onChange={(_ev, content) => editor.modify(content)}
-                        />
+                        />}
                     </Stack>
                 </ModalBody>
                 <ModalFooter>
-                    {change_conflict && !file_removed &&
-                    <Button
-                      variant="warning"
-                      onClick={() => editor.save()}
-                    >
-                        {_("Overwrite")}
-                    </Button>}
-                    {state?.writable && (!change_conflict || file_removed) &&
-                    <Button
-                      ouiaId="save-file"
-                      variant="primary"
-                      isDisabled={
-                          !editor ||
-                            state.saving ||
-                            !modified ||
-                            !state.writable
-                      }
-                      onClick={() => editor.save()}
-                    >
-                        {_("Save")}
-                    </Button>}
-                    <Button
-                      ouiaId="cancel-save" variant={state.writable ? "link" : "secondary"}
-                      onClick={() => tryClose()}
-                    >
-                        {modified ? _("Cancel") : _("Close")}
-                    </Button>
+                    {state.binary &&
+                    <>
+                        <Button
+                          ouiaId="open-anyway"
+                          variant="warning"
+                          onClick={() => editor.open_anyway()}
+                        >
+                            {_("Open anyway")}
+                        </Button>
+                        <Button
+                          ouiaId="download-file"
+                          variant="secondary"
+                          onClick={downloadAndClose}
+                        >
+                            {_("Download")}
+                        </Button>
+                        <Button variant="link" onClick={() => tryClose()}>{_("Cancel")}</Button>
+                    </>}
+                    {!state.binary &&
+                    <>
+                        {change_conflict && !file_removed &&
+                        <Button
+                          variant="warning"
+                          onClick={() => editor.save()}
+                        >
+                            {_("Overwrite")}
+                        </Button>}
+                        {state?.writable && (!change_conflict || file_removed) &&
+                        <Button
+                          ouiaId="save-file"
+                          variant="primary"
+                          isDisabled={
+                              !editor ||
+                                state.saving ||
+                                !modified ||
+                                !state.writable
+                          }
+                          onClick={() => editor.save()}
+                        >
+                            {_("Save")}
+                        </Button>}
+                        <Button
+                          ouiaId="download-file"
+                          variant="secondary"
+                          onClick={startDownload}
+                        >
+                            {_("Download")}
+                        </Button>
+                        <Button
+                          ouiaId="cancel-save" variant={state.writable ? "link" : "secondary"}
+                          onClick={() => tryClose()}
+                        >
+                            {modified ? _("Cancel") : _("Close")}
+                        </Button>
+                    </>}
                 </ModalFooter>
             </Modal>
 
@@ -276,7 +390,10 @@ export const EditFileModal = ({ dialogResult, editor } : {
               id="file-editor-prompt-modal"
               variant={ModalVariant.small}
               isOpen={promptDiscardChanges}
-              onClose={() => setTimeout(setPromptDiscardChanges, 0, false)}
+              onClose={() => {
+                  downloadAfterClose.current = false;
+                  setTimeout(setPromptDiscardChanges, 0, false);
+              }}
             >
                 <ModalHeader titleIconVariant={TrashIcon} title={_("Save changes?")} />
                 <ModalBody id="file-editor-prompt-modal-body">
@@ -324,14 +441,18 @@ export const EditFileModal = ({ dialogResult, editor } : {
                       ouiaId="prompt-discard-changes"
                       key="discard" variant="secondary"
                       isDanger isDisabled={state.saving}
-                      onClick={() => dialogResult.resolve()}
+                      onClick={closeEditor}
                     >
                         {_("Discard")}
                     </Button>
                     <Button
                       ouiaId="prompt-cancel-changes"
                       key="cancel" variant="link"
-                      isDisabled={state.saving} onClick={() => setPromptDiscardChanges(false)}
+                      isDisabled={state.saving}
+                      onClick={() => {
+                          downloadAfterClose.current = false;
+                          setPromptDiscardChanges(false);
+                      }}
                     >
                         {_("Cancel")}
                     </Button>
@@ -343,5 +464,5 @@ export const EditFileModal = ({ dialogResult, editor } : {
 
 export function edit_file(dialogs: Dialogs, path: string) {
     const editor = new Editor(path);
-    dialogs.run(EditFileModal, { editor });
+    dialogs.run(EditFileModal, { editor, path });
 }
