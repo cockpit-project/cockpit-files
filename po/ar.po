@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 17:58+0000\n"
+"POT-Creation-Date: 2026-12-28 10:21+0000\n"
 "PO-Revision-Date: 2025-07-18 05:53+0000\n"
 "Last-Translator: Abdullah Albaroty <albaroty@gmail.com>\n"
 "Language-Team: Arabic <https://translate.fedoraproject.org/projects/cockpit/"
@@ -31,152 +31,13 @@ msgstr ""
 msgid "Cockpit Files"
 msgstr "ملفات Cockpit"
 
-#: src/files-card-body.tsx:550
-msgid "No matching results"
-msgstr "لا نتائج مطابقة"
+#: src/files-folder-view.tsx:156
+msgid "Drop files to upload"
+msgstr "أسقط الملفات للتحميل"
 
-#: src/files-card-body.tsx:551
-msgid "Clear filter"
-msgstr "إزالة عامل التصفية"
-
-#: src/files-card-body.tsx:558
-msgid "Directory is empty"
-msgstr "الدليل فارغ"
-
-#: src/files-card-body.tsx:563
-msgid "$0 item is hidden"
-msgid_plural "$0 items are hidden"
-msgstr[0] "لا عنصر مخفي"
-msgstr[1] "عنصر واحد مخفي"
-msgstr[2] "عنصران مخفيان"
-msgstr[3] "$0 عناصر مخفية"
-msgstr[4] "$0 عنصراً مخفياً"
-msgstr[5] "$0 عنصراً مخفياً"
-
-#: src/files-card-body.tsx:566 src/header.tsx:271
-msgid "Show hidden items"
-msgstr "أظهر العناصر المخفية"
-
-#: src/files-card-body.tsx:578 src/header.tsx:53
-msgid "Name"
-msgstr "الاسم"
-
-#: src/files-card-body.tsx:579 src/files-card-body.tsx:696 src/header.tsx:64
-msgid "Size"
-msgstr "الحجم"
-
-#: src/files-card-body.tsx:583 src/files-card-body.tsx:703 src/header.tsx:75
-msgid "Modified"
-msgstr "مُعدَّل"
-
-#: src/files-card-body.tsx:588 src/files-card-body.tsx:635
-#: src/files-card-body.tsx:711 src/header.tsx:86 src/files-footer-detail.tsx:80
-#: src/dialogs/permissions.tsx:319 src/dialogs/create-file.tsx:185
-msgid "Owner"
-msgstr "المالك"
-
-#: src/files-card-body.tsx:593 src/files-card-body.tsx:718 src/header.tsx:97
-msgid "Permissions"
-msgstr "الصلاحيات"
-
-#: src/files-card-body.tsx:622
-msgid "Folder"
-msgstr ""
-
-#: src/files-card-body.tsx:624
-#, fuzzy
-#| msgid "Files"
-msgid "File"
-msgstr "الملفات"
-
-#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
-#: src/files-footer-detail.tsx:152 src/dialogs/permissions.tsx:334
-msgid "Group"
-msgstr "مجموعة"
-
-#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
-msgid "Others"
-msgstr "الآخرون"
-
-#: src/header.tsx:56
-msgid "A-Z"
-msgstr "A-Z"
-
-#: src/header.tsx:60
-msgid "Z-A"
-msgstr "Z-A"
-
-#: src/header.tsx:67
-msgid "Largest size"
-msgstr "أكبر حجم"
-
-#: src/header.tsx:71
-msgid "Smallest size"
-msgstr "أصغر حجم"
-
-#: src/header.tsx:78
-msgid "First modified"
-msgstr "التعديل الأول"
-
-#: src/header.tsx:82
-msgid "Last modified"
-msgstr "آخر تعديل"
-
-#: src/header.tsx:89
-msgid "Owner ascending"
-msgstr "مالك (تصاعدي)"
-
-#: src/header.tsx:93
-msgid "Owner descending"
-msgstr "مالك (تنازلي)"
-
-#: src/header.tsx:100
-msgid "Most permissive"
-msgstr "الأكثر تَساهُلًا"
-
-#: src/header.tsx:104
-msgid "Least permissive"
-msgstr "أقل تساهلاً"
-
-#: src/header.tsx:152
-msgid "Show keyboard shortcuts"
-msgstr "أظهر اختصارات لوحة المفاتيح"
-
-#: src/header.tsx:177
-msgid "Filter directory"
-msgstr "دليل التصفية"
-
-#: src/header.tsx:240
-msgid "Display as a list"
-msgstr "إظهار كقائمة"
-
-#: src/header.tsx:241
-msgid "Display as a grid"
-msgstr "إظهار كشبكة"
-
-#: src/header.tsx:258
-msgid "Sort"
-msgstr "ترتيب"
-
-#: src/header.tsx:271
-msgid "Hide hidden items"
-msgstr "اخفِ العناصر المخفية"
-
-#: src/files-footer-detail.tsx:36
-msgid "$0 files selected"
-msgstr "$0 ملفاً محدداً"
-
-#: src/files-footer-detail.tsx:64
-msgid "Directory contains $0 directories, $1 files"
-msgstr "الدليل يحوي على $0 دلائل، $1 ملفات"
-
-#: src/files-footer-detail.tsx:65
-msgid "Directory contains $0 directories, $1 files, $2 hidden"
-msgstr "المجلد يحتوي على $0 مجلدات، $1 ملفات $2 مخفية"
-
-#: src/files-footer-detail.tsx:144
-msgid "User"
-msgstr "المستخدم"
+#: src/files-folder-view.tsx:164
+msgid "Cannot drop files, another upload is already in progress"
+msgstr "لا يمكن إسقاط الملفات، هناك تحميل آخر قيد المعالجة بالفعل"
 
 #: src/upload-button.tsx:56
 msgid "$0 files"
@@ -217,11 +78,11 @@ msgstr "استبدل"
 msgid "Keep original"
 msgstr "حافظ على الأصل"
 
-#: src/upload-button.tsx:146 src/dialogs/delete.tsx:97
-#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:230
-#: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:138
-#: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/editor.tsx:270
-#: src/dialogs/editor.tsx:336 src/dialogs/create-file.tsx:211
+#: src/upload-button.tsx:146 src/dialogs/symlink.tsx:230
+#: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/permissions.tsx:424
+#: src/dialogs/delete.tsx:97 src/dialogs/rename.tsx:87
+#: src/dialogs/create-file.tsx:211 src/dialogs/mkdir.tsx:138
+#: src/dialogs/editor.tsx:270 src/dialogs/editor.tsx:336
 msgid "Cancel"
 msgstr "إلغاء"
 
@@ -274,293 +135,17 @@ msgstr "اكتمل الرفع بنسبة $0%"
 msgid "Upload"
 msgstr "ارفع"
 
-#: src/common.ts:49
-msgid "None"
-msgstr "لا شيء"
-
-#: src/common.ts:50
-msgid "Execute-only"
-msgstr "التنفيذ فقط"
-
-#: src/common.ts:51 src/dialogs/permissions.tsx:245
-msgid "Write-only"
-msgstr "الكتابة-فقط"
-
-#: src/common.ts:52
-msgid "Write and execute"
-msgstr "الكتابة والتنفيذ"
-
-#: src/common.ts:53 src/dialogs/permissions.tsx:230 src/dialogs/editor.tsx:189
-msgid "Read-only"
-msgstr "القراءة-فقط"
-
-#: src/common.ts:54
-msgid "Read and execute"
-msgstr "قراءة ثمَّ تنفيذ"
-
-#: src/common.ts:55 src/dialogs/permissions.tsx:225
-msgid "Read and write"
-msgstr "قراءة وكتابة"
-
-#: src/common.ts:56
-msgid "Read, write, and execute"
-msgstr "قراءة، كتابة، وتنفيذ"
-
-#: src/common.ts:60
-msgid "Block device"
-msgstr "حجب الجحاز"
-
-#: src/common.ts:61
-msgid "Character device"
-msgstr "جهاز محوري"
-
-#: src/common.ts:62
-msgid "Directory"
-msgstr "دليل"
-
-#: src/common.ts:63
-msgid "Named pipe"
-msgstr "الأنبوب المسمى"
-
-#: src/common.ts:64
-msgid "Symbolic link"
-msgstr "رابط رمزي"
-
-#: src/common.ts:65
-msgid "Regular file"
-msgstr "ملف عادي"
-
-#: src/common.ts:66
-msgid "Socket"
-msgstr "مقبس الشبكة"
-
-#: src/common.ts:104 src/dialogs/symlink.tsx:36
+#: src/dialogs/symlink.tsx:36 src/common.ts:104
 msgid "Name cannot be empty"
 msgstr "لا يمكن أن يكون الاسم فارغاً"
 
-#: src/common.ts:106
-msgid "Name too long"
-msgstr "الاسم كبير جداً"
-
-#: src/common.ts:108
-msgid "Name cannot include a /"
-msgstr "لا يمكن أن يتضمن الاسم /"
-
-#: src/common.ts:110
-msgid "Filename is the same as original name"
-msgstr "اسم الملف هو نفس الاسم الأصلي"
-
-#: src/common.ts:113 src/dialogs/symlink.tsx:39
+#: src/dialogs/symlink.tsx:39 src/common.ts:113
 msgid "Directory with the same name exists"
 msgstr "الدليل موجود بنفس الاسم"
 
-#: src/common.ts:115 src/dialogs/symlink.tsx:41
+#: src/dialogs/symlink.tsx:41 src/common.ts:115
 msgid "File exists"
 msgstr "الملف موجود"
-
-#: src/menu.tsx:51 src/dialogs/copyPasteOwnership.tsx:56
-msgid "Pasting failed"
-msgstr "فشل اللصق"
-
-#: src/menu.tsx:53
-msgid "\"$0\" exists, not overwriting with paste."
-msgstr "الملف \"$0\" موجود ، ولن يؤدي اللصق لاستبداله."
-
-#: src/menu.tsx:100 src/dialogs/copyPasteOwnership.tsx:168
-msgid "Paste"
-msgstr "لصق"
-
-#: src/menu.tsx:107 src/dialogs/mkdir.tsx:81
-msgid "Create directory"
-msgstr "إنشاء دليل"
-
-#: src/menu.tsx:112 src/dialogs/create-file.tsx:152
-msgid "Create file"
-msgstr "إنشاء ملف"
-
-#: src/menu.tsx:118 src/menu.tsx:158 src/menu.tsx:225
-msgid "Edit permissions"
-msgstr "عدِّل الصلاحيات"
-
-#: src/menu.tsx:127 src/menu.tsx:188
-msgid "Open in terminal"
-msgstr "فتح في الطرفية"
-
-#: src/menu.tsx:144
-msgid "Open text file"
-msgstr "افتح الملف النصي"
-
-#: src/menu.tsx:152 src/menu.tsx:206
-msgid "Copy"
-msgstr "نسخ"
-
-#: src/menu.tsx:163 src/dialogs/rename.tsx:78
-msgid "Rename"
-msgstr "أعد التسمية"
-
-#: src/menu.tsx:169 src/menu.tsx:211 src/dialogs/delete.tsx:95
-msgid "Delete"
-msgstr "حذف"
-
-#: src/menu.tsx:179
-msgid "Download"
-msgstr "نزِّل"
-
-#: src/menu.tsx:198 src/dialogs/symlink.tsx:228
-msgid "Create link"
-msgstr "إنشاء رابط"
-
-#: src/files-folder-view.tsx:156
-msgid "Drop files to upload"
-msgstr "أسقط الملفات للتحميل"
-
-#: src/files-folder-view.tsx:164
-msgid "Cannot drop files, another upload is already in progress"
-msgstr "لا يمكن إسقاط الملفات، هناك تحميل آخر قيد المعالجة بالفعل"
-
-#: src/files-breadcrumbs.tsx:46
-msgid "Home"
-msgstr "المنزل"
-
-#: src/files-breadcrumbs.tsx:94
-msgid "Unable to create bookmark directory"
-msgstr "غير قادر على إنشاء علامة مرجعية لدليل"
-
-#: src/files-breadcrumbs.tsx:117
-msgid "Unable to save bookmark file"
-msgstr "غير قادر على حفظ ملف العلامة المرجعية"
-
-#: src/files-breadcrumbs.tsx:139
-msgid "Remove from bookmarks"
-msgstr "الإزالة من العلامات المرجعية"
-
-#: src/files-breadcrumbs.tsx:141
-msgid "Add to bookmarks"
-msgstr "إضافة إلى العلامات المرجعية"
-
-#: src/files-breadcrumbs.tsx:154
-msgid "Bookmarks"
-msgstr "العلامات المرجعية"
-
-#: src/files-breadcrumbs.tsx:161
-#, fuzzy
-#| msgid "Bookmarks"
-msgid "Bookmarked"
-msgstr "العلامات المرجعية"
-
-#: src/files-breadcrumbs.tsx:161
-#, fuzzy
-#| msgid "Add to bookmarks"
-msgid "Not bookmarked"
-msgstr "إضافة إلى العلامات المرجعية"
-
-#: src/files-breadcrumbs.tsx:236
-msgid "Filesystem"
-msgstr "نظام الملفات"
-
-#: src/files-breadcrumbs.tsx:303 src/dialogs/keyboardShortcutsHelp.tsx:87
-msgid "Edit path"
-msgstr "عدل المسار"
-
-#: src/dialogs/delete.tsx:34
-msgid "Force delete $0 items"
-msgstr "حذف $0 عنصراً بشكل إجباري"
-
-#: src/dialogs/delete.tsx:34
-msgid "Delete $0 items?"
-msgstr "حذف $0 عنصراً؟"
-
-#: src/dialogs/delete.tsx:40
-msgid "Force delete file $0?"
-msgstr "حذف الملف $0 بشكل إجباري؟"
-
-#: src/dialogs/delete.tsx:40
-msgid "Delete file $0?"
-msgstr "حذف الملف $0؟"
-
-#: src/dialogs/delete.tsx:44
-msgid "Force delete link $0?"
-msgstr "حذف الرابط $0 بشكل إجباري؟"
-
-#: src/dialogs/delete.tsx:44
-msgid "Delete link $0?"
-msgstr "حذف الرابط $0؟"
-
-#: src/dialogs/delete.tsx:48
-msgid "Force delete directory $0?"
-msgstr "حذف الدليل $0 بشكل إجباري؟"
-
-#: src/dialogs/delete.tsx:48
-msgid "Delete directory $0?"
-msgstr "حذف الدليل $0؟"
-
-#: src/dialogs/delete.tsx:51
-msgid "Force delete $0"
-msgstr "حذف $0 بشكل إجباري"
-
-#: src/dialogs/delete.tsx:51
-msgid "Delete $0?"
-msgstr "حذف $0؟"
-
-#: src/dialogs/permissions.tsx:235
-msgid "No access"
-msgstr "لا وصول"
-
-#: src/dialogs/permissions.tsx:279
-msgid "Missing type"
-msgstr "نوع مفقود"
-
-#: src/dialogs/permissions.tsx:285
-msgid "Collapse"
-msgstr "انهيار"
-
-#: src/dialogs/permissions.tsx:286
-msgid "Show all files"
-msgstr "أظهر جميع الملفات"
-
-#: src/dialogs/permissions.tsx:304
-msgid "$0 permissions"
-msgstr "$0 صلاحيات"
-
-#: src/dialogs/permissions.tsx:305
-msgid "Permissions for $0 files"
-msgstr "الصلاحيات لـ $0 ملفاً"
-
-#: src/dialogs/permissions.tsx:318
-msgid "Ownership"
-msgstr "الملكية"
-
-#: src/dialogs/permissions.tsx:351
-msgid "Access"
-msgstr "وصول"
-
-#: src/dialogs/permissions.tsx:353
-msgid "Owner access"
-msgstr "وصول المالك"
-
-#: src/dialogs/permissions.tsx:365
-msgid "Group access"
-msgstr "دخول المجموعة"
-
-#: src/dialogs/permissions.tsx:377
-msgid "Others access"
-msgstr "وصول آخرين"
-
-#: src/dialogs/permissions.tsx:390
-msgid "Security context"
-msgstr "السياق الأمني"
-
-#: src/dialogs/permissions.tsx:403
-msgid "Set executable as program"
-msgstr "اجعله قابلاً للتنفيذ كبرنامج"
-
-#: src/dialogs/permissions.tsx:415
-msgid "Change"
-msgstr "تغيير"
-
-#: src/dialogs/permissions.tsx:422
-msgid "Change permissions for enclosed files"
-msgstr "تغيير صلاحيات الملفات المرفقة"
 
 #: src/dialogs/symlink.tsx:53
 msgid "link to $0"
@@ -610,6 +195,173 @@ msgstr "مطلق"
 msgid "Relative"
 msgstr "نسبي"
 
+#: src/dialogs/symlink.tsx:228 src/menu.tsx:198
+msgid "Create link"
+msgstr "إنشاء رابط"
+
+#: src/dialogs/copyPasteOwnership.tsx:56 src/menu.tsx:51
+msgid "Pasting failed"
+msgstr "فشل اللصق"
+
+#: src/dialogs/copyPasteOwnership.tsx:110
+msgid "(original owner)"
+msgstr "(المالك الأصلي)"
+
+#: src/dialogs/copyPasteOwnership.tsx:119
+msgid "keep original owners"
+msgstr "الحفاظ على المُلَّاك الأصليين"
+
+#: src/dialogs/copyPasteOwnership.tsx:168 src/menu.tsx:100
+msgid "Paste"
+msgstr "لصق"
+
+#: src/dialogs/copyPasteOwnership.tsx:182
+msgid "Paste as owner"
+msgstr "لصق كمالك"
+
+#: src/dialogs/copyPasteOwnership.tsx:187
+msgid ""
+"Files being pasted have a different owner. By default, ownership will be "
+"changed to match the destination directory."
+msgstr ""
+"الملفات التي يتم لصقها لها مالك مختلف. بشكل افتراضي، سيتم تغيير الملكية "
+"لتتناسب مع الدليل الوجهة."
+
+#: src/dialogs/copyPasteOwnership.tsx:190
+msgid "New owner"
+msgstr "مالك جديد"
+
+#: src/dialogs/permissions.tsx:225 src/common.ts:55
+msgid "Read and write"
+msgstr "قراءة وكتابة"
+
+#: src/dialogs/permissions.tsx:230 src/dialogs/editor.tsx:189 src/common.ts:53
+msgid "Read-only"
+msgstr "القراءة-فقط"
+
+#: src/dialogs/permissions.tsx:235
+msgid "No access"
+msgstr "لا وصول"
+
+#: src/dialogs/permissions.tsx:245 src/common.ts:51
+msgid "Write-only"
+msgstr "الكتابة-فقط"
+
+#: src/dialogs/permissions.tsx:279
+msgid "Missing type"
+msgstr "نوع مفقود"
+
+#: src/dialogs/permissions.tsx:285
+msgid "Collapse"
+msgstr "انهيار"
+
+#: src/dialogs/permissions.tsx:286
+msgid "Show all files"
+msgstr "أظهر جميع الملفات"
+
+#: src/dialogs/permissions.tsx:304
+msgid "$0 permissions"
+msgstr "$0 صلاحيات"
+
+#: src/dialogs/permissions.tsx:305
+msgid "Permissions for $0 files"
+msgstr "الصلاحيات لـ $0 ملفاً"
+
+#: src/dialogs/permissions.tsx:318
+msgid "Ownership"
+msgstr "الملكية"
+
+#: src/dialogs/permissions.tsx:319 src/dialogs/create-file.tsx:185
+#: src/header.tsx:86 src/files-card-body.tsx:588 src/files-card-body.tsx:635
+#: src/files-card-body.tsx:711 src/files-footer-detail.tsx:80
+msgid "Owner"
+msgstr "المالك"
+
+#: src/dialogs/permissions.tsx:334 src/files-card-body.tsx:635
+#: src/files-footer-detail.tsx:80 src/files-footer-detail.tsx:152
+msgid "Group"
+msgstr "مجموعة"
+
+#: src/dialogs/permissions.tsx:351
+msgid "Access"
+msgstr "وصول"
+
+#: src/dialogs/permissions.tsx:353
+msgid "Owner access"
+msgstr "وصول المالك"
+
+#: src/dialogs/permissions.tsx:365
+msgid "Group access"
+msgstr "دخول المجموعة"
+
+#: src/dialogs/permissions.tsx:377
+msgid "Others access"
+msgstr "وصول آخرين"
+
+#: src/dialogs/permissions.tsx:390
+msgid "Security context"
+msgstr "السياق الأمني"
+
+#: src/dialogs/permissions.tsx:403
+msgid "Set executable as program"
+msgstr "اجعله قابلاً للتنفيذ كبرنامج"
+
+#: src/dialogs/permissions.tsx:415
+msgid "Change"
+msgstr "تغيير"
+
+#: src/dialogs/permissions.tsx:422
+msgid "Change permissions for enclosed files"
+msgstr "تغيير صلاحيات الملفات المرفقة"
+
+#: src/dialogs/delete.tsx:34
+msgid "Force delete $0 items"
+msgstr "حذف $0 عنصراً بشكل إجباري"
+
+#: src/dialogs/delete.tsx:34
+msgid "Delete $0 items?"
+msgstr "حذف $0 عنصراً؟"
+
+#: src/dialogs/delete.tsx:40
+msgid "Force delete file $0?"
+msgstr "حذف الملف $0 بشكل إجباري؟"
+
+#: src/dialogs/delete.tsx:40
+msgid "Delete file $0?"
+msgstr "حذف الملف $0؟"
+
+#: src/dialogs/delete.tsx:44
+msgid "Force delete link $0?"
+msgstr "حذف الرابط $0 بشكل إجباري؟"
+
+#: src/dialogs/delete.tsx:44
+msgid "Delete link $0?"
+msgstr "حذف الرابط $0؟"
+
+#: src/dialogs/delete.tsx:48
+msgid "Force delete directory $0?"
+msgstr "حذف الدليل $0 بشكل إجباري؟"
+
+#: src/dialogs/delete.tsx:48
+msgid "Delete directory $0?"
+msgstr "حذف الدليل $0؟"
+
+#: src/dialogs/delete.tsx:51
+msgid "Force delete $0"
+msgstr "حذف $0 بشكل إجباري"
+
+#: src/dialogs/delete.tsx:51
+msgid "Delete $0?"
+msgstr "حذف $0؟"
+
+#: src/dialogs/delete.tsx:95 src/menu.tsx:169 src/menu.tsx:211
+msgid "Delete"
+msgstr "حذف"
+
+#: src/dialogs/rename.tsx:78 src/menu.tsx:163
+msgid "Rename"
+msgstr "أعد التسمية"
+
 #: src/dialogs/rename.tsx:85 src/dialogs/editor.tsx:250
 #: src/dialogs/editor.tsx:307
 msgid "Overwrite"
@@ -627,53 +379,25 @@ msgstr "اسم جديد"
 msgid "Rename $0?"
 msgstr "إعادة تسمية $0؟"
 
-#: src/dialogs/mkdir.tsx:31
-msgid "Directory name cannot be empty"
-msgstr "اسم الدليل لا يمكن أن يكون فارغاً"
+#: src/dialogs/create-file.tsx:152 src/menu.tsx:112
+msgid "Create file"
+msgstr "إنشاء ملف"
 
-#: src/dialogs/mkdir.tsx:33
-msgid "Directory name too long"
-msgstr "اسم الدليل كبير جداَ"
+#: src/dialogs/create-file.tsx:164
+msgid "File name"
+msgstr "اسم الملف"
 
-#: src/dialogs/mkdir.tsx:35
-msgid "Directory name cannot include a /"
-msgstr "اسم الدليل لا يمكن أن يتضمن /"
-
-#: src/dialogs/mkdir.tsx:97
-msgid "Directory name"
-msgstr "اسم الدليل"
-
-#: src/dialogs/mkdir.tsx:111
-msgid "Directory owner"
-msgstr "مدير الدليل"
-
-#: src/dialogs/mkdir.tsx:136 src/dialogs/create-file.tsx:208
+#: src/dialogs/create-file.tsx:208 src/dialogs/mkdir.tsx:136
 msgid "Create"
 msgstr "إنشاء"
 
-#: src/dialogs/copyPasteOwnership.tsx:110
-msgid "(original owner)"
-msgstr "(المالك الأصلي)"
+#: src/dialogs/create-file.tsx:228
+msgid "Cannot create file in current directory"
+msgstr "يتعذر إنشاء ملف في الدليل الحالي"
 
-#: src/dialogs/copyPasteOwnership.tsx:119
-msgid "keep original owners"
-msgstr "الحفاظ على المُلَّاك الأصليين"
-
-#: src/dialogs/copyPasteOwnership.tsx:182
-msgid "Paste as owner"
-msgstr "لصق كمالك"
-
-#: src/dialogs/copyPasteOwnership.tsx:187
-msgid ""
-"Files being pasted have a different owner. By default, ownership will be "
-"changed to match the destination directory."
-msgstr ""
-"الملفات التي يتم لصقها لها مالك مختلف. بشكل افتراضي، سيتم تغيير الملكية "
-"لتتناسب مع الدليل الوجهة."
-
-#: src/dialogs/copyPasteOwnership.tsx:190
-msgid "New owner"
-msgstr "مالك جديد"
+#: src/dialogs/create-file.tsx:230
+msgid "Permission denied"
+msgstr "الإذن مرفوض"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:33 src/dialogs/editor.tsx:270
 msgid "Close"
@@ -695,6 +419,10 @@ msgstr "التقدّم للأمام"
 #: src/dialogs/keyboardShortcutsHelp.tsx:79
 msgid "Activate selected item, enter directory"
 msgstr "تنشيط العنصر المحدد، ادخل الدليل"
+
+#: src/dialogs/keyboardShortcutsHelp.tsx:87 src/files-breadcrumbs.tsx:303
+msgid "Edit path"
+msgstr "عدل المسار"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:95
 msgid "Rename selected file or directory"
@@ -741,6 +469,30 @@ msgstr "تعديل"
 #| msgid "Edit $0"
 msgid "Editor"
 msgstr "عدِّل $0"
+
+#: src/dialogs/mkdir.tsx:31
+msgid "Directory name cannot be empty"
+msgstr "اسم الدليل لا يمكن أن يكون فارغاً"
+
+#: src/dialogs/mkdir.tsx:33
+msgid "Directory name too long"
+msgstr "اسم الدليل كبير جداَ"
+
+#: src/dialogs/mkdir.tsx:35
+msgid "Directory name cannot include a /"
+msgstr "اسم الدليل لا يمكن أن يتضمن /"
+
+#: src/dialogs/mkdir.tsx:81 src/menu.tsx:107
+msgid "Create directory"
+msgstr "إنشاء دليل"
+
+#: src/dialogs/mkdir.tsx:97
+msgid "Directory name"
+msgstr "اسم الدليل"
+
+#: src/dialogs/mkdir.tsx:111
+msgid "Directory owner"
+msgstr "مدير الدليل"
 
 #: src/dialogs/editor.tsx:48 src/dialogs/editor.tsx:221
 msgid "The file has been removed on disk"
@@ -797,17 +549,265 @@ msgstr ""
 msgid "Discard"
 msgstr ""
 
-#: src/dialogs/create-file.tsx:164
-msgid "File name"
-msgstr "اسم الملف"
+#: src/header.tsx:53 src/files-card-body.tsx:578
+msgid "Name"
+msgstr "الاسم"
 
-#: src/dialogs/create-file.tsx:228
-msgid "Cannot create file in current directory"
-msgstr "يتعذر إنشاء ملف في الدليل الحالي"
+#: src/header.tsx:56
+msgid "A-Z"
+msgstr "A-Z"
 
-#: src/dialogs/create-file.tsx:230
-msgid "Permission denied"
-msgstr "الإذن مرفوض"
+#: src/header.tsx:60
+msgid "Z-A"
+msgstr "Z-A"
+
+#: src/header.tsx:64 src/files-card-body.tsx:579 src/files-card-body.tsx:696
+msgid "Size"
+msgstr "الحجم"
+
+#: src/header.tsx:67
+msgid "Largest size"
+msgstr "أكبر حجم"
+
+#: src/header.tsx:71
+msgid "Smallest size"
+msgstr "أصغر حجم"
+
+#: src/header.tsx:75 src/files-card-body.tsx:583 src/files-card-body.tsx:703
+msgid "Modified"
+msgstr "مُعدَّل"
+
+#: src/header.tsx:78
+msgid "First modified"
+msgstr "التعديل الأول"
+
+#: src/header.tsx:82
+msgid "Last modified"
+msgstr "آخر تعديل"
+
+#: src/header.tsx:89
+msgid "Owner ascending"
+msgstr "مالك (تصاعدي)"
+
+#: src/header.tsx:93
+msgid "Owner descending"
+msgstr "مالك (تنازلي)"
+
+#: src/header.tsx:97 src/files-card-body.tsx:593 src/files-card-body.tsx:718
+msgid "Permissions"
+msgstr "الصلاحيات"
+
+#: src/header.tsx:100
+msgid "Most permissive"
+msgstr "الأكثر تَساهُلًا"
+
+#: src/header.tsx:104
+msgid "Least permissive"
+msgstr "أقل تساهلاً"
+
+#: src/header.tsx:152
+msgid "Show keyboard shortcuts"
+msgstr "أظهر اختصارات لوحة المفاتيح"
+
+#: src/header.tsx:177
+msgid "Filter directory"
+msgstr "دليل التصفية"
+
+#: src/header.tsx:240
+msgid "Display as a list"
+msgstr "إظهار كقائمة"
+
+#: src/header.tsx:241
+msgid "Display as a grid"
+msgstr "إظهار كشبكة"
+
+#: src/header.tsx:258
+msgid "Sort"
+msgstr "ترتيب"
+
+#: src/header.tsx:271
+msgid "Hide hidden items"
+msgstr "اخفِ العناصر المخفية"
+
+#: src/header.tsx:271 src/files-card-body.tsx:566
+msgid "Show hidden items"
+msgstr "أظهر العناصر المخفية"
+
+#: src/menu.tsx:53
+msgid "\"$0\" exists, not overwriting with paste."
+msgstr "الملف \"$0\" موجود ، ولن يؤدي اللصق لاستبداله."
+
+#: src/menu.tsx:118 src/menu.tsx:158 src/menu.tsx:225
+msgid "Edit permissions"
+msgstr "عدِّل الصلاحيات"
+
+#: src/menu.tsx:127 src/menu.tsx:188
+msgid "Open in terminal"
+msgstr "فتح في الطرفية"
+
+#: src/menu.tsx:144
+msgid "Open text file"
+msgstr "افتح الملف النصي"
+
+#: src/menu.tsx:152 src/menu.tsx:206
+msgid "Copy"
+msgstr "نسخ"
+
+#: src/menu.tsx:179
+msgid "Download"
+msgstr "نزِّل"
+
+#: src/common.ts:49
+msgid "None"
+msgstr "لا شيء"
+
+#: src/common.ts:50
+msgid "Execute-only"
+msgstr "التنفيذ فقط"
+
+#: src/common.ts:52
+msgid "Write and execute"
+msgstr "الكتابة والتنفيذ"
+
+#: src/common.ts:54
+msgid "Read and execute"
+msgstr "قراءة ثمَّ تنفيذ"
+
+#: src/common.ts:56
+msgid "Read, write, and execute"
+msgstr "قراءة، كتابة، وتنفيذ"
+
+#: src/common.ts:60
+msgid "Block device"
+msgstr "حجب الجحاز"
+
+#: src/common.ts:61
+msgid "Character device"
+msgstr "جهاز محوري"
+
+#: src/common.ts:62
+msgid "Directory"
+msgstr "دليل"
+
+#: src/common.ts:63
+msgid "Named pipe"
+msgstr "الأنبوب المسمى"
+
+#: src/common.ts:64
+msgid "Symbolic link"
+msgstr "رابط رمزي"
+
+#: src/common.ts:65
+msgid "Regular file"
+msgstr "ملف عادي"
+
+#: src/common.ts:66
+msgid "Socket"
+msgstr "مقبس الشبكة"
+
+#: src/common.ts:106
+msgid "Name too long"
+msgstr "الاسم كبير جداً"
+
+#: src/common.ts:108
+msgid "Name cannot include a /"
+msgstr "لا يمكن أن يتضمن الاسم /"
+
+#: src/common.ts:110
+msgid "Filename is the same as original name"
+msgstr "اسم الملف هو نفس الاسم الأصلي"
+
+#: src/files-breadcrumbs.tsx:46
+msgid "Home"
+msgstr "المنزل"
+
+#: src/files-breadcrumbs.tsx:94
+msgid "Unable to create bookmark directory"
+msgstr "غير قادر على إنشاء علامة مرجعية لدليل"
+
+#: src/files-breadcrumbs.tsx:117
+msgid "Unable to save bookmark file"
+msgstr "غير قادر على حفظ ملف العلامة المرجعية"
+
+#: src/files-breadcrumbs.tsx:139
+msgid "Remove from bookmarks"
+msgstr "الإزالة من العلامات المرجعية"
+
+#: src/files-breadcrumbs.tsx:141
+msgid "Add to bookmarks"
+msgstr "إضافة إلى العلامات المرجعية"
+
+#: src/files-breadcrumbs.tsx:154
+msgid "Bookmarks"
+msgstr "العلامات المرجعية"
+
+#: src/files-breadcrumbs.tsx:161
+#, fuzzy
+#| msgid "Bookmarks"
+msgid "Bookmarked"
+msgstr "العلامات المرجعية"
+
+#: src/files-breadcrumbs.tsx:161
+#, fuzzy
+#| msgid "Add to bookmarks"
+msgid "Not bookmarked"
+msgstr "إضافة إلى العلامات المرجعية"
+
+#: src/files-breadcrumbs.tsx:236
+msgid "Filesystem"
+msgstr "نظام الملفات"
+
+#: src/files-card-body.tsx:550
+msgid "No matching results"
+msgstr "لا نتائج مطابقة"
+
+#: src/files-card-body.tsx:551
+msgid "Clear filter"
+msgstr "إزالة عامل التصفية"
+
+#: src/files-card-body.tsx:558
+msgid "Directory is empty"
+msgstr "الدليل فارغ"
+
+#: src/files-card-body.tsx:563
+msgid "$0 item is hidden"
+msgid_plural "$0 items are hidden"
+msgstr[0] "لا عنصر مخفي"
+msgstr[1] "عنصر واحد مخفي"
+msgstr[2] "عنصران مخفيان"
+msgstr[3] "$0 عناصر مخفية"
+msgstr[4] "$0 عنصراً مخفياً"
+msgstr[5] "$0 عنصراً مخفياً"
+
+#: src/files-card-body.tsx:622
+msgid "Folder"
+msgstr ""
+
+#: src/files-card-body.tsx:624
+#, fuzzy
+#| msgid "Files"
+msgid "File"
+msgstr "الملفات"
+
+#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
+msgid "Others"
+msgstr "الآخرون"
+
+#: src/files-footer-detail.tsx:36
+msgid "$0 files selected"
+msgstr "$0 ملفاً محدداً"
+
+#: src/files-footer-detail.tsx:64
+msgid "Directory contains $0 directories, $1 files"
+msgstr "الدليل يحوي على $0 دلائل، $1 ملفات"
+
+#: src/files-footer-detail.tsx:65
+msgid "Directory contains $0 directories, $1 files, $2 hidden"
+msgstr "المجلد يحتوي على $0 مجلدات، $1 ملفات $2 مخفية"
+
+#: src/files-footer-detail.tsx:144
+msgid "User"
+msgstr "المستخدم"
 
 #: src/manifest.json:0
 msgid "File browser"

@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 17:58+0000\n"
+"POT-Creation-Date: 2026-12-28 10:21+0000\n"
 "PO-Revision-Date: 2026-05-07 03:59+0000\n"
 "Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://translate.fedoraproject.org/projects/cockpit/"
@@ -30,145 +30,13 @@ msgstr ""
 msgid "Cockpit Files"
 msgstr "Cockpit Files"
 
-#: src/files-card-body.tsx:550
-msgid "No matching results"
-msgstr "ບໍ່ພົບຜົນລັບທີ່ກົງກັນ"
+#: src/files-folder-view.tsx:156
+msgid "Drop files to upload"
+msgstr "ວາງໄຟລ໌ເພື່ອອັບໂຫຼດ"
 
-#: src/files-card-body.tsx:551
-msgid "Clear filter"
-msgstr "ລຶບຕົວຕອງ"
-
-#: src/files-card-body.tsx:558
-msgid "Directory is empty"
-msgstr "ໄດເຣັກທໍຣີວ່າງເປົ່າ"
-
-#: src/files-card-body.tsx:563
-msgid "$0 item is hidden"
-msgid_plural "$0 items are hidden"
-msgstr[0] "$0 ລາຍການຖືກເຊື່ອງໄວ້"
-
-#: src/files-card-body.tsx:566 src/header.tsx:271
-msgid "Show hidden items"
-msgstr "ສະແດງລາຍການທີ່ຖືກເຊື່ອງ"
-
-#: src/files-card-body.tsx:578 src/header.tsx:53
-msgid "Name"
-msgstr "ຊື່"
-
-#: src/files-card-body.tsx:579 src/files-card-body.tsx:696 src/header.tsx:64
-msgid "Size"
-msgstr "ຂະໜາດ"
-
-#: src/files-card-body.tsx:583 src/files-card-body.tsx:703 src/header.tsx:75
-msgid "Modified"
-msgstr "ແກ້ໄຂເມື່ອ"
-
-#: src/files-card-body.tsx:588 src/files-card-body.tsx:635
-#: src/files-card-body.tsx:711 src/header.tsx:86 src/files-footer-detail.tsx:80
-#: src/dialogs/permissions.tsx:319 src/dialogs/create-file.tsx:185
-msgid "Owner"
-msgstr "ເຈົ້າຂອງ"
-
-#: src/files-card-body.tsx:593 src/files-card-body.tsx:718 src/header.tsx:97
-msgid "Permissions"
-msgstr "ການອະນຸຍາດ"
-
-#: src/files-card-body.tsx:622
-msgid "Folder"
-msgstr "ໂຟນເດີ"
-
-#: src/files-card-body.tsx:624
-msgid "File"
-msgstr "ໄຟລ໌"
-
-#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
-#: src/files-footer-detail.tsx:152 src/dialogs/permissions.tsx:334
-msgid "Group"
-msgstr "ກຸ່ມ"
-
-#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
-msgid "Others"
-msgstr "ອື່ນໆ"
-
-#: src/header.tsx:56
-msgid "A-Z"
-msgstr "A-Z"
-
-#: src/header.tsx:60
-msgid "Z-A"
-msgstr "Z-A"
-
-#: src/header.tsx:67
-msgid "Largest size"
-msgstr "ຂະໜາດໃຫຍ່ທີ່ສຸດ"
-
-#: src/header.tsx:71
-msgid "Smallest size"
-msgstr "ຂະໜາດນ້ອຍທີ່ສຸດ"
-
-#: src/header.tsx:78
-msgid "First modified"
-msgstr "ແກ້ໄຂຄັ້ງທຳອິດ"
-
-#: src/header.tsx:82
-msgid "Last modified"
-msgstr "ແກ້ໄຂຫຼ້າສຸດ"
-
-#: src/header.tsx:89
-msgid "Owner ascending"
-msgstr "ເຈົ້າຂອງ (ນ້ອຍໄປຫາຫຼາຍ)"
-
-#: src/header.tsx:93
-msgid "Owner descending"
-msgstr "ເຈົ້າຂອງ (ຫຼາຍໄປຫານ້ອຍ)"
-
-#: src/header.tsx:100
-msgid "Most permissive"
-msgstr "ການອະນຸຍາດຫຼາຍທີ່ສຸດ"
-
-#: src/header.tsx:104
-msgid "Least permissive"
-msgstr "ການອະນຸຍາດໜ້ອຍທີ່ສຸດ"
-
-#: src/header.tsx:152
-msgid "Show keyboard shortcuts"
-msgstr "ສະແດງຄີລັດຄີບອດ"
-
-#: src/header.tsx:177
-msgid "Filter directory"
-msgstr "ຕອງໄດເຣັກທໍຣີ"
-
-#: src/header.tsx:240
-msgid "Display as a list"
-msgstr "ສະແດງເປັນລາຍການ"
-
-#: src/header.tsx:241
-msgid "Display as a grid"
-msgstr "ສະແດງເປັນຕາຕະລາງ"
-
-#: src/header.tsx:258
-msgid "Sort"
-msgstr "ຈັດລຽງ"
-
-#: src/header.tsx:271
-msgid "Hide hidden items"
-msgstr "ເຊື່ອງລາຍການທີ່ຖືກເຊື່ອງ"
-
-#: src/files-footer-detail.tsx:36
-msgid "$0 files selected"
-msgstr "ເລືອກແລ້ວ $0 ໄຟລ໌"
-
-#: src/files-footer-detail.tsx:64
-msgid "Directory contains $0 directories, $1 files"
-msgstr "ໄດເຣັກທໍຣີປະກອບມີ $0 ໄດເຣັກທໍຣີ, $1 ໄຟລ໌"
-
-#: src/files-footer-detail.tsx:65
-msgid "Directory contains $0 directories, $1 files, $2 hidden"
-msgstr "ໄດເຣັກທໍຣີປະກອບມີ $0 ໄດເຣັກທໍຣີ, $1 ໄຟລ໌, ເຊື່ອງໄວ້ $2"
-
-#: src/files-footer-detail.tsx:144
-msgid "User"
-msgstr "ຜູ້ໃຊ້"
+#: src/files-folder-view.tsx:164
+msgid "Cannot drop files, another upload is already in progress"
+msgstr "ບໍ່ສາມາດວາງໄຟລ໌ໄດ້, ກຳລັງມີການອັບໂຫຼດອື່ນດຳເນີນການຢູ່"
 
 #: src/upload-button.tsx:56
 msgid "$0 files"
@@ -208,11 +76,11 @@ msgstr "ແທນທີ່"
 msgid "Keep original"
 msgstr "ຮັກສາແບບເດີມໄວ້"
 
-#: src/upload-button.tsx:146 src/dialogs/delete.tsx:97
-#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:230
-#: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:138
-#: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/editor.tsx:270
-#: src/dialogs/editor.tsx:336 src/dialogs/create-file.tsx:211
+#: src/upload-button.tsx:146 src/dialogs/symlink.tsx:230
+#: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/permissions.tsx:424
+#: src/dialogs/delete.tsx:97 src/dialogs/rename.tsx:87
+#: src/dialogs/create-file.tsx:211 src/dialogs/mkdir.tsx:138
+#: src/dialogs/editor.tsx:270 src/dialogs/editor.tsx:336
 msgid "Cancel"
 msgstr "ຍົກເລີກ"
 
@@ -265,293 +133,17 @@ msgstr "ອັບໂຫຼດ $0% ສຳເລັດແລ້ວ"
 msgid "Upload"
 msgstr "ອັບໂຫຼດ"
 
-#: src/common.ts:49
-msgid "None"
-msgstr "ບໍ່ມີ"
-
-#: src/common.ts:50
-msgid "Execute-only"
-msgstr "ປະຕິບັດການເທົ່ານັ້ນ (Execute-only)"
-
-#: src/common.ts:51 src/dialogs/permissions.tsx:245
-msgid "Write-only"
-msgstr "ຂຽນຢ່າງດຽວ"
-
-#: src/common.ts:52
-msgid "Write and execute"
-msgstr "ຂຽນ ແລະ ປະຕິບັດການ"
-
-#: src/common.ts:53 src/dialogs/permissions.tsx:230 src/dialogs/editor.tsx:189
-msgid "Read-only"
-msgstr "ອ່ານຢ່າງດຽວ"
-
-#: src/common.ts:54
-msgid "Read and execute"
-msgstr "ອ່ານ ແລະ ປະຕິບັດການ"
-
-#: src/common.ts:55 src/dialogs/permissions.tsx:225
-msgid "Read and write"
-msgstr "ອ່ານ ແລະ ຂຽນ"
-
-#: src/common.ts:56
-msgid "Read, write, and execute"
-msgstr "ອ່ານ, ຂຽນ, ແລະ ປະຕິບັດການ"
-
-#: src/common.ts:60
-msgid "Block device"
-msgstr "ອຸປະກອນບລັອກ"
-
-#: src/common.ts:61
-msgid "Character device"
-msgstr "ອຸປະກອນຕົວອັກສອນ"
-
-#: src/common.ts:62
-msgid "Directory"
-msgstr "ໄດເຣັກທໍຣີ"
-
-#: src/common.ts:63
-msgid "Named pipe"
-msgstr "Named pipe"
-
-#: src/common.ts:64
-msgid "Symbolic link"
-msgstr "ລິ້ງສັນຍະລັກ (Symbolic link)"
-
-#: src/common.ts:65
-msgid "Regular file"
-msgstr "ໄຟລ໌ປົກກະຕິ"
-
-#: src/common.ts:66
-msgid "Socket"
-msgstr "ຊັອກເກັດ (Socket)"
-
-#: src/common.ts:104 src/dialogs/symlink.tsx:36
+#: src/dialogs/symlink.tsx:36 src/common.ts:104
 msgid "Name cannot be empty"
 msgstr "ຊື່ບໍ່ສາມາດວ່າງເປົ່າໄດ້"
 
-#: src/common.ts:106
-msgid "Name too long"
-msgstr "ຊື່ຍາວເກີນໄປ"
-
-#: src/common.ts:108
-msgid "Name cannot include a /"
-msgstr "ຊື່ບໍ່ສາມາດມີເຄື່ອງໝາຍ /"
-
-#: src/common.ts:110
-msgid "Filename is the same as original name"
-msgstr "ຊື່ໄຟລ໌ຄືກັນກັບຊື່ເດີມ"
-
-#: src/common.ts:113 src/dialogs/symlink.tsx:39
+#: src/dialogs/symlink.tsx:39 src/common.ts:113
 msgid "Directory with the same name exists"
 msgstr "ມີໄດເຣັກທໍຣີທີ່ມີຊື່ດຽວກັນນີ້ຢູ່ແລ້ວ"
 
-#: src/common.ts:115 src/dialogs/symlink.tsx:41
+#: src/dialogs/symlink.tsx:41 src/common.ts:115
 msgid "File exists"
 msgstr "ໄຟລ໌ມີຢູ່ແລ້ວ"
-
-#: src/menu.tsx:51 src/dialogs/copyPasteOwnership.tsx:56
-msgid "Pasting failed"
-msgstr "ການວາງຫຼົ້ມເຫຼວ"
-
-#: src/menu.tsx:53
-msgid "\"$0\" exists, not overwriting with paste."
-msgstr "\"$0\" ມີຢູ່ແລ້ວ, ຈະບໍ່ວາງທັບ."
-
-#: src/menu.tsx:100 src/dialogs/copyPasteOwnership.tsx:168
-msgid "Paste"
-msgstr "ວາງ (Paste)"
-
-#: src/menu.tsx:107 src/dialogs/mkdir.tsx:81
-msgid "Create directory"
-msgstr "ສ້າງໄດເຣັກທໍຣີ"
-
-#: src/menu.tsx:112 src/dialogs/create-file.tsx:152
-msgid "Create file"
-msgstr "ສ້າງໄຟລ໌"
-
-#: src/menu.tsx:118 src/menu.tsx:158 src/menu.tsx:225
-msgid "Edit permissions"
-msgstr "ແກ້ໄຂການອະນຸຍາດ"
-
-#: src/menu.tsx:127 src/menu.tsx:188
-msgid "Open in terminal"
-msgstr "ເປີດໃນເທີມິນໍ (Terminal)"
-
-#: src/menu.tsx:144
-msgid "Open text file"
-msgstr "ເປີດໄຟລ໌ຂໍ້ຄວາມ"
-
-#: src/menu.tsx:152 src/menu.tsx:206
-msgid "Copy"
-msgstr "ກັອບປີ້"
-
-#: src/menu.tsx:163 src/dialogs/rename.tsx:78
-msgid "Rename"
-msgstr "ປ່ຽນຊື່"
-
-#: src/menu.tsx:169 src/menu.tsx:211 src/dialogs/delete.tsx:95
-msgid "Delete"
-msgstr "ລຶບ"
-
-#: src/menu.tsx:179
-msgid "Download"
-msgstr "ດາວໂຫຼດ"
-
-#: src/menu.tsx:198 src/dialogs/symlink.tsx:228
-msgid "Create link"
-msgstr "ສ້າງລິ້ງ"
-
-#: src/files-folder-view.tsx:156
-msgid "Drop files to upload"
-msgstr "ວາງໄຟລ໌ເພື່ອອັບໂຫຼດ"
-
-#: src/files-folder-view.tsx:164
-msgid "Cannot drop files, another upload is already in progress"
-msgstr "ບໍ່ສາມາດວາງໄຟລ໌ໄດ້, ກຳລັງມີການອັບໂຫຼດອື່ນດຳເນີນການຢູ່"
-
-#: src/files-breadcrumbs.tsx:46
-msgid "Home"
-msgstr "ໜ້າຫຼັກ (Home)"
-
-#: src/files-breadcrumbs.tsx:94
-msgid "Unable to create bookmark directory"
-msgstr "ບໍ່ສາມາດສ້າງໄດເຣັກທໍຣີບຸກມາກໄດ້"
-
-#: src/files-breadcrumbs.tsx:117
-msgid "Unable to save bookmark file"
-msgstr "ບໍ່ສາມາດບັນທຶກໄຟລ໌ບຸກມາກໄດ້"
-
-#: src/files-breadcrumbs.tsx:139
-msgid "Remove from bookmarks"
-msgstr "ລຶບອອກຈາກບຸກມາກ"
-
-#: src/files-breadcrumbs.tsx:141
-msgid "Add to bookmarks"
-msgstr "ເພີ່ມເຂົ້າໃນບຸກມາກ"
-
-#: src/files-breadcrumbs.tsx:154
-msgid "Bookmarks"
-msgstr "ບຸກມາກ"
-
-#: src/files-breadcrumbs.tsx:161
-#, fuzzy
-#| msgid "Bookmarks"
-msgid "Bookmarked"
-msgstr "ບຸກມາກ"
-
-#: src/files-breadcrumbs.tsx:161
-#, fuzzy
-#| msgid "Add to bookmarks"
-msgid "Not bookmarked"
-msgstr "ເພີ່ມເຂົ້າໃນບຸກມາກ"
-
-#: src/files-breadcrumbs.tsx:236
-msgid "Filesystem"
-msgstr "ລະບົບໄຟລ໌"
-
-#: src/files-breadcrumbs.tsx:303 src/dialogs/keyboardShortcutsHelp.tsx:87
-msgid "Edit path"
-msgstr "ແກ້ໄຂເສັ້ນທາງ (Path)"
-
-#: src/dialogs/delete.tsx:34
-msgid "Force delete $0 items"
-msgstr "ບັງຄັບລຶບ $0 ລາຍການ"
-
-#: src/dialogs/delete.tsx:34
-msgid "Delete $0 items?"
-msgstr "ລຶບ $0 ລາຍການບໍ່?"
-
-#: src/dialogs/delete.tsx:40
-msgid "Force delete file $0?"
-msgstr "ບັງຄັບລຶບໄຟລ໌ $0 ບໍ່?"
-
-#: src/dialogs/delete.tsx:40
-msgid "Delete file $0?"
-msgstr "ລຶບໄຟລ໌ $0 ບໍ່?"
-
-#: src/dialogs/delete.tsx:44
-msgid "Force delete link $0?"
-msgstr "ບັງຄັບລຶບລິ້ງ $0 ບໍ່?"
-
-#: src/dialogs/delete.tsx:44
-msgid "Delete link $0?"
-msgstr "ລຶບລິ້ງ $0 ບໍ່?"
-
-#: src/dialogs/delete.tsx:48
-msgid "Force delete directory $0?"
-msgstr "ບັງຄັບລຶບໄດເຣັກທໍຣີ $0 ບໍ່?"
-
-#: src/dialogs/delete.tsx:48
-msgid "Delete directory $0?"
-msgstr "ລຶບໄດເຣັກທໍຣີ $0 ບໍ່?"
-
-#: src/dialogs/delete.tsx:51
-msgid "Force delete $0"
-msgstr "ບັງຄັບລຶບ $0"
-
-#: src/dialogs/delete.tsx:51
-msgid "Delete $0?"
-msgstr "ລຶບ $0 ບໍ່?"
-
-#: src/dialogs/permissions.tsx:235
-msgid "No access"
-msgstr "ບໍ່ມີສິດເຂົ້າເຖິງ"
-
-#: src/dialogs/permissions.tsx:279
-msgid "Missing type"
-msgstr "ບໍ່ພົບປະເພດ"
-
-#: src/dialogs/permissions.tsx:285
-msgid "Collapse"
-msgstr "ຍໍ້ເຂົ້າ"
-
-#: src/dialogs/permissions.tsx:286
-msgid "Show all files"
-msgstr "ສະແດງໄຟລ໌ທັງໝົດ"
-
-#: src/dialogs/permissions.tsx:304
-msgid "$0 permissions"
-msgstr "ການອະນຸຍາດ $0"
-
-#: src/dialogs/permissions.tsx:305
-msgid "Permissions for $0 files"
-msgstr "ການອະນຸຍາດສຳລັບ $0 ໄຟລ໌"
-
-#: src/dialogs/permissions.tsx:318
-msgid "Ownership"
-msgstr "ຄວາມເປັນເຈົ້າຂອງ"
-
-#: src/dialogs/permissions.tsx:351
-msgid "Access"
-msgstr "ການເຂົ້າເຖິງ"
-
-#: src/dialogs/permissions.tsx:353
-msgid "Owner access"
-msgstr "ການເຂົ້າເຖິງຂອງເຈົ້າຂອງ"
-
-#: src/dialogs/permissions.tsx:365
-msgid "Group access"
-msgstr "ການເຂົ້າເຖິງຂອງກຸ່ມ"
-
-#: src/dialogs/permissions.tsx:377
-msgid "Others access"
-msgstr "ການເຂົ້າເຖິງຂອງຜູ້ອື່ນ"
-
-#: src/dialogs/permissions.tsx:390
-msgid "Security context"
-msgstr "ບໍລິບົດຄວາມປອດໄພ"
-
-#: src/dialogs/permissions.tsx:403
-msgid "Set executable as program"
-msgstr "ຕັ້ງຄ່າໃຫ້ປະຕິບັດການເປັນໂປຣແກຣມ"
-
-#: src/dialogs/permissions.tsx:415
-msgid "Change"
-msgstr "ປ່ຽນ"
-
-#: src/dialogs/permissions.tsx:422
-msgid "Change permissions for enclosed files"
-msgstr "ປ່ຽນການອະນຸຍາດສຳລັບໄຟລ໌ທີ່ຢູ່ພາຍໃນ"
 
 #: src/dialogs/symlink.tsx:53
 msgid "link to $0"
@@ -601,6 +193,173 @@ msgstr "ສົມບູນ (Absolute)"
 msgid "Relative"
 msgstr "ແບບສຳພັດ (Relative)"
 
+#: src/dialogs/symlink.tsx:228 src/menu.tsx:198
+msgid "Create link"
+msgstr "ສ້າງລິ້ງ"
+
+#: src/dialogs/copyPasteOwnership.tsx:56 src/menu.tsx:51
+msgid "Pasting failed"
+msgstr "ການວາງຫຼົ້ມເຫຼວ"
+
+#: src/dialogs/copyPasteOwnership.tsx:110
+msgid "(original owner)"
+msgstr "(ເຈົ້າຂອງເດີມ)"
+
+#: src/dialogs/copyPasteOwnership.tsx:119
+msgid "keep original owners"
+msgstr "ຮັກສາເຈົ້າຂອງເດີມໄວ້"
+
+#: src/dialogs/copyPasteOwnership.tsx:168 src/menu.tsx:100
+msgid "Paste"
+msgstr "ວາງ (Paste)"
+
+#: src/dialogs/copyPasteOwnership.tsx:182
+msgid "Paste as owner"
+msgstr "ວາງໃນຖານະເຈົ້າຂອງ"
+
+#: src/dialogs/copyPasteOwnership.tsx:187
+msgid ""
+"Files being pasted have a different owner. By default, ownership will be "
+"changed to match the destination directory."
+msgstr ""
+"ໄຟລ໌ທີ່ກຳລັງວາງມີເຈົ້າຂອງທີ່ແຕກຕ່າງກັນ. ໂດຍຄ່າເລີ່ມຕົ້ນ, "
+"ຄວາມເປັນເຈົ້າຂອງຈະຖືກປ່ຽນໃຫ້ກົງກັບໄດເຣັກທໍຣີປາຍທາງ."
+
+#: src/dialogs/copyPasteOwnership.tsx:190
+msgid "New owner"
+msgstr "ເຈົ້າຂອງໃໝ່"
+
+#: src/dialogs/permissions.tsx:225 src/common.ts:55
+msgid "Read and write"
+msgstr "ອ່ານ ແລະ ຂຽນ"
+
+#: src/dialogs/permissions.tsx:230 src/dialogs/editor.tsx:189 src/common.ts:53
+msgid "Read-only"
+msgstr "ອ່ານຢ່າງດຽວ"
+
+#: src/dialogs/permissions.tsx:235
+msgid "No access"
+msgstr "ບໍ່ມີສິດເຂົ້າເຖິງ"
+
+#: src/dialogs/permissions.tsx:245 src/common.ts:51
+msgid "Write-only"
+msgstr "ຂຽນຢ່າງດຽວ"
+
+#: src/dialogs/permissions.tsx:279
+msgid "Missing type"
+msgstr "ບໍ່ພົບປະເພດ"
+
+#: src/dialogs/permissions.tsx:285
+msgid "Collapse"
+msgstr "ຍໍ້ເຂົ້າ"
+
+#: src/dialogs/permissions.tsx:286
+msgid "Show all files"
+msgstr "ສະແດງໄຟລ໌ທັງໝົດ"
+
+#: src/dialogs/permissions.tsx:304
+msgid "$0 permissions"
+msgstr "ການອະນຸຍາດ $0"
+
+#: src/dialogs/permissions.tsx:305
+msgid "Permissions for $0 files"
+msgstr "ການອະນຸຍາດສຳລັບ $0 ໄຟລ໌"
+
+#: src/dialogs/permissions.tsx:318
+msgid "Ownership"
+msgstr "ຄວາມເປັນເຈົ້າຂອງ"
+
+#: src/dialogs/permissions.tsx:319 src/dialogs/create-file.tsx:185
+#: src/header.tsx:86 src/files-card-body.tsx:588 src/files-card-body.tsx:635
+#: src/files-card-body.tsx:711 src/files-footer-detail.tsx:80
+msgid "Owner"
+msgstr "ເຈົ້າຂອງ"
+
+#: src/dialogs/permissions.tsx:334 src/files-card-body.tsx:635
+#: src/files-footer-detail.tsx:80 src/files-footer-detail.tsx:152
+msgid "Group"
+msgstr "ກຸ່ມ"
+
+#: src/dialogs/permissions.tsx:351
+msgid "Access"
+msgstr "ການເຂົ້າເຖິງ"
+
+#: src/dialogs/permissions.tsx:353
+msgid "Owner access"
+msgstr "ການເຂົ້າເຖິງຂອງເຈົ້າຂອງ"
+
+#: src/dialogs/permissions.tsx:365
+msgid "Group access"
+msgstr "ການເຂົ້າເຖິງຂອງກຸ່ມ"
+
+#: src/dialogs/permissions.tsx:377
+msgid "Others access"
+msgstr "ການເຂົ້າເຖິງຂອງຜູ້ອື່ນ"
+
+#: src/dialogs/permissions.tsx:390
+msgid "Security context"
+msgstr "ບໍລິບົດຄວາມປອດໄພ"
+
+#: src/dialogs/permissions.tsx:403
+msgid "Set executable as program"
+msgstr "ຕັ້ງຄ່າໃຫ້ປະຕິບັດການເປັນໂປຣແກຣມ"
+
+#: src/dialogs/permissions.tsx:415
+msgid "Change"
+msgstr "ປ່ຽນ"
+
+#: src/dialogs/permissions.tsx:422
+msgid "Change permissions for enclosed files"
+msgstr "ປ່ຽນການອະນຸຍາດສຳລັບໄຟລ໌ທີ່ຢູ່ພາຍໃນ"
+
+#: src/dialogs/delete.tsx:34
+msgid "Force delete $0 items"
+msgstr "ບັງຄັບລຶບ $0 ລາຍການ"
+
+#: src/dialogs/delete.tsx:34
+msgid "Delete $0 items?"
+msgstr "ລຶບ $0 ລາຍການບໍ່?"
+
+#: src/dialogs/delete.tsx:40
+msgid "Force delete file $0?"
+msgstr "ບັງຄັບລຶບໄຟລ໌ $0 ບໍ່?"
+
+#: src/dialogs/delete.tsx:40
+msgid "Delete file $0?"
+msgstr "ລຶບໄຟລ໌ $0 ບໍ່?"
+
+#: src/dialogs/delete.tsx:44
+msgid "Force delete link $0?"
+msgstr "ບັງຄັບລຶບລິ້ງ $0 ບໍ່?"
+
+#: src/dialogs/delete.tsx:44
+msgid "Delete link $0?"
+msgstr "ລຶບລິ້ງ $0 ບໍ່?"
+
+#: src/dialogs/delete.tsx:48
+msgid "Force delete directory $0?"
+msgstr "ບັງຄັບລຶບໄດເຣັກທໍຣີ $0 ບໍ່?"
+
+#: src/dialogs/delete.tsx:48
+msgid "Delete directory $0?"
+msgstr "ລຶບໄດເຣັກທໍຣີ $0 ບໍ່?"
+
+#: src/dialogs/delete.tsx:51
+msgid "Force delete $0"
+msgstr "ບັງຄັບລຶບ $0"
+
+#: src/dialogs/delete.tsx:51
+msgid "Delete $0?"
+msgstr "ລຶບ $0 ບໍ່?"
+
+#: src/dialogs/delete.tsx:95 src/menu.tsx:169 src/menu.tsx:211
+msgid "Delete"
+msgstr "ລຶບ"
+
+#: src/dialogs/rename.tsx:78 src/menu.tsx:163
+msgid "Rename"
+msgstr "ປ່ຽນຊື່"
+
 #: src/dialogs/rename.tsx:85 src/dialogs/editor.tsx:250
 #: src/dialogs/editor.tsx:307
 msgid "Overwrite"
@@ -618,53 +377,25 @@ msgstr "ຊື່ໃໝ່"
 msgid "Rename $0?"
 msgstr "ປ່ຽນຊື່ $0 ບໍ່?"
 
-#: src/dialogs/mkdir.tsx:31
-msgid "Directory name cannot be empty"
-msgstr "ຊື່ໄດເຣັກທໍຣີບໍ່ສາມາດວ່າງເປົ່າໄດ້"
+#: src/dialogs/create-file.tsx:152 src/menu.tsx:112
+msgid "Create file"
+msgstr "ສ້າງໄຟລ໌"
 
-#: src/dialogs/mkdir.tsx:33
-msgid "Directory name too long"
-msgstr "ຊື່ໄດເຣັກທໍຣີຍາວເກີນໄປ"
+#: src/dialogs/create-file.tsx:164
+msgid "File name"
+msgstr "ຊື່ໄຟລ໌"
 
-#: src/dialogs/mkdir.tsx:35
-msgid "Directory name cannot include a /"
-msgstr "ຊື່ໄດເຣັກທໍຣີບໍ່ສາມາດມີເຄື່ອງໝາຍ /"
-
-#: src/dialogs/mkdir.tsx:97
-msgid "Directory name"
-msgstr "ຊື່ໄດເຣັກທໍຣີ"
-
-#: src/dialogs/mkdir.tsx:111
-msgid "Directory owner"
-msgstr "ເຈົ້າຂອງໄດເຣັກທໍຣີ"
-
-#: src/dialogs/mkdir.tsx:136 src/dialogs/create-file.tsx:208
+#: src/dialogs/create-file.tsx:208 src/dialogs/mkdir.tsx:136
 msgid "Create"
 msgstr "ສ້າງ"
 
-#: src/dialogs/copyPasteOwnership.tsx:110
-msgid "(original owner)"
-msgstr "(ເຈົ້າຂອງເດີມ)"
+#: src/dialogs/create-file.tsx:228
+msgid "Cannot create file in current directory"
+msgstr "ບໍ່ສາມາດສ້າງໄຟລ໌ໃນໄດເຣັກທໍຣີປັດຈຸບັນໄດ້"
 
-#: src/dialogs/copyPasteOwnership.tsx:119
-msgid "keep original owners"
-msgstr "ຮັກສາເຈົ້າຂອງເດີມໄວ້"
-
-#: src/dialogs/copyPasteOwnership.tsx:182
-msgid "Paste as owner"
-msgstr "ວາງໃນຖານະເຈົ້າຂອງ"
-
-#: src/dialogs/copyPasteOwnership.tsx:187
-msgid ""
-"Files being pasted have a different owner. By default, ownership will be "
-"changed to match the destination directory."
-msgstr ""
-"ໄຟລ໌ທີ່ກຳລັງວາງມີເຈົ້າຂອງທີ່ແຕກຕ່າງກັນ. ໂດຍຄ່າເລີ່ມຕົ້ນ, "
-"ຄວາມເປັນເຈົ້າຂອງຈະຖືກປ່ຽນໃຫ້ກົງກັບໄດເຣັກທໍຣີປາຍທາງ."
-
-#: src/dialogs/copyPasteOwnership.tsx:190
-msgid "New owner"
-msgstr "ເຈົ້າຂອງໃໝ່"
+#: src/dialogs/create-file.tsx:230
+msgid "Permission denied"
+msgstr "ການອະນຸຍາດຖືກປະຕິເສດ"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:33 src/dialogs/editor.tsx:270
 msgid "Close"
@@ -686,6 +417,10 @@ msgstr "ໄປຂ້າງໜ້າ"
 #: src/dialogs/keyboardShortcutsHelp.tsx:79
 msgid "Activate selected item, enter directory"
 msgstr "ເປີດໃຊ້ລາຍການທີ່ເລືອກ, ເຂົ້າສູ່ໄດເຣັກທໍຣີ"
+
+#: src/dialogs/keyboardShortcutsHelp.tsx:87 src/files-breadcrumbs.tsx:303
+msgid "Edit path"
+msgstr "ແກ້ໄຂເສັ້ນທາງ (Path)"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:95
 msgid "Rename selected file or directory"
@@ -732,6 +467,30 @@ msgstr "ກຳລັງແກ້ໄຂ"
 #| msgid "Edit $0"
 msgid "Editor"
 msgstr "ແກ້ໄຂ $0"
+
+#: src/dialogs/mkdir.tsx:31
+msgid "Directory name cannot be empty"
+msgstr "ຊື່ໄດເຣັກທໍຣີບໍ່ສາມາດວ່າງເປົ່າໄດ້"
+
+#: src/dialogs/mkdir.tsx:33
+msgid "Directory name too long"
+msgstr "ຊື່ໄດເຣັກທໍຣີຍາວເກີນໄປ"
+
+#: src/dialogs/mkdir.tsx:35
+msgid "Directory name cannot include a /"
+msgstr "ຊື່ໄດເຣັກທໍຣີບໍ່ສາມາດມີເຄື່ອງໝາຍ /"
+
+#: src/dialogs/mkdir.tsx:81 src/menu.tsx:107
+msgid "Create directory"
+msgstr "ສ້າງໄດເຣັກທໍຣີ"
+
+#: src/dialogs/mkdir.tsx:97
+msgid "Directory name"
+msgstr "ຊື່ໄດເຣັກທໍຣີ"
+
+#: src/dialogs/mkdir.tsx:111
+msgid "Directory owner"
+msgstr "ເຈົ້າຂອງໄດເຣັກທໍຣີ"
 
 #: src/dialogs/editor.tsx:48 src/dialogs/editor.tsx:221
 msgid "The file has been removed on disk"
@@ -786,17 +545,258 @@ msgstr "$0 ມີການປ່ຽນແປງທີ່ຍັງບໍ່ທັ
 msgid "Discard"
 msgstr "ຖິ້ມໄປ"
 
-#: src/dialogs/create-file.tsx:164
-msgid "File name"
-msgstr "ຊື່ໄຟລ໌"
+#: src/header.tsx:53 src/files-card-body.tsx:578
+msgid "Name"
+msgstr "ຊື່"
 
-#: src/dialogs/create-file.tsx:228
-msgid "Cannot create file in current directory"
-msgstr "ບໍ່ສາມາດສ້າງໄຟລ໌ໃນໄດເຣັກທໍຣີປັດຈຸບັນໄດ້"
+#: src/header.tsx:56
+msgid "A-Z"
+msgstr "A-Z"
 
-#: src/dialogs/create-file.tsx:230
-msgid "Permission denied"
-msgstr "ການອະນຸຍາດຖືກປະຕິເສດ"
+#: src/header.tsx:60
+msgid "Z-A"
+msgstr "Z-A"
+
+#: src/header.tsx:64 src/files-card-body.tsx:579 src/files-card-body.tsx:696
+msgid "Size"
+msgstr "ຂະໜາດ"
+
+#: src/header.tsx:67
+msgid "Largest size"
+msgstr "ຂະໜາດໃຫຍ່ທີ່ສຸດ"
+
+#: src/header.tsx:71
+msgid "Smallest size"
+msgstr "ຂະໜາດນ້ອຍທີ່ສຸດ"
+
+#: src/header.tsx:75 src/files-card-body.tsx:583 src/files-card-body.tsx:703
+msgid "Modified"
+msgstr "ແກ້ໄຂເມື່ອ"
+
+#: src/header.tsx:78
+msgid "First modified"
+msgstr "ແກ້ໄຂຄັ້ງທຳອິດ"
+
+#: src/header.tsx:82
+msgid "Last modified"
+msgstr "ແກ້ໄຂຫຼ້າສຸດ"
+
+#: src/header.tsx:89
+msgid "Owner ascending"
+msgstr "ເຈົ້າຂອງ (ນ້ອຍໄປຫາຫຼາຍ)"
+
+#: src/header.tsx:93
+msgid "Owner descending"
+msgstr "ເຈົ້າຂອງ (ຫຼາຍໄປຫານ້ອຍ)"
+
+#: src/header.tsx:97 src/files-card-body.tsx:593 src/files-card-body.tsx:718
+msgid "Permissions"
+msgstr "ການອະນຸຍາດ"
+
+#: src/header.tsx:100
+msgid "Most permissive"
+msgstr "ການອະນຸຍາດຫຼາຍທີ່ສຸດ"
+
+#: src/header.tsx:104
+msgid "Least permissive"
+msgstr "ການອະນຸຍາດໜ້ອຍທີ່ສຸດ"
+
+#: src/header.tsx:152
+msgid "Show keyboard shortcuts"
+msgstr "ສະແດງຄີລັດຄີບອດ"
+
+#: src/header.tsx:177
+msgid "Filter directory"
+msgstr "ຕອງໄດເຣັກທໍຣີ"
+
+#: src/header.tsx:240
+msgid "Display as a list"
+msgstr "ສະແດງເປັນລາຍການ"
+
+#: src/header.tsx:241
+msgid "Display as a grid"
+msgstr "ສະແດງເປັນຕາຕະລາງ"
+
+#: src/header.tsx:258
+msgid "Sort"
+msgstr "ຈັດລຽງ"
+
+#: src/header.tsx:271
+msgid "Hide hidden items"
+msgstr "ເຊື່ອງລາຍການທີ່ຖືກເຊື່ອງ"
+
+#: src/header.tsx:271 src/files-card-body.tsx:566
+msgid "Show hidden items"
+msgstr "ສະແດງລາຍການທີ່ຖືກເຊື່ອງ"
+
+#: src/menu.tsx:53
+msgid "\"$0\" exists, not overwriting with paste."
+msgstr "\"$0\" ມີຢູ່ແລ້ວ, ຈະບໍ່ວາງທັບ."
+
+#: src/menu.tsx:118 src/menu.tsx:158 src/menu.tsx:225
+msgid "Edit permissions"
+msgstr "ແກ້ໄຂການອະນຸຍາດ"
+
+#: src/menu.tsx:127 src/menu.tsx:188
+msgid "Open in terminal"
+msgstr "ເປີດໃນເທີມິນໍ (Terminal)"
+
+#: src/menu.tsx:144
+msgid "Open text file"
+msgstr "ເປີດໄຟລ໌ຂໍ້ຄວາມ"
+
+#: src/menu.tsx:152 src/menu.tsx:206
+msgid "Copy"
+msgstr "ກັອບປີ້"
+
+#: src/menu.tsx:179
+msgid "Download"
+msgstr "ດາວໂຫຼດ"
+
+#: src/common.ts:49
+msgid "None"
+msgstr "ບໍ່ມີ"
+
+#: src/common.ts:50
+msgid "Execute-only"
+msgstr "ປະຕິບັດການເທົ່ານັ້ນ (Execute-only)"
+
+#: src/common.ts:52
+msgid "Write and execute"
+msgstr "ຂຽນ ແລະ ປະຕິບັດການ"
+
+#: src/common.ts:54
+msgid "Read and execute"
+msgstr "ອ່ານ ແລະ ປະຕິບັດການ"
+
+#: src/common.ts:56
+msgid "Read, write, and execute"
+msgstr "ອ່ານ, ຂຽນ, ແລະ ປະຕິບັດການ"
+
+#: src/common.ts:60
+msgid "Block device"
+msgstr "ອຸປະກອນບລັອກ"
+
+#: src/common.ts:61
+msgid "Character device"
+msgstr "ອຸປະກອນຕົວອັກສອນ"
+
+#: src/common.ts:62
+msgid "Directory"
+msgstr "ໄດເຣັກທໍຣີ"
+
+#: src/common.ts:63
+msgid "Named pipe"
+msgstr "Named pipe"
+
+#: src/common.ts:64
+msgid "Symbolic link"
+msgstr "ລິ້ງສັນຍະລັກ (Symbolic link)"
+
+#: src/common.ts:65
+msgid "Regular file"
+msgstr "ໄຟລ໌ປົກກະຕິ"
+
+#: src/common.ts:66
+msgid "Socket"
+msgstr "ຊັອກເກັດ (Socket)"
+
+#: src/common.ts:106
+msgid "Name too long"
+msgstr "ຊື່ຍາວເກີນໄປ"
+
+#: src/common.ts:108
+msgid "Name cannot include a /"
+msgstr "ຊື່ບໍ່ສາມາດມີເຄື່ອງໝາຍ /"
+
+#: src/common.ts:110
+msgid "Filename is the same as original name"
+msgstr "ຊື່ໄຟລ໌ຄືກັນກັບຊື່ເດີມ"
+
+#: src/files-breadcrumbs.tsx:46
+msgid "Home"
+msgstr "ໜ້າຫຼັກ (Home)"
+
+#: src/files-breadcrumbs.tsx:94
+msgid "Unable to create bookmark directory"
+msgstr "ບໍ່ສາມາດສ້າງໄດເຣັກທໍຣີບຸກມາກໄດ້"
+
+#: src/files-breadcrumbs.tsx:117
+msgid "Unable to save bookmark file"
+msgstr "ບໍ່ສາມາດບັນທຶກໄຟລ໌ບຸກມາກໄດ້"
+
+#: src/files-breadcrumbs.tsx:139
+msgid "Remove from bookmarks"
+msgstr "ລຶບອອກຈາກບຸກມາກ"
+
+#: src/files-breadcrumbs.tsx:141
+msgid "Add to bookmarks"
+msgstr "ເພີ່ມເຂົ້າໃນບຸກມາກ"
+
+#: src/files-breadcrumbs.tsx:154
+msgid "Bookmarks"
+msgstr "ບຸກມາກ"
+
+#: src/files-breadcrumbs.tsx:161
+#, fuzzy
+#| msgid "Bookmarks"
+msgid "Bookmarked"
+msgstr "ບຸກມາກ"
+
+#: src/files-breadcrumbs.tsx:161
+#, fuzzy
+#| msgid "Add to bookmarks"
+msgid "Not bookmarked"
+msgstr "ເພີ່ມເຂົ້າໃນບຸກມາກ"
+
+#: src/files-breadcrumbs.tsx:236
+msgid "Filesystem"
+msgstr "ລະບົບໄຟລ໌"
+
+#: src/files-card-body.tsx:550
+msgid "No matching results"
+msgstr "ບໍ່ພົບຜົນລັບທີ່ກົງກັນ"
+
+#: src/files-card-body.tsx:551
+msgid "Clear filter"
+msgstr "ລຶບຕົວຕອງ"
+
+#: src/files-card-body.tsx:558
+msgid "Directory is empty"
+msgstr "ໄດເຣັກທໍຣີວ່າງເປົ່າ"
+
+#: src/files-card-body.tsx:563
+msgid "$0 item is hidden"
+msgid_plural "$0 items are hidden"
+msgstr[0] "$0 ລາຍການຖືກເຊື່ອງໄວ້"
+
+#: src/files-card-body.tsx:622
+msgid "Folder"
+msgstr "ໂຟນເດີ"
+
+#: src/files-card-body.tsx:624
+msgid "File"
+msgstr "ໄຟລ໌"
+
+#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
+msgid "Others"
+msgstr "ອື່ນໆ"
+
+#: src/files-footer-detail.tsx:36
+msgid "$0 files selected"
+msgstr "ເລືອກແລ້ວ $0 ໄຟລ໌"
+
+#: src/files-footer-detail.tsx:64
+msgid "Directory contains $0 directories, $1 files"
+msgstr "ໄດເຣັກທໍຣີປະກອບມີ $0 ໄດເຣັກທໍຣີ, $1 ໄຟລ໌"
+
+#: src/files-footer-detail.tsx:65
+msgid "Directory contains $0 directories, $1 files, $2 hidden"
+msgstr "ໄດເຣັກທໍຣີປະກອບມີ $0 ໄດເຣັກທໍຣີ, $1 ໄຟລ໌, ເຊື່ອງໄວ້ $2"
+
+#: src/files-footer-detail.tsx:144
+msgid "User"
+msgstr "ຜູ້ໃຊ້"
 
 #: src/manifest.json:0
 msgid "File browser"

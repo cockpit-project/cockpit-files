@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 17:58+0000\n"
+"POT-Creation-Date: 2026-12-28 10:21+0000\n"
 "PO-Revision-Date: 2026-12-04 20:18+0000\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <https://translate.fedoraproject.org/projects/"
@@ -31,147 +31,13 @@ msgstr ""
 msgid "Cockpit Files"
 msgstr "Fișiere Cockpit"
 
-#: src/files-card-body.tsx:550
-msgid "No matching results"
-msgstr "Nu s-au găsit rezultate"
+#: src/files-folder-view.tsx:156
+msgid "Drop files to upload"
+msgstr "Trageți fișierele pentru a le încărca"
 
-#: src/files-card-body.tsx:551
-msgid "Clear filter"
-msgstr "Șterge filtrul"
-
-#: src/files-card-body.tsx:558
-msgid "Directory is empty"
-msgstr "Directorul este gol"
-
-#: src/files-card-body.tsx:563
-msgid "$0 item is hidden"
-msgid_plural "$0 items are hidden"
-msgstr[0] "$0 element este ascuns"
-msgstr[1] "$0 elemente sunt ascunse"
-msgstr[2] "$0 de elemente sunt ascunse"
-
-#: src/files-card-body.tsx:566 src/header.tsx:271
-msgid "Show hidden items"
-msgstr "Afișează elementele ascunse"
-
-#: src/files-card-body.tsx:578 src/header.tsx:53
-msgid "Name"
-msgstr "Nume"
-
-#: src/files-card-body.tsx:579 src/files-card-body.tsx:696 src/header.tsx:64
-msgid "Size"
-msgstr "Dimensiune"
-
-#: src/files-card-body.tsx:583 src/files-card-body.tsx:703 src/header.tsx:75
-msgid "Modified"
-msgstr "Modificat"
-
-#: src/files-card-body.tsx:588 src/files-card-body.tsx:635
-#: src/files-card-body.tsx:711 src/header.tsx:86 src/files-footer-detail.tsx:80
-#: src/dialogs/permissions.tsx:319 src/dialogs/create-file.tsx:185
-msgid "Owner"
-msgstr "Proprietar"
-
-#: src/files-card-body.tsx:593 src/files-card-body.tsx:718 src/header.tsx:97
-msgid "Permissions"
-msgstr "Permisiuni"
-
-#: src/files-card-body.tsx:622
-msgid "Folder"
-msgstr "Dosar"
-
-#: src/files-card-body.tsx:624
-msgid "File"
-msgstr "Fișier"
-
-#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
-#: src/files-footer-detail.tsx:152 src/dialogs/permissions.tsx:334
-msgid "Group"
-msgstr "Grup"
-
-#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
-msgid "Others"
-msgstr "Alții"
-
-#: src/header.tsx:56
-msgid "A-Z"
-msgstr "A-Z"
-
-#: src/header.tsx:60
-msgid "Z-A"
-msgstr "Z-A"
-
-#: src/header.tsx:67
-msgid "Largest size"
-msgstr "Dimensiune mai mare"
-
-#: src/header.tsx:71
-msgid "Smallest size"
-msgstr "Dimensiune mai mică"
-
-#: src/header.tsx:78
-msgid "First modified"
-msgstr "Prima modificare"
-
-#: src/header.tsx:82
-msgid "Last modified"
-msgstr "Ultima modificare"
-
-#: src/header.tsx:89
-msgid "Owner ascending"
-msgstr "Proprietar ascendent"
-
-#: src/header.tsx:93
-msgid "Owner descending"
-msgstr "Proprietar descendent"
-
-#: src/header.tsx:100
-msgid "Most permissive"
-msgstr "Mai mult permisiv"
-
-#: src/header.tsx:104
-msgid "Least permissive"
-msgstr "Mai puțin permisiv"
-
-#: src/header.tsx:152
-msgid "Show keyboard shortcuts"
-msgstr "Afișează comenzile rapide de la tastatură"
-
-#: src/header.tsx:177
-msgid "Filter directory"
-msgstr "Filtrare director"
-
-#: src/header.tsx:240
-msgid "Display as a list"
-msgstr "Afișează sub formă de listă"
-
-#: src/header.tsx:241
-msgid "Display as a grid"
-msgstr "Afișează sub formă de grilă"
-
-#: src/header.tsx:258
-msgid "Sort"
-msgstr "Sortare"
-
-#: src/header.tsx:271
-msgid "Hide hidden items"
-msgstr "Ascunde elementele ascunse"
-
-#: src/files-footer-detail.tsx:36
-msgid "$0 files selected"
-msgstr "$0 fișiere selectate"
-
-#: src/files-footer-detail.tsx:64
-msgid "Directory contains $0 directories, $1 files"
-msgstr "Directorul conține $0 directoare și $1 fișiere"
-
-#: src/files-footer-detail.tsx:65
-msgid "Directory contains $0 directories, $1 files, $2 hidden"
-msgstr "Directorul conține $0 directoare și $1 fișiere, $2 ascunse"
-
-#: src/files-footer-detail.tsx:144
-msgid "User"
-msgstr "Utilizator"
+#: src/files-folder-view.tsx:164
+msgid "Cannot drop files, another upload is already in progress"
+msgstr "Nu se pot adăuga fișiere, deoarece este deja în curs o altă încărcare"
 
 #: src/upload-button.tsx:56
 msgid "$0 files"
@@ -213,11 +79,11 @@ msgstr "Înlocuiește"
 msgid "Keep original"
 msgstr "Păstrează originalul"
 
-#: src/upload-button.tsx:146 src/dialogs/delete.tsx:97
-#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:230
-#: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:138
-#: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/editor.tsx:270
-#: src/dialogs/editor.tsx:336 src/dialogs/create-file.tsx:211
+#: src/upload-button.tsx:146 src/dialogs/symlink.tsx:230
+#: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/permissions.tsx:424
+#: src/dialogs/delete.tsx:97 src/dialogs/rename.tsx:87
+#: src/dialogs/create-file.tsx:211 src/dialogs/mkdir.tsx:138
+#: src/dialogs/editor.tsx:270 src/dialogs/editor.tsx:336
 msgid "Cancel"
 msgstr "Anulează"
 
@@ -270,289 +136,17 @@ msgstr "Încărcare $0% finalizată"
 msgid "Upload"
 msgstr "Încărcare"
 
-#: src/common.ts:49
-msgid "None"
-msgstr "Niciuna"
-
-#: src/common.ts:50
-msgid "Execute-only"
-msgstr "Doar execuție"
-
-#: src/common.ts:51 src/dialogs/permissions.tsx:245
-msgid "Write-only"
-msgstr "Numai-scriere"
-
-#: src/common.ts:52
-msgid "Write and execute"
-msgstr "Scriere și executare"
-
-#: src/common.ts:53 src/dialogs/permissions.tsx:230 src/dialogs/editor.tsx:189
-msgid "Read-only"
-msgstr "Numai-citire"
-
-#: src/common.ts:54
-msgid "Read and execute"
-msgstr "Citire și executare"
-
-#: src/common.ts:55 src/dialogs/permissions.tsx:225
-msgid "Read and write"
-msgstr "Citire și scriere"
-
-#: src/common.ts:56
-msgid "Read, write, and execute"
-msgstr "Citire, scriere și executare"
-
-#: src/common.ts:60
-msgid "Block device"
-msgstr "Dispozitiv de blocuri"
-
-#: src/common.ts:61
-msgid "Character device"
-msgstr "Dispozitiv de caractere"
-
-#: src/common.ts:62
-msgid "Directory"
-msgstr "Director"
-
-#: src/common.ts:63
-msgid "Named pipe"
-msgstr "Conductă cu nume"
-
-#: src/common.ts:64
-msgid "Symbolic link"
-msgstr "Legătură simbolică"
-
-#: src/common.ts:65
-msgid "Regular file"
-msgstr "Fișier obișnuit"
-
-#: src/common.ts:66
-msgid "Socket"
-msgstr "Soclu"
-
-#: src/common.ts:104 src/dialogs/symlink.tsx:36
+#: src/dialogs/symlink.tsx:36 src/common.ts:104
 msgid "Name cannot be empty"
 msgstr "Numele nu poate fi gol"
 
-#: src/common.ts:106
-msgid "Name too long"
-msgstr "Numele este prea lung"
-
-#: src/common.ts:108
-msgid "Name cannot include a /"
-msgstr "Numele nu poate să includă o /"
-
-#: src/common.ts:110
-msgid "Filename is the same as original name"
-msgstr "Numele fișierului este același cu numele original"
-
-#: src/common.ts:113 src/dialogs/symlink.tsx:39
+#: src/dialogs/symlink.tsx:39 src/common.ts:113
 msgid "Directory with the same name exists"
 msgstr "Există deja un director cu același nume"
 
-#: src/common.ts:115 src/dialogs/symlink.tsx:41
+#: src/dialogs/symlink.tsx:41 src/common.ts:115
 msgid "File exists"
 msgstr "Fișierul există"
-
-#: src/menu.tsx:51 src/dialogs/copyPasteOwnership.tsx:56
-msgid "Pasting failed"
-msgstr "Lipirea a eșuat"
-
-#: src/menu.tsx:53
-msgid "\"$0\" exists, not overwriting with paste."
-msgstr "„$0” există, nu se suprascrie la lipire."
-
-#: src/menu.tsx:100 src/dialogs/copyPasteOwnership.tsx:168
-msgid "Paste"
-msgstr "Lipește"
-
-#: src/menu.tsx:107 src/dialogs/mkdir.tsx:81
-msgid "Create directory"
-msgstr "Creează un director"
-
-#: src/menu.tsx:112 src/dialogs/create-file.tsx:152
-msgid "Create file"
-msgstr "Creează un fișier"
-
-#: src/menu.tsx:118 src/menu.tsx:158 src/menu.tsx:225
-msgid "Edit permissions"
-msgstr "Editează permisiunile"
-
-#: src/menu.tsx:127 src/menu.tsx:188
-msgid "Open in terminal"
-msgstr "Deschide în terminal"
-
-#: src/menu.tsx:144
-msgid "Open text file"
-msgstr "Deschide fișierul de text"
-
-#: src/menu.tsx:152 src/menu.tsx:206
-msgid "Copy"
-msgstr "Copiază"
-
-#: src/menu.tsx:163 src/dialogs/rename.tsx:78
-msgid "Rename"
-msgstr "Redenumește"
-
-#: src/menu.tsx:169 src/menu.tsx:211 src/dialogs/delete.tsx:95
-msgid "Delete"
-msgstr "Șterge"
-
-#: src/menu.tsx:179
-msgid "Download"
-msgstr "Descărcare"
-
-#: src/menu.tsx:198 src/dialogs/symlink.tsx:228
-msgid "Create link"
-msgstr "Creează o legătură"
-
-#: src/files-folder-view.tsx:156
-msgid "Drop files to upload"
-msgstr "Trageți fișierele pentru a le încărca"
-
-#: src/files-folder-view.tsx:164
-msgid "Cannot drop files, another upload is already in progress"
-msgstr "Nu se pot adăuga fișiere, deoarece este deja în curs o altă încărcare"
-
-#: src/files-breadcrumbs.tsx:46
-msgid "Home"
-msgstr "Acasă"
-
-#: src/files-breadcrumbs.tsx:94
-msgid "Unable to create bookmark directory"
-msgstr "Nu se poate crea directorul de marcaje"
-
-#: src/files-breadcrumbs.tsx:117
-msgid "Unable to save bookmark file"
-msgstr "Nu se poate salva fișierul cu marcaje"
-
-#: src/files-breadcrumbs.tsx:139
-msgid "Remove from bookmarks"
-msgstr "Elimină din marcaje"
-
-#: src/files-breadcrumbs.tsx:141
-msgid "Add to bookmarks"
-msgstr "Adaugă la marcaje"
-
-#: src/files-breadcrumbs.tsx:154
-msgid "Bookmarks"
-msgstr "Marcaje"
-
-#: src/files-breadcrumbs.tsx:161
-msgid "Bookmarked"
-msgstr "Adăugat la marcaje"
-
-#: src/files-breadcrumbs.tsx:161
-msgid "Not bookmarked"
-msgstr "Nu este adăugat la marcaje"
-
-#: src/files-breadcrumbs.tsx:236
-msgid "Filesystem"
-msgstr "Sistem de fișiere"
-
-#: src/files-breadcrumbs.tsx:303 src/dialogs/keyboardShortcutsHelp.tsx:87
-msgid "Edit path"
-msgstr "Editează ruta"
-
-#: src/dialogs/delete.tsx:34
-msgid "Force delete $0 items"
-msgstr "Forțează ștergerea a $0 elemente"
-
-#: src/dialogs/delete.tsx:34
-msgid "Delete $0 items?"
-msgstr "Ștergeți $0 elemente?"
-
-#: src/dialogs/delete.tsx:40
-msgid "Force delete file $0?"
-msgstr "Forțați ștergerea fișierului $0?"
-
-#: src/dialogs/delete.tsx:40
-msgid "Delete file $0?"
-msgstr "Ștergeți fișierul $0?"
-
-#: src/dialogs/delete.tsx:44
-msgid "Force delete link $0?"
-msgstr "Forțați ștergerea legăturii $0?"
-
-#: src/dialogs/delete.tsx:44
-msgid "Delete link $0?"
-msgstr "Ștergeți legătura $0?"
-
-#: src/dialogs/delete.tsx:48
-msgid "Force delete directory $0?"
-msgstr "Forțați ștergerea directorului $0?"
-
-#: src/dialogs/delete.tsx:48
-msgid "Delete directory $0?"
-msgstr "Ștergeți directorul $0?"
-
-#: src/dialogs/delete.tsx:51
-msgid "Force delete $0"
-msgstr "Forțează ștergerea $0"
-
-#: src/dialogs/delete.tsx:51
-msgid "Delete $0?"
-msgstr "Ștergeți $0?"
-
-#: src/dialogs/permissions.tsx:235
-msgid "No access"
-msgstr "Fără acces"
-
-#: src/dialogs/permissions.tsx:279
-msgid "Missing type"
-msgstr "Tipul lipsește"
-
-#: src/dialogs/permissions.tsx:285
-msgid "Collapse"
-msgstr "Restrânge"
-
-#: src/dialogs/permissions.tsx:286
-msgid "Show all files"
-msgstr "Afișează toate fișierele"
-
-#: src/dialogs/permissions.tsx:304
-msgid "$0 permissions"
-msgstr "permisiuni $0"
-
-#: src/dialogs/permissions.tsx:305
-msgid "Permissions for $0 files"
-msgstr "Permisiuni pentru $0 fișiere"
-
-#: src/dialogs/permissions.tsx:318
-msgid "Ownership"
-msgstr "Deținător"
-
-#: src/dialogs/permissions.tsx:351
-msgid "Access"
-msgstr "Acces"
-
-#: src/dialogs/permissions.tsx:353
-msgid "Owner access"
-msgstr "Acces proprietar"
-
-#: src/dialogs/permissions.tsx:365
-msgid "Group access"
-msgstr "Acces grup"
-
-#: src/dialogs/permissions.tsx:377
-msgid "Others access"
-msgstr "Acces pentru alții"
-
-#: src/dialogs/permissions.tsx:390
-msgid "Security context"
-msgstr "Context de securitate"
-
-#: src/dialogs/permissions.tsx:403
-msgid "Set executable as program"
-msgstr "Definiți executabilul ca program"
-
-#: src/dialogs/permissions.tsx:415
-msgid "Change"
-msgstr "Modifică"
-
-#: src/dialogs/permissions.tsx:422
-msgid "Change permissions for enclosed files"
-msgstr "Modifică permisiunile pentru fișierele atașate"
 
 #: src/dialogs/symlink.tsx:53
 msgid "link to $0"
@@ -603,6 +197,173 @@ msgstr "Absolută"
 msgid "Relative"
 msgstr "Relativă"
 
+#: src/dialogs/symlink.tsx:228 src/menu.tsx:198
+msgid "Create link"
+msgstr "Creează o legătură"
+
+#: src/dialogs/copyPasteOwnership.tsx:56 src/menu.tsx:51
+msgid "Pasting failed"
+msgstr "Lipirea a eșuat"
+
+#: src/dialogs/copyPasteOwnership.tsx:110
+msgid "(original owner)"
+msgstr "(proprietarul inițial)"
+
+#: src/dialogs/copyPasteOwnership.tsx:119
+msgid "keep original owners"
+msgstr "păstrează proprietarii originali"
+
+#: src/dialogs/copyPasteOwnership.tsx:168 src/menu.tsx:100
+msgid "Paste"
+msgstr "Lipește"
+
+#: src/dialogs/copyPasteOwnership.tsx:182
+msgid "Paste as owner"
+msgstr "Lipește ca proprietar"
+
+#: src/dialogs/copyPasteOwnership.tsx:187
+msgid ""
+"Files being pasted have a different owner. By default, ownership will be "
+"changed to match the destination directory."
+msgstr ""
+"Fișierele care sunt lipite au un alt proprietar. În mod implicit, "
+"proprieterul va fi schimbat pentru a corespunde directorului de destinație."
+
+#: src/dialogs/copyPasteOwnership.tsx:190
+msgid "New owner"
+msgstr "Proprietar nou"
+
+#: src/dialogs/permissions.tsx:225 src/common.ts:55
+msgid "Read and write"
+msgstr "Citire și scriere"
+
+#: src/dialogs/permissions.tsx:230 src/dialogs/editor.tsx:189 src/common.ts:53
+msgid "Read-only"
+msgstr "Numai-citire"
+
+#: src/dialogs/permissions.tsx:235
+msgid "No access"
+msgstr "Fără acces"
+
+#: src/dialogs/permissions.tsx:245 src/common.ts:51
+msgid "Write-only"
+msgstr "Numai-scriere"
+
+#: src/dialogs/permissions.tsx:279
+msgid "Missing type"
+msgstr "Tipul lipsește"
+
+#: src/dialogs/permissions.tsx:285
+msgid "Collapse"
+msgstr "Restrânge"
+
+#: src/dialogs/permissions.tsx:286
+msgid "Show all files"
+msgstr "Afișează toate fișierele"
+
+#: src/dialogs/permissions.tsx:304
+msgid "$0 permissions"
+msgstr "permisiuni $0"
+
+#: src/dialogs/permissions.tsx:305
+msgid "Permissions for $0 files"
+msgstr "Permisiuni pentru $0 fișiere"
+
+#: src/dialogs/permissions.tsx:318
+msgid "Ownership"
+msgstr "Deținător"
+
+#: src/dialogs/permissions.tsx:319 src/dialogs/create-file.tsx:185
+#: src/header.tsx:86 src/files-card-body.tsx:588 src/files-card-body.tsx:635
+#: src/files-card-body.tsx:711 src/files-footer-detail.tsx:80
+msgid "Owner"
+msgstr "Proprietar"
+
+#: src/dialogs/permissions.tsx:334 src/files-card-body.tsx:635
+#: src/files-footer-detail.tsx:80 src/files-footer-detail.tsx:152
+msgid "Group"
+msgstr "Grup"
+
+#: src/dialogs/permissions.tsx:351
+msgid "Access"
+msgstr "Acces"
+
+#: src/dialogs/permissions.tsx:353
+msgid "Owner access"
+msgstr "Acces proprietar"
+
+#: src/dialogs/permissions.tsx:365
+msgid "Group access"
+msgstr "Acces grup"
+
+#: src/dialogs/permissions.tsx:377
+msgid "Others access"
+msgstr "Acces pentru alții"
+
+#: src/dialogs/permissions.tsx:390
+msgid "Security context"
+msgstr "Context de securitate"
+
+#: src/dialogs/permissions.tsx:403
+msgid "Set executable as program"
+msgstr "Definiți executabilul ca program"
+
+#: src/dialogs/permissions.tsx:415
+msgid "Change"
+msgstr "Modifică"
+
+#: src/dialogs/permissions.tsx:422
+msgid "Change permissions for enclosed files"
+msgstr "Modifică permisiunile pentru fișierele atașate"
+
+#: src/dialogs/delete.tsx:34
+msgid "Force delete $0 items"
+msgstr "Forțează ștergerea a $0 elemente"
+
+#: src/dialogs/delete.tsx:34
+msgid "Delete $0 items?"
+msgstr "Ștergeți $0 elemente?"
+
+#: src/dialogs/delete.tsx:40
+msgid "Force delete file $0?"
+msgstr "Forțați ștergerea fișierului $0?"
+
+#: src/dialogs/delete.tsx:40
+msgid "Delete file $0?"
+msgstr "Ștergeți fișierul $0?"
+
+#: src/dialogs/delete.tsx:44
+msgid "Force delete link $0?"
+msgstr "Forțați ștergerea legăturii $0?"
+
+#: src/dialogs/delete.tsx:44
+msgid "Delete link $0?"
+msgstr "Ștergeți legătura $0?"
+
+#: src/dialogs/delete.tsx:48
+msgid "Force delete directory $0?"
+msgstr "Forțați ștergerea directorului $0?"
+
+#: src/dialogs/delete.tsx:48
+msgid "Delete directory $0?"
+msgstr "Ștergeți directorul $0?"
+
+#: src/dialogs/delete.tsx:51
+msgid "Force delete $0"
+msgstr "Forțează ștergerea $0"
+
+#: src/dialogs/delete.tsx:51
+msgid "Delete $0?"
+msgstr "Ștergeți $0?"
+
+#: src/dialogs/delete.tsx:95 src/menu.tsx:169 src/menu.tsx:211
+msgid "Delete"
+msgstr "Șterge"
+
+#: src/dialogs/rename.tsx:78 src/menu.tsx:163
+msgid "Rename"
+msgstr "Redenumește"
+
 #: src/dialogs/rename.tsx:85 src/dialogs/editor.tsx:250
 #: src/dialogs/editor.tsx:307
 msgid "Overwrite"
@@ -620,53 +381,25 @@ msgstr "Nume nou"
 msgid "Rename $0?"
 msgstr "Se redenumește $0?"
 
-#: src/dialogs/mkdir.tsx:31
-msgid "Directory name cannot be empty"
-msgstr "Numele directorului nu poate să fie gol"
+#: src/dialogs/create-file.tsx:152 src/menu.tsx:112
+msgid "Create file"
+msgstr "Creează un fișier"
 
-#: src/dialogs/mkdir.tsx:33
-msgid "Directory name too long"
-msgstr "Numele directorului este prea lung"
+#: src/dialogs/create-file.tsx:164
+msgid "File name"
+msgstr "Numele fișierului"
 
-#: src/dialogs/mkdir.tsx:35
-msgid "Directory name cannot include a /"
-msgstr "Numele directorului nu poate să includă o /"
-
-#: src/dialogs/mkdir.tsx:97
-msgid "Directory name"
-msgstr "Numele directorului"
-
-#: src/dialogs/mkdir.tsx:111
-msgid "Directory owner"
-msgstr "Proprietarul directorului"
-
-#: src/dialogs/mkdir.tsx:136 src/dialogs/create-file.tsx:208
+#: src/dialogs/create-file.tsx:208 src/dialogs/mkdir.tsx:136
 msgid "Create"
 msgstr "Creează"
 
-#: src/dialogs/copyPasteOwnership.tsx:110
-msgid "(original owner)"
-msgstr "(proprietarul inițial)"
+#: src/dialogs/create-file.tsx:228
+msgid "Cannot create file in current directory"
+msgstr "Nu se poate crea fișierul în directorul curent"
 
-#: src/dialogs/copyPasteOwnership.tsx:119
-msgid "keep original owners"
-msgstr "păstrează proprietarii originali"
-
-#: src/dialogs/copyPasteOwnership.tsx:182
-msgid "Paste as owner"
-msgstr "Lipește ca proprietar"
-
-#: src/dialogs/copyPasteOwnership.tsx:187
-msgid ""
-"Files being pasted have a different owner. By default, ownership will be "
-"changed to match the destination directory."
-msgstr ""
-"Fișierele care sunt lipite au un alt proprietar. În mod implicit, "
-"proprieterul va fi schimbat pentru a corespunde directorului de destinație."
-
-#: src/dialogs/copyPasteOwnership.tsx:190
-msgid "New owner"
-msgstr "Proprietar nou"
+#: src/dialogs/create-file.tsx:230
+msgid "Permission denied"
+msgstr "Permisiune refuzată"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:33 src/dialogs/editor.tsx:270
 msgid "Close"
@@ -688,6 +421,10 @@ msgstr "Înainte"
 #: src/dialogs/keyboardShortcutsHelp.tsx:79
 msgid "Activate selected item, enter directory"
 msgstr "Activează elementul selectat, intră în director"
+
+#: src/dialogs/keyboardShortcutsHelp.tsx:87 src/files-breadcrumbs.tsx:303
+msgid "Edit path"
+msgstr "Editează ruta"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:95
 msgid "Rename selected file or directory"
@@ -732,6 +469,30 @@ msgstr "Editare"
 #: src/dialogs/keyboardShortcutsHelp.tsx:172
 msgid "Editor"
 msgstr "Editor"
+
+#: src/dialogs/mkdir.tsx:31
+msgid "Directory name cannot be empty"
+msgstr "Numele directorului nu poate să fie gol"
+
+#: src/dialogs/mkdir.tsx:33
+msgid "Directory name too long"
+msgstr "Numele directorului este prea lung"
+
+#: src/dialogs/mkdir.tsx:35
+msgid "Directory name cannot include a /"
+msgstr "Numele directorului nu poate să includă o /"
+
+#: src/dialogs/mkdir.tsx:81 src/menu.tsx:107
+msgid "Create directory"
+msgstr "Creează un director"
+
+#: src/dialogs/mkdir.tsx:97
+msgid "Directory name"
+msgstr "Numele directorului"
+
+#: src/dialogs/mkdir.tsx:111
+msgid "Directory owner"
+msgstr "Proprietarul directorului"
 
 #: src/dialogs/editor.tsx:48 src/dialogs/editor.tsx:221
 msgid "The file has been removed on disk"
@@ -792,17 +553,256 @@ msgstr ""
 msgid "Discard"
 msgstr "Eliminare"
 
-#: src/dialogs/create-file.tsx:164
-msgid "File name"
-msgstr "Numele fișierului"
+#: src/header.tsx:53 src/files-card-body.tsx:578
+msgid "Name"
+msgstr "Nume"
 
-#: src/dialogs/create-file.tsx:228
-msgid "Cannot create file in current directory"
-msgstr "Nu se poate crea fișierul în directorul curent"
+#: src/header.tsx:56
+msgid "A-Z"
+msgstr "A-Z"
 
-#: src/dialogs/create-file.tsx:230
-msgid "Permission denied"
-msgstr "Permisiune refuzată"
+#: src/header.tsx:60
+msgid "Z-A"
+msgstr "Z-A"
+
+#: src/header.tsx:64 src/files-card-body.tsx:579 src/files-card-body.tsx:696
+msgid "Size"
+msgstr "Dimensiune"
+
+#: src/header.tsx:67
+msgid "Largest size"
+msgstr "Dimensiune mai mare"
+
+#: src/header.tsx:71
+msgid "Smallest size"
+msgstr "Dimensiune mai mică"
+
+#: src/header.tsx:75 src/files-card-body.tsx:583 src/files-card-body.tsx:703
+msgid "Modified"
+msgstr "Modificat"
+
+#: src/header.tsx:78
+msgid "First modified"
+msgstr "Prima modificare"
+
+#: src/header.tsx:82
+msgid "Last modified"
+msgstr "Ultima modificare"
+
+#: src/header.tsx:89
+msgid "Owner ascending"
+msgstr "Proprietar ascendent"
+
+#: src/header.tsx:93
+msgid "Owner descending"
+msgstr "Proprietar descendent"
+
+#: src/header.tsx:97 src/files-card-body.tsx:593 src/files-card-body.tsx:718
+msgid "Permissions"
+msgstr "Permisiuni"
+
+#: src/header.tsx:100
+msgid "Most permissive"
+msgstr "Mai mult permisiv"
+
+#: src/header.tsx:104
+msgid "Least permissive"
+msgstr "Mai puțin permisiv"
+
+#: src/header.tsx:152
+msgid "Show keyboard shortcuts"
+msgstr "Afișează comenzile rapide de la tastatură"
+
+#: src/header.tsx:177
+msgid "Filter directory"
+msgstr "Filtrare director"
+
+#: src/header.tsx:240
+msgid "Display as a list"
+msgstr "Afișează sub formă de listă"
+
+#: src/header.tsx:241
+msgid "Display as a grid"
+msgstr "Afișează sub formă de grilă"
+
+#: src/header.tsx:258
+msgid "Sort"
+msgstr "Sortare"
+
+#: src/header.tsx:271
+msgid "Hide hidden items"
+msgstr "Ascunde elementele ascunse"
+
+#: src/header.tsx:271 src/files-card-body.tsx:566
+msgid "Show hidden items"
+msgstr "Afișează elementele ascunse"
+
+#: src/menu.tsx:53
+msgid "\"$0\" exists, not overwriting with paste."
+msgstr "„$0” există, nu se suprascrie la lipire."
+
+#: src/menu.tsx:118 src/menu.tsx:158 src/menu.tsx:225
+msgid "Edit permissions"
+msgstr "Editează permisiunile"
+
+#: src/menu.tsx:127 src/menu.tsx:188
+msgid "Open in terminal"
+msgstr "Deschide în terminal"
+
+#: src/menu.tsx:144
+msgid "Open text file"
+msgstr "Deschide fișierul de text"
+
+#: src/menu.tsx:152 src/menu.tsx:206
+msgid "Copy"
+msgstr "Copiază"
+
+#: src/menu.tsx:179
+msgid "Download"
+msgstr "Descărcare"
+
+#: src/common.ts:49
+msgid "None"
+msgstr "Niciuna"
+
+#: src/common.ts:50
+msgid "Execute-only"
+msgstr "Doar execuție"
+
+#: src/common.ts:52
+msgid "Write and execute"
+msgstr "Scriere și executare"
+
+#: src/common.ts:54
+msgid "Read and execute"
+msgstr "Citire și executare"
+
+#: src/common.ts:56
+msgid "Read, write, and execute"
+msgstr "Citire, scriere și executare"
+
+#: src/common.ts:60
+msgid "Block device"
+msgstr "Dispozitiv de blocuri"
+
+#: src/common.ts:61
+msgid "Character device"
+msgstr "Dispozitiv de caractere"
+
+#: src/common.ts:62
+msgid "Directory"
+msgstr "Director"
+
+#: src/common.ts:63
+msgid "Named pipe"
+msgstr "Conductă cu nume"
+
+#: src/common.ts:64
+msgid "Symbolic link"
+msgstr "Legătură simbolică"
+
+#: src/common.ts:65
+msgid "Regular file"
+msgstr "Fișier obișnuit"
+
+#: src/common.ts:66
+msgid "Socket"
+msgstr "Soclu"
+
+#: src/common.ts:106
+msgid "Name too long"
+msgstr "Numele este prea lung"
+
+#: src/common.ts:108
+msgid "Name cannot include a /"
+msgstr "Numele nu poate să includă o /"
+
+#: src/common.ts:110
+msgid "Filename is the same as original name"
+msgstr "Numele fișierului este același cu numele original"
+
+#: src/files-breadcrumbs.tsx:46
+msgid "Home"
+msgstr "Acasă"
+
+#: src/files-breadcrumbs.tsx:94
+msgid "Unable to create bookmark directory"
+msgstr "Nu se poate crea directorul de marcaje"
+
+#: src/files-breadcrumbs.tsx:117
+msgid "Unable to save bookmark file"
+msgstr "Nu se poate salva fișierul cu marcaje"
+
+#: src/files-breadcrumbs.tsx:139
+msgid "Remove from bookmarks"
+msgstr "Elimină din marcaje"
+
+#: src/files-breadcrumbs.tsx:141
+msgid "Add to bookmarks"
+msgstr "Adaugă la marcaje"
+
+#: src/files-breadcrumbs.tsx:154
+msgid "Bookmarks"
+msgstr "Marcaje"
+
+#: src/files-breadcrumbs.tsx:161
+msgid "Bookmarked"
+msgstr "Adăugat la marcaje"
+
+#: src/files-breadcrumbs.tsx:161
+msgid "Not bookmarked"
+msgstr "Nu este adăugat la marcaje"
+
+#: src/files-breadcrumbs.tsx:236
+msgid "Filesystem"
+msgstr "Sistem de fișiere"
+
+#: src/files-card-body.tsx:550
+msgid "No matching results"
+msgstr "Nu s-au găsit rezultate"
+
+#: src/files-card-body.tsx:551
+msgid "Clear filter"
+msgstr "Șterge filtrul"
+
+#: src/files-card-body.tsx:558
+msgid "Directory is empty"
+msgstr "Directorul este gol"
+
+#: src/files-card-body.tsx:563
+msgid "$0 item is hidden"
+msgid_plural "$0 items are hidden"
+msgstr[0] "$0 element este ascuns"
+msgstr[1] "$0 elemente sunt ascunse"
+msgstr[2] "$0 de elemente sunt ascunse"
+
+#: src/files-card-body.tsx:622
+msgid "Folder"
+msgstr "Dosar"
+
+#: src/files-card-body.tsx:624
+msgid "File"
+msgstr "Fișier"
+
+#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
+msgid "Others"
+msgstr "Alții"
+
+#: src/files-footer-detail.tsx:36
+msgid "$0 files selected"
+msgstr "$0 fișiere selectate"
+
+#: src/files-footer-detail.tsx:64
+msgid "Directory contains $0 directories, $1 files"
+msgstr "Directorul conține $0 directoare și $1 fișiere"
+
+#: src/files-footer-detail.tsx:65
+msgid "Directory contains $0 directories, $1 files, $2 hidden"
+msgstr "Directorul conține $0 directoare și $1 fișiere, $2 ascunse"
+
+#: src/files-footer-detail.tsx:144
+msgid "User"
+msgstr "Utilizator"
 
 #: src/manifest.json:0
 msgid "File browser"

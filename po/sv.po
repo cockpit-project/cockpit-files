@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 17:58+0000\n"
+"POT-Creation-Date: 2026-12-28 10:21+0000\n"
 "PO-Revision-Date: 2026-06-21 14:10+0000\n"
 "Last-Translator: Luna Jernberg <droidbittin@gmail.com>\n"
 "Language-Team: Swedish <https://translate.fedoraproject.org/projects/cockpit/"
@@ -30,146 +30,13 @@ msgstr ""
 msgid "Cockpit Files"
 msgstr "Cockpit filer"
 
-#: src/files-card-body.tsx:550
-msgid "No matching results"
-msgstr "Inga matchande resultat"
+#: src/files-folder-view.tsx:156
+msgid "Drop files to upload"
+msgstr "Släpp filer för att ladda upp"
 
-#: src/files-card-body.tsx:551
-msgid "Clear filter"
-msgstr "Rensa filter"
-
-#: src/files-card-body.tsx:558
-msgid "Directory is empty"
-msgstr "Katalog är tom"
-
-#: src/files-card-body.tsx:563
-msgid "$0 item is hidden"
-msgid_plural "$0 items are hidden"
-msgstr[0] "($0 objekt är dolt)"
-msgstr[1] "($0 objekt är dolda)"
-
-#: src/files-card-body.tsx:566 src/header.tsx:271
-msgid "Show hidden items"
-msgstr "Visa dolda objekt"
-
-#: src/files-card-body.tsx:578 src/header.tsx:53
-msgid "Name"
-msgstr "Namn"
-
-#: src/files-card-body.tsx:579 src/files-card-body.tsx:696 src/header.tsx:64
-msgid "Size"
-msgstr "Storlek"
-
-#: src/files-card-body.tsx:583 src/files-card-body.tsx:703 src/header.tsx:75
-msgid "Modified"
-msgstr "Modifierad"
-
-#: src/files-card-body.tsx:588 src/files-card-body.tsx:635
-#: src/files-card-body.tsx:711 src/header.tsx:86 src/files-footer-detail.tsx:80
-#: src/dialogs/permissions.tsx:319 src/dialogs/create-file.tsx:185
-msgid "Owner"
-msgstr "Ägare"
-
-#: src/files-card-body.tsx:593 src/files-card-body.tsx:718 src/header.tsx:97
-msgid "Permissions"
-msgstr "Behörigheter"
-
-#: src/files-card-body.tsx:622
-msgid "Folder"
-msgstr "Mapp"
-
-#: src/files-card-body.tsx:624
-msgid "File"
-msgstr "Fil"
-
-#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
-#: src/files-footer-detail.tsx:152 src/dialogs/permissions.tsx:334
-msgid "Group"
-msgstr "Grupp"
-
-#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
-msgid "Others"
-msgstr "Övriga"
-
-#: src/header.tsx:56
-msgid "A-Z"
-msgstr "A-Z"
-
-#: src/header.tsx:60
-msgid "Z-A"
-msgstr "Z-A"
-
-#: src/header.tsx:67
-msgid "Largest size"
-msgstr "Störst storlek"
-
-#: src/header.tsx:71
-msgid "Smallest size"
-msgstr "Minsta storlek"
-
-#: src/header.tsx:78
-msgid "First modified"
-msgstr "Först modifierad"
-
-#: src/header.tsx:82
-msgid "Last modified"
-msgstr "Senast modifierad"
-
-#: src/header.tsx:89
-msgid "Owner ascending"
-msgstr "Ägare ökande"
-
-#: src/header.tsx:93
-msgid "Owner descending"
-msgstr "Ägare minskande"
-
-#: src/header.tsx:100
-msgid "Most permissive"
-msgstr "Mest tillåtande"
-
-#: src/header.tsx:104
-msgid "Least permissive"
-msgstr "Minst tillåtande"
-
-#: src/header.tsx:152
-msgid "Show keyboard shortcuts"
-msgstr "Visa tangentbordsgenvägar"
-
-#: src/header.tsx:177
-msgid "Filter directory"
-msgstr "Filtrera katalog"
-
-#: src/header.tsx:240
-msgid "Display as a list"
-msgstr "Visa som en lista"
-
-#: src/header.tsx:241
-msgid "Display as a grid"
-msgstr "Visa som ett rutnät"
-
-#: src/header.tsx:258
-msgid "Sort"
-msgstr "Sortera"
-
-#: src/header.tsx:271
-msgid "Hide hidden items"
-msgstr "Dölj dolda objekt"
-
-#: src/files-footer-detail.tsx:36
-msgid "$0 files selected"
-msgstr "$0 filer valda"
-
-#: src/files-footer-detail.tsx:64
-msgid "Directory contains $0 directories, $1 files"
-msgstr "Katalog innehåller $0 kataloger, $1 filer"
-
-#: src/files-footer-detail.tsx:65
-msgid "Directory contains $0 directories, $1 files, $2 hidden"
-msgstr "Katalog innehåller $0 kataloger, $1 filer, $2 dolda"
-
-#: src/files-footer-detail.tsx:144
-msgid "User"
-msgstr "Användare"
+#: src/files-folder-view.tsx:164
+msgid "Cannot drop files, another upload is already in progress"
+msgstr "Det går inte att släppa filer, en annan uppladdning pågår redan"
 
 #: src/upload-button.tsx:56
 msgid "$0 files"
@@ -211,11 +78,11 @@ msgstr "Ersätt"
 msgid "Keep original"
 msgstr "Behåll original"
 
-#: src/upload-button.tsx:146 src/dialogs/delete.tsx:97
-#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:230
-#: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:138
-#: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/editor.tsx:270
-#: src/dialogs/editor.tsx:336 src/dialogs/create-file.tsx:211
+#: src/upload-button.tsx:146 src/dialogs/symlink.tsx:230
+#: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/permissions.tsx:424
+#: src/dialogs/delete.tsx:97 src/dialogs/rename.tsx:87
+#: src/dialogs/create-file.tsx:211 src/dialogs/mkdir.tsx:138
+#: src/dialogs/editor.tsx:270 src/dialogs/editor.tsx:336
 msgid "Cancel"
 msgstr "Avbryt"
 
@@ -267,289 +134,17 @@ msgstr "Uppladdning $0% slutförd"
 msgid "Upload"
 msgstr "Ladda upp"
 
-#: src/common.ts:49
-msgid "None"
-msgstr "Inga"
-
-#: src/common.ts:50
-msgid "Execute-only"
-msgstr "Exekvering-endast"
-
-#: src/common.ts:51 src/dialogs/permissions.tsx:245
-msgid "Write-only"
-msgstr "Skriv-endast"
-
-#: src/common.ts:52
-msgid "Write and execute"
-msgstr "Skriv och exekvera"
-
-#: src/common.ts:53 src/dialogs/permissions.tsx:230 src/dialogs/editor.tsx:189
-msgid "Read-only"
-msgstr "Läs-endast"
-
-#: src/common.ts:54
-msgid "Read and execute"
-msgstr "Läs och exekvera"
-
-#: src/common.ts:55 src/dialogs/permissions.tsx:225
-msgid "Read and write"
-msgstr "Läs och skriv"
-
-#: src/common.ts:56
-msgid "Read, write, and execute"
-msgstr "Läs, skriv, och exekvera"
-
-#: src/common.ts:60
-msgid "Block device"
-msgstr "Blockenhet"
-
-#: src/common.ts:61
-msgid "Character device"
-msgstr "Teckenenhet"
-
-#: src/common.ts:62
-msgid "Directory"
-msgstr "Katalog"
-
-#: src/common.ts:63
-msgid "Named pipe"
-msgstr "Namngivet rör"
-
-#: src/common.ts:64
-msgid "Symbolic link"
-msgstr "Symbolisk länk"
-
-#: src/common.ts:65
-msgid "Regular file"
-msgstr "Vanlig fil"
-
-#: src/common.ts:66
-msgid "Socket"
-msgstr "Uttag"
-
-#: src/common.ts:104 src/dialogs/symlink.tsx:36
+#: src/dialogs/symlink.tsx:36 src/common.ts:104
 msgid "Name cannot be empty"
 msgstr "Namn kan inte vara tomt"
 
-#: src/common.ts:106
-msgid "Name too long"
-msgstr "Namn för långt"
-
-#: src/common.ts:108
-msgid "Name cannot include a /"
-msgstr "Namn kan inte inkludera ett /"
-
-#: src/common.ts:110
-msgid "Filename is the same as original name"
-msgstr "Filnamn är samma som originalnamn"
-
-#: src/common.ts:113 src/dialogs/symlink.tsx:39
+#: src/dialogs/symlink.tsx:39 src/common.ts:113
 msgid "Directory with the same name exists"
 msgstr "Katalog med samma namn existerar"
 
-#: src/common.ts:115 src/dialogs/symlink.tsx:41
+#: src/dialogs/symlink.tsx:41 src/common.ts:115
 msgid "File exists"
 msgstr "Fil existerar"
-
-#: src/menu.tsx:51 src/dialogs/copyPasteOwnership.tsx:56
-msgid "Pasting failed"
-msgstr "Inklistring misslyckades"
-
-#: src/menu.tsx:53
-msgid "\"$0\" exists, not overwriting with paste."
-msgstr "\"$0\" existerar, skriver inte över med klistra in."
-
-#: src/menu.tsx:100 src/dialogs/copyPasteOwnership.tsx:168
-msgid "Paste"
-msgstr "Klistra in"
-
-#: src/menu.tsx:107 src/dialogs/mkdir.tsx:81
-msgid "Create directory"
-msgstr "Skapa katalog"
-
-#: src/menu.tsx:112 src/dialogs/create-file.tsx:152
-msgid "Create file"
-msgstr "Skapa fil"
-
-#: src/menu.tsx:118 src/menu.tsx:158 src/menu.tsx:225
-msgid "Edit permissions"
-msgstr "Redigera behörigheter"
-
-#: src/menu.tsx:127 src/menu.tsx:188
-msgid "Open in terminal"
-msgstr "Öppna i terminal"
-
-#: src/menu.tsx:144
-msgid "Open text file"
-msgstr "Öppna en textfil"
-
-#: src/menu.tsx:152 src/menu.tsx:206
-msgid "Copy"
-msgstr "Kopiera"
-
-#: src/menu.tsx:163 src/dialogs/rename.tsx:78
-msgid "Rename"
-msgstr "Byt namn"
-
-#: src/menu.tsx:169 src/menu.tsx:211 src/dialogs/delete.tsx:95
-msgid "Delete"
-msgstr "Ta bort"
-
-#: src/menu.tsx:179
-msgid "Download"
-msgstr "Hämta"
-
-#: src/menu.tsx:198 src/dialogs/symlink.tsx:228
-msgid "Create link"
-msgstr "Skapa länk"
-
-#: src/files-folder-view.tsx:156
-msgid "Drop files to upload"
-msgstr "Släpp filer för att ladda upp"
-
-#: src/files-folder-view.tsx:164
-msgid "Cannot drop files, another upload is already in progress"
-msgstr "Det går inte att släppa filer, en annan uppladdning pågår redan"
-
-#: src/files-breadcrumbs.tsx:46
-msgid "Home"
-msgstr "Hem"
-
-#: src/files-breadcrumbs.tsx:94
-msgid "Unable to create bookmark directory"
-msgstr "Kan inte skapa en bokmärkeskatalog"
-
-#: src/files-breadcrumbs.tsx:117
-msgid "Unable to save bookmark file"
-msgstr "Kan inte spara bokmärkesfilen"
-
-#: src/files-breadcrumbs.tsx:139
-msgid "Remove from bookmarks"
-msgstr "Ta bort från bokmärken"
-
-#: src/files-breadcrumbs.tsx:141
-msgid "Add to bookmarks"
-msgstr "Lägg till i bokmärken"
-
-#: src/files-breadcrumbs.tsx:154
-msgid "Bookmarks"
-msgstr "Bokmärken"
-
-#: src/files-breadcrumbs.tsx:161
-msgid "Bookmarked"
-msgstr "Bokmärkt"
-
-#: src/files-breadcrumbs.tsx:161
-msgid "Not bookmarked"
-msgstr "Inte bokmärkt"
-
-#: src/files-breadcrumbs.tsx:236
-msgid "Filesystem"
-msgstr "Filsystem"
-
-#: src/files-breadcrumbs.tsx:303 src/dialogs/keyboardShortcutsHelp.tsx:87
-msgid "Edit path"
-msgstr "Redigera sökväg"
-
-#: src/dialogs/delete.tsx:34
-msgid "Force delete $0 items"
-msgstr "Tvinga radering $0 objekt"
-
-#: src/dialogs/delete.tsx:34
-msgid "Delete $0 items?"
-msgstr "Radera $0 objekt?"
-
-#: src/dialogs/delete.tsx:40
-msgid "Force delete file $0?"
-msgstr "Tvinga radering av fil $0?"
-
-#: src/dialogs/delete.tsx:40
-msgid "Delete file $0?"
-msgstr "Radera fil $0?"
-
-#: src/dialogs/delete.tsx:44
-msgid "Force delete link $0?"
-msgstr "Tvinga radering av länk $0?"
-
-#: src/dialogs/delete.tsx:44
-msgid "Delete link $0?"
-msgstr "Radera länk $0?"
-
-#: src/dialogs/delete.tsx:48
-msgid "Force delete directory $0?"
-msgstr "Tvinga radering av katalog $0?"
-
-#: src/dialogs/delete.tsx:48
-msgid "Delete directory $0?"
-msgstr "Radera katalog $0?"
-
-#: src/dialogs/delete.tsx:51
-msgid "Force delete $0"
-msgstr "Tvinga radering $0"
-
-#: src/dialogs/delete.tsx:51
-msgid "Delete $0?"
-msgstr "Radera $0?"
-
-#: src/dialogs/permissions.tsx:235
-msgid "No access"
-msgstr "Ingen åtkomst"
-
-#: src/dialogs/permissions.tsx:279
-msgid "Missing type"
-msgstr "Saknar typ"
-
-#: src/dialogs/permissions.tsx:285
-msgid "Collapse"
-msgstr "Fäll ihop"
-
-#: src/dialogs/permissions.tsx:286
-msgid "Show all files"
-msgstr "Visa alla filer"
-
-#: src/dialogs/permissions.tsx:304
-msgid "$0 permissions"
-msgstr "$0 behörigheter"
-
-#: src/dialogs/permissions.tsx:305
-msgid "Permissions for $0 files"
-msgstr "Behörigheter för $0 filer"
-
-#: src/dialogs/permissions.tsx:318
-msgid "Ownership"
-msgstr "Ägarskap"
-
-#: src/dialogs/permissions.tsx:351
-msgid "Access"
-msgstr "Åtkomst"
-
-#: src/dialogs/permissions.tsx:353
-msgid "Owner access"
-msgstr "Ägare tillgång"
-
-#: src/dialogs/permissions.tsx:365
-msgid "Group access"
-msgstr "Gruppåtkomst"
-
-#: src/dialogs/permissions.tsx:377
-msgid "Others access"
-msgstr "Andra tillgång"
-
-#: src/dialogs/permissions.tsx:390
-msgid "Security context"
-msgstr "Säkerhetskontext"
-
-#: src/dialogs/permissions.tsx:403
-msgid "Set executable as program"
-msgstr "Ställ in körbar fil som program"
-
-#: src/dialogs/permissions.tsx:415
-msgid "Change"
-msgstr "Ändra"
-
-#: src/dialogs/permissions.tsx:422
-msgid "Change permissions for enclosed files"
-msgstr "Ändra behörigheter för bifogade filer"
 
 #: src/dialogs/symlink.tsx:53
 msgid "link to $0"
@@ -600,6 +195,173 @@ msgstr "Absolut"
 msgid "Relative"
 msgstr "Relativ"
 
+#: src/dialogs/symlink.tsx:228 src/menu.tsx:198
+msgid "Create link"
+msgstr "Skapa länk"
+
+#: src/dialogs/copyPasteOwnership.tsx:56 src/menu.tsx:51
+msgid "Pasting failed"
+msgstr "Inklistring misslyckades"
+
+#: src/dialogs/copyPasteOwnership.tsx:110
+msgid "(original owner)"
+msgstr "(original ägare)"
+
+#: src/dialogs/copyPasteOwnership.tsx:119
+msgid "keep original owners"
+msgstr "behåll ursprungliga ägare"
+
+#: src/dialogs/copyPasteOwnership.tsx:168 src/menu.tsx:100
+msgid "Paste"
+msgstr "Klistra in"
+
+#: src/dialogs/copyPasteOwnership.tsx:182
+msgid "Paste as owner"
+msgstr "Klistra in som ägare"
+
+#: src/dialogs/copyPasteOwnership.tsx:187
+msgid ""
+"Files being pasted have a different owner. By default, ownership will be "
+"changed to match the destination directory."
+msgstr ""
+"Filer som klistras in har en annan ägare. Som standard kommer äganderätten "
+"att ändras för att matcha målkatalogen."
+
+#: src/dialogs/copyPasteOwnership.tsx:190
+msgid "New owner"
+msgstr "Ny ägare"
+
+#: src/dialogs/permissions.tsx:225 src/common.ts:55
+msgid "Read and write"
+msgstr "Läs och skriv"
+
+#: src/dialogs/permissions.tsx:230 src/dialogs/editor.tsx:189 src/common.ts:53
+msgid "Read-only"
+msgstr "Läs-endast"
+
+#: src/dialogs/permissions.tsx:235
+msgid "No access"
+msgstr "Ingen åtkomst"
+
+#: src/dialogs/permissions.tsx:245 src/common.ts:51
+msgid "Write-only"
+msgstr "Skriv-endast"
+
+#: src/dialogs/permissions.tsx:279
+msgid "Missing type"
+msgstr "Saknar typ"
+
+#: src/dialogs/permissions.tsx:285
+msgid "Collapse"
+msgstr "Fäll ihop"
+
+#: src/dialogs/permissions.tsx:286
+msgid "Show all files"
+msgstr "Visa alla filer"
+
+#: src/dialogs/permissions.tsx:304
+msgid "$0 permissions"
+msgstr "$0 behörigheter"
+
+#: src/dialogs/permissions.tsx:305
+msgid "Permissions for $0 files"
+msgstr "Behörigheter för $0 filer"
+
+#: src/dialogs/permissions.tsx:318
+msgid "Ownership"
+msgstr "Ägarskap"
+
+#: src/dialogs/permissions.tsx:319 src/dialogs/create-file.tsx:185
+#: src/header.tsx:86 src/files-card-body.tsx:588 src/files-card-body.tsx:635
+#: src/files-card-body.tsx:711 src/files-footer-detail.tsx:80
+msgid "Owner"
+msgstr "Ägare"
+
+#: src/dialogs/permissions.tsx:334 src/files-card-body.tsx:635
+#: src/files-footer-detail.tsx:80 src/files-footer-detail.tsx:152
+msgid "Group"
+msgstr "Grupp"
+
+#: src/dialogs/permissions.tsx:351
+msgid "Access"
+msgstr "Åtkomst"
+
+#: src/dialogs/permissions.tsx:353
+msgid "Owner access"
+msgstr "Ägare tillgång"
+
+#: src/dialogs/permissions.tsx:365
+msgid "Group access"
+msgstr "Gruppåtkomst"
+
+#: src/dialogs/permissions.tsx:377
+msgid "Others access"
+msgstr "Andra tillgång"
+
+#: src/dialogs/permissions.tsx:390
+msgid "Security context"
+msgstr "Säkerhetskontext"
+
+#: src/dialogs/permissions.tsx:403
+msgid "Set executable as program"
+msgstr "Ställ in körbar fil som program"
+
+#: src/dialogs/permissions.tsx:415
+msgid "Change"
+msgstr "Ändra"
+
+#: src/dialogs/permissions.tsx:422
+msgid "Change permissions for enclosed files"
+msgstr "Ändra behörigheter för bifogade filer"
+
+#: src/dialogs/delete.tsx:34
+msgid "Force delete $0 items"
+msgstr "Tvinga radering $0 objekt"
+
+#: src/dialogs/delete.tsx:34
+msgid "Delete $0 items?"
+msgstr "Radera $0 objekt?"
+
+#: src/dialogs/delete.tsx:40
+msgid "Force delete file $0?"
+msgstr "Tvinga radering av fil $0?"
+
+#: src/dialogs/delete.tsx:40
+msgid "Delete file $0?"
+msgstr "Radera fil $0?"
+
+#: src/dialogs/delete.tsx:44
+msgid "Force delete link $0?"
+msgstr "Tvinga radering av länk $0?"
+
+#: src/dialogs/delete.tsx:44
+msgid "Delete link $0?"
+msgstr "Radera länk $0?"
+
+#: src/dialogs/delete.tsx:48
+msgid "Force delete directory $0?"
+msgstr "Tvinga radering av katalog $0?"
+
+#: src/dialogs/delete.tsx:48
+msgid "Delete directory $0?"
+msgstr "Radera katalog $0?"
+
+#: src/dialogs/delete.tsx:51
+msgid "Force delete $0"
+msgstr "Tvinga radering $0"
+
+#: src/dialogs/delete.tsx:51
+msgid "Delete $0?"
+msgstr "Radera $0?"
+
+#: src/dialogs/delete.tsx:95 src/menu.tsx:169 src/menu.tsx:211
+msgid "Delete"
+msgstr "Ta bort"
+
+#: src/dialogs/rename.tsx:78 src/menu.tsx:163
+msgid "Rename"
+msgstr "Byt namn"
+
 #: src/dialogs/rename.tsx:85 src/dialogs/editor.tsx:250
 #: src/dialogs/editor.tsx:307
 msgid "Overwrite"
@@ -617,53 +379,25 @@ msgstr "Nytt namn"
 msgid "Rename $0?"
 msgstr "Byt namn på $0?"
 
-#: src/dialogs/mkdir.tsx:31
-msgid "Directory name cannot be empty"
-msgstr "Katalognamn kan inte vara tomt"
+#: src/dialogs/create-file.tsx:152 src/menu.tsx:112
+msgid "Create file"
+msgstr "Skapa fil"
 
-#: src/dialogs/mkdir.tsx:33
-msgid "Directory name too long"
-msgstr "Katalognamn för långt"
+#: src/dialogs/create-file.tsx:164
+msgid "File name"
+msgstr "Filnamn"
 
-#: src/dialogs/mkdir.tsx:35
-msgid "Directory name cannot include a /"
-msgstr "Katalognamn kan inte inkludera /"
-
-#: src/dialogs/mkdir.tsx:97
-msgid "Directory name"
-msgstr "Katalognamn"
-
-#: src/dialogs/mkdir.tsx:111
-msgid "Directory owner"
-msgstr "Katalogägare"
-
-#: src/dialogs/mkdir.tsx:136 src/dialogs/create-file.tsx:208
+#: src/dialogs/create-file.tsx:208 src/dialogs/mkdir.tsx:136
 msgid "Create"
 msgstr "Skapa"
 
-#: src/dialogs/copyPasteOwnership.tsx:110
-msgid "(original owner)"
-msgstr "(original ägare)"
+#: src/dialogs/create-file.tsx:228
+msgid "Cannot create file in current directory"
+msgstr "Kan inte skapa fil i nuvarande katalog"
 
-#: src/dialogs/copyPasteOwnership.tsx:119
-msgid "keep original owners"
-msgstr "behåll ursprungliga ägare"
-
-#: src/dialogs/copyPasteOwnership.tsx:182
-msgid "Paste as owner"
-msgstr "Klistra in som ägare"
-
-#: src/dialogs/copyPasteOwnership.tsx:187
-msgid ""
-"Files being pasted have a different owner. By default, ownership will be "
-"changed to match the destination directory."
-msgstr ""
-"Filer som klistras in har en annan ägare. Som standard kommer äganderätten "
-"att ändras för att matcha målkatalogen."
-
-#: src/dialogs/copyPasteOwnership.tsx:190
-msgid "New owner"
-msgstr "Ny ägare"
+#: src/dialogs/create-file.tsx:230
+msgid "Permission denied"
+msgstr "Åtkomst nekas"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:33 src/dialogs/editor.tsx:270
 msgid "Close"
@@ -685,6 +419,10 @@ msgstr "Gå framåt"
 #: src/dialogs/keyboardShortcutsHelp.tsx:79
 msgid "Activate selected item, enter directory"
 msgstr "Aktivera valt objekt, gå in i katalog"
+
+#: src/dialogs/keyboardShortcutsHelp.tsx:87 src/files-breadcrumbs.tsx:303
+msgid "Edit path"
+msgstr "Redigera sökväg"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:95
 msgid "Rename selected file or directory"
@@ -729,6 +467,30 @@ msgstr "Redigerar"
 #: src/dialogs/keyboardShortcutsHelp.tsx:172
 msgid "Editor"
 msgstr "Redigerare"
+
+#: src/dialogs/mkdir.tsx:31
+msgid "Directory name cannot be empty"
+msgstr "Katalognamn kan inte vara tomt"
+
+#: src/dialogs/mkdir.tsx:33
+msgid "Directory name too long"
+msgstr "Katalognamn för långt"
+
+#: src/dialogs/mkdir.tsx:35
+msgid "Directory name cannot include a /"
+msgstr "Katalognamn kan inte inkludera /"
+
+#: src/dialogs/mkdir.tsx:81 src/menu.tsx:107
+msgid "Create directory"
+msgstr "Skapa katalog"
+
+#: src/dialogs/mkdir.tsx:97
+msgid "Directory name"
+msgstr "Katalognamn"
+
+#: src/dialogs/mkdir.tsx:111
+msgid "Directory owner"
+msgstr "Katalogägare"
 
 #: src/dialogs/editor.tsx:48 src/dialogs/editor.tsx:221
 msgid "The file has been removed on disk"
@@ -787,17 +549,255 @@ msgstr ""
 msgid "Discard"
 msgstr "Kassera"
 
-#: src/dialogs/create-file.tsx:164
-msgid "File name"
-msgstr "Filnamn"
+#: src/header.tsx:53 src/files-card-body.tsx:578
+msgid "Name"
+msgstr "Namn"
 
-#: src/dialogs/create-file.tsx:228
-msgid "Cannot create file in current directory"
-msgstr "Kan inte skapa fil i nuvarande katalog"
+#: src/header.tsx:56
+msgid "A-Z"
+msgstr "A-Z"
 
-#: src/dialogs/create-file.tsx:230
-msgid "Permission denied"
-msgstr "Åtkomst nekas"
+#: src/header.tsx:60
+msgid "Z-A"
+msgstr "Z-A"
+
+#: src/header.tsx:64 src/files-card-body.tsx:579 src/files-card-body.tsx:696
+msgid "Size"
+msgstr "Storlek"
+
+#: src/header.tsx:67
+msgid "Largest size"
+msgstr "Störst storlek"
+
+#: src/header.tsx:71
+msgid "Smallest size"
+msgstr "Minsta storlek"
+
+#: src/header.tsx:75 src/files-card-body.tsx:583 src/files-card-body.tsx:703
+msgid "Modified"
+msgstr "Modifierad"
+
+#: src/header.tsx:78
+msgid "First modified"
+msgstr "Först modifierad"
+
+#: src/header.tsx:82
+msgid "Last modified"
+msgstr "Senast modifierad"
+
+#: src/header.tsx:89
+msgid "Owner ascending"
+msgstr "Ägare ökande"
+
+#: src/header.tsx:93
+msgid "Owner descending"
+msgstr "Ägare minskande"
+
+#: src/header.tsx:97 src/files-card-body.tsx:593 src/files-card-body.tsx:718
+msgid "Permissions"
+msgstr "Behörigheter"
+
+#: src/header.tsx:100
+msgid "Most permissive"
+msgstr "Mest tillåtande"
+
+#: src/header.tsx:104
+msgid "Least permissive"
+msgstr "Minst tillåtande"
+
+#: src/header.tsx:152
+msgid "Show keyboard shortcuts"
+msgstr "Visa tangentbordsgenvägar"
+
+#: src/header.tsx:177
+msgid "Filter directory"
+msgstr "Filtrera katalog"
+
+#: src/header.tsx:240
+msgid "Display as a list"
+msgstr "Visa som en lista"
+
+#: src/header.tsx:241
+msgid "Display as a grid"
+msgstr "Visa som ett rutnät"
+
+#: src/header.tsx:258
+msgid "Sort"
+msgstr "Sortera"
+
+#: src/header.tsx:271
+msgid "Hide hidden items"
+msgstr "Dölj dolda objekt"
+
+#: src/header.tsx:271 src/files-card-body.tsx:566
+msgid "Show hidden items"
+msgstr "Visa dolda objekt"
+
+#: src/menu.tsx:53
+msgid "\"$0\" exists, not overwriting with paste."
+msgstr "\"$0\" existerar, skriver inte över med klistra in."
+
+#: src/menu.tsx:118 src/menu.tsx:158 src/menu.tsx:225
+msgid "Edit permissions"
+msgstr "Redigera behörigheter"
+
+#: src/menu.tsx:127 src/menu.tsx:188
+msgid "Open in terminal"
+msgstr "Öppna i terminal"
+
+#: src/menu.tsx:144
+msgid "Open text file"
+msgstr "Öppna en textfil"
+
+#: src/menu.tsx:152 src/menu.tsx:206
+msgid "Copy"
+msgstr "Kopiera"
+
+#: src/menu.tsx:179
+msgid "Download"
+msgstr "Hämta"
+
+#: src/common.ts:49
+msgid "None"
+msgstr "Inga"
+
+#: src/common.ts:50
+msgid "Execute-only"
+msgstr "Exekvering-endast"
+
+#: src/common.ts:52
+msgid "Write and execute"
+msgstr "Skriv och exekvera"
+
+#: src/common.ts:54
+msgid "Read and execute"
+msgstr "Läs och exekvera"
+
+#: src/common.ts:56
+msgid "Read, write, and execute"
+msgstr "Läs, skriv, och exekvera"
+
+#: src/common.ts:60
+msgid "Block device"
+msgstr "Blockenhet"
+
+#: src/common.ts:61
+msgid "Character device"
+msgstr "Teckenenhet"
+
+#: src/common.ts:62
+msgid "Directory"
+msgstr "Katalog"
+
+#: src/common.ts:63
+msgid "Named pipe"
+msgstr "Namngivet rör"
+
+#: src/common.ts:64
+msgid "Symbolic link"
+msgstr "Symbolisk länk"
+
+#: src/common.ts:65
+msgid "Regular file"
+msgstr "Vanlig fil"
+
+#: src/common.ts:66
+msgid "Socket"
+msgstr "Uttag"
+
+#: src/common.ts:106
+msgid "Name too long"
+msgstr "Namn för långt"
+
+#: src/common.ts:108
+msgid "Name cannot include a /"
+msgstr "Namn kan inte inkludera ett /"
+
+#: src/common.ts:110
+msgid "Filename is the same as original name"
+msgstr "Filnamn är samma som originalnamn"
+
+#: src/files-breadcrumbs.tsx:46
+msgid "Home"
+msgstr "Hem"
+
+#: src/files-breadcrumbs.tsx:94
+msgid "Unable to create bookmark directory"
+msgstr "Kan inte skapa en bokmärkeskatalog"
+
+#: src/files-breadcrumbs.tsx:117
+msgid "Unable to save bookmark file"
+msgstr "Kan inte spara bokmärkesfilen"
+
+#: src/files-breadcrumbs.tsx:139
+msgid "Remove from bookmarks"
+msgstr "Ta bort från bokmärken"
+
+#: src/files-breadcrumbs.tsx:141
+msgid "Add to bookmarks"
+msgstr "Lägg till i bokmärken"
+
+#: src/files-breadcrumbs.tsx:154
+msgid "Bookmarks"
+msgstr "Bokmärken"
+
+#: src/files-breadcrumbs.tsx:161
+msgid "Bookmarked"
+msgstr "Bokmärkt"
+
+#: src/files-breadcrumbs.tsx:161
+msgid "Not bookmarked"
+msgstr "Inte bokmärkt"
+
+#: src/files-breadcrumbs.tsx:236
+msgid "Filesystem"
+msgstr "Filsystem"
+
+#: src/files-card-body.tsx:550
+msgid "No matching results"
+msgstr "Inga matchande resultat"
+
+#: src/files-card-body.tsx:551
+msgid "Clear filter"
+msgstr "Rensa filter"
+
+#: src/files-card-body.tsx:558
+msgid "Directory is empty"
+msgstr "Katalog är tom"
+
+#: src/files-card-body.tsx:563
+msgid "$0 item is hidden"
+msgid_plural "$0 items are hidden"
+msgstr[0] "($0 objekt är dolt)"
+msgstr[1] "($0 objekt är dolda)"
+
+#: src/files-card-body.tsx:622
+msgid "Folder"
+msgstr "Mapp"
+
+#: src/files-card-body.tsx:624
+msgid "File"
+msgstr "Fil"
+
+#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
+msgid "Others"
+msgstr "Övriga"
+
+#: src/files-footer-detail.tsx:36
+msgid "$0 files selected"
+msgstr "$0 filer valda"
+
+#: src/files-footer-detail.tsx:64
+msgid "Directory contains $0 directories, $1 files"
+msgstr "Katalog innehåller $0 kataloger, $1 filer"
+
+#: src/files-footer-detail.tsx:65
+msgid "Directory contains $0 directories, $1 files, $2 hidden"
+msgstr "Katalog innehåller $0 kataloger, $1 filer, $2 dolda"
+
+#: src/files-footer-detail.tsx:144
+msgid "User"
+msgstr "Användare"
 
 #: src/manifest.json:0
 msgid "File browser"
