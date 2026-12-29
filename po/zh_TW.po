@@ -14,10 +14,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 17:58+0000\n"
-"PO-Revision-Date: 2026-12-15 17:01+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"POT-Creation-Date: 2026-12-28 10:21+0000\n"
+"PO-Revision-Date: 2026-12-29 03:18+0000\n"
+"Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
 "projects/cockpit/cockpit-files/zh_TW/>\n"
 "Language: zh_TW\n"
@@ -31,145 +30,13 @@ msgstr ""
 msgid "Cockpit Files"
 msgstr "Cockpit Files"
 
-#: src/files-card-body.tsx:550
-msgid "No matching results"
-msgstr "沒有找到相符的結果"
+#: src/files-folder-view.tsx:156
+msgid "Drop files to upload"
+msgstr "拖曳檔案以上傳"
 
-#: src/files-card-body.tsx:551
-msgid "Clear filter"
-msgstr "清除篩選器"
-
-#: src/files-card-body.tsx:558
-msgid "Directory is empty"
-msgstr "目錄是空的"
-
-#: src/files-card-body.tsx:563
-msgid "$0 item is hidden"
-msgid_plural "$0 items are hidden"
-msgstr[0] "$0 個已隱藏的項目"
-
-#: src/files-card-body.tsx:566 src/header.tsx:271
-msgid "Show hidden items"
-msgstr "顯示隱藏的項目"
-
-#: src/files-card-body.tsx:578 src/header.tsx:53
-msgid "Name"
-msgstr "名稱"
-
-#: src/files-card-body.tsx:579 src/files-card-body.tsx:696 src/header.tsx:64
-msgid "Size"
-msgstr "占用大小"
-
-#: src/files-card-body.tsx:583 src/files-card-body.tsx:703 src/header.tsx:75
-msgid "Modified"
-msgstr "被修改"
-
-#: src/files-card-body.tsx:588 src/files-card-body.tsx:635
-#: src/files-card-body.tsx:711 src/header.tsx:86 src/files-footer-detail.tsx:80
-#: src/dialogs/permissions.tsx:319 src/dialogs/create-file.tsx:185
-msgid "Owner"
-msgstr "擁有人"
-
-#: src/files-card-body.tsx:593 src/files-card-body.tsx:718 src/header.tsx:97
-msgid "Permissions"
-msgstr "權限"
-
-#: src/files-card-body.tsx:622
-msgid "Folder"
-msgstr "折疊"
-
-#: src/files-card-body.tsx:624
-msgid "File"
-msgstr "檔案"
-
-#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
-#: src/files-footer-detail.tsx:152 src/dialogs/permissions.tsx:334
-msgid "Group"
-msgstr "群組"
-
-#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
-msgid "Others"
-msgstr "其他人"
-
-#: src/header.tsx:56
-msgid "A-Z"
-msgstr "由 A 到 Z"
-
-#: src/header.tsx:60
-msgid "Z-A"
-msgstr "由 Z 到 A"
-
-#: src/header.tsx:67
-msgid "Largest size"
-msgstr "大小最大"
-
-#: src/header.tsx:71
-msgid "Smallest size"
-msgstr "大小最小"
-
-#: src/header.tsx:78
-msgid "First modified"
-msgstr "初次修改於"
-
-#: src/header.tsx:82
-msgid "Last modified"
-msgstr "最後修改於"
-
-#: src/header.tsx:89
-msgid "Owner ascending"
-msgstr "擁有者遞增排序"
-
-#: src/header.tsx:93
-msgid "Owner descending"
-msgstr "擁有者遞減排序"
-
-#: src/header.tsx:100
-msgid "Most permissive"
-msgstr "最寬鬆的權限"
-
-#: src/header.tsx:104
-msgid "Least permissive"
-msgstr "最不寬鬆的權限"
-
-#: src/header.tsx:152
-msgid "Show keyboard shortcuts"
-msgstr "顯示鍵盤快速鍵"
-
-#: src/header.tsx:177
-msgid "Filter directory"
-msgstr "篩選目錄"
-
-#: src/header.tsx:240
-msgid "Display as a list"
-msgstr "以清單顯示"
-
-#: src/header.tsx:241
-msgid "Display as a grid"
-msgstr "以網格顯示"
-
-#: src/header.tsx:258
-msgid "Sort"
-msgstr "排序"
-
-#: src/header.tsx:271
-msgid "Hide hidden items"
-msgstr "不顯示隱藏的項目"
-
-#: src/files-footer-detail.tsx:36
-msgid "$0 files selected"
-msgstr "已選擇 $0 個檔案"
-
-#: src/files-footer-detail.tsx:64
-msgid "Directory contains $0 directories, $1 files"
-msgstr "此目錄包含 $0 個目錄、$1 個檔案"
-
-#: src/files-footer-detail.tsx:65
-msgid "Directory contains $0 directories, $1 files, $2 hidden"
-msgstr "此目錄包含 $0 個目錄、$1 個檔案、$2 個隱藏項目"
-
-#: src/files-footer-detail.tsx:144
-msgid "User"
-msgstr "使用者"
+#: src/files-folder-view.tsx:164
+msgid "Cannot drop files, another upload is already in progress"
+msgstr "正在處理其他上傳作業，無法拖曳檔案至此"
 
 #: src/upload-button.tsx:56
 msgid "$0 files"
@@ -209,11 +76,11 @@ msgstr "取代"
 msgid "Keep original"
 msgstr "保留原本的"
 
-#: src/upload-button.tsx:146 src/dialogs/delete.tsx:97
-#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:230
-#: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:138
-#: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/editor.tsx:270
-#: src/dialogs/editor.tsx:336 src/dialogs/create-file.tsx:211
+#: src/upload-button.tsx:146 src/dialogs/symlink.tsx:230
+#: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/permissions.tsx:424
+#: src/dialogs/delete.tsx:97 src/dialogs/rename.tsx:87
+#: src/dialogs/create-file.tsx:211 src/dialogs/mkdir.tsx:138
+#: src/dialogs/editor.tsx:270 src/dialogs/editor.tsx:336
 msgid "Cancel"
 msgstr "取消"
 
@@ -266,289 +133,17 @@ msgstr "上傳 $0% 完成"
 msgid "Upload"
 msgstr "上傳"
 
-#: src/common.ts:49
-msgid "None"
-msgstr "無"
-
-#: src/common.ts:50
-msgid "Execute-only"
-msgstr "只能執行"
-
-#: src/common.ts:51 src/dialogs/permissions.tsx:245
-msgid "Write-only"
-msgstr "只能寫入"
-
-#: src/common.ts:52
-msgid "Write and execute"
-msgstr "寫入與執行"
-
-#: src/common.ts:53 src/dialogs/permissions.tsx:230 src/dialogs/editor.tsx:189
-msgid "Read-only"
-msgstr "唯讀"
-
-#: src/common.ts:54
-msgid "Read and execute"
-msgstr "讀取與執行"
-
-#: src/common.ts:55 src/dialogs/permissions.tsx:225
-msgid "Read and write"
-msgstr "讀取與寫入"
-
-#: src/common.ts:56
-msgid "Read, write, and execute"
-msgstr "讀取、寫入與執行"
-
-#: src/common.ts:60
-msgid "Block device"
-msgstr "區塊裝置"
-
-#: src/common.ts:61
-msgid "Character device"
-msgstr "字元裝置"
-
-#: src/common.ts:62
-msgid "Directory"
-msgstr "目錄"
-
-#: src/common.ts:63
-msgid "Named pipe"
-msgstr "Named pipe"
-
-#: src/common.ts:64
-msgid "Symbolic link"
-msgstr "符號連結"
-
-#: src/common.ts:65
-msgid "Regular file"
-msgstr "一般檔案"
-
-#: src/common.ts:66
-msgid "Socket"
-msgstr "Socket"
-
-#: src/common.ts:104 src/dialogs/symlink.tsx:36
+#: src/dialogs/symlink.tsx:36 src/common.ts:104
 msgid "Name cannot be empty"
 msgstr "名稱不能為空值"
 
-#: src/common.ts:106
-msgid "Name too long"
-msgstr "名稱太長"
-
-#: src/common.ts:108
-msgid "Name cannot include a /"
-msgstr "名稱不能包含 /"
-
-#: src/common.ts:110
-msgid "Filename is the same as original name"
-msgstr "檔案名稱與原本相同"
-
-#: src/common.ts:113 src/dialogs/symlink.tsx:39
+#: src/dialogs/symlink.tsx:39 src/common.ts:113
 msgid "Directory with the same name exists"
 msgstr "相同名稱的目錄已存在"
 
-#: src/common.ts:115 src/dialogs/symlink.tsx:41
+#: src/dialogs/symlink.tsx:41 src/common.ts:115
 msgid "File exists"
 msgstr "檔案已存在"
-
-#: src/menu.tsx:51 src/dialogs/copyPasteOwnership.tsx:56
-msgid "Pasting failed"
-msgstr "貼上失敗"
-
-#: src/menu.tsx:53
-msgid "\"$0\" exists, not overwriting with paste."
-msgstr "\"$0\" 已存在，將不會貼上以免遭覆寫。"
-
-#: src/menu.tsx:100 src/dialogs/copyPasteOwnership.tsx:168
-msgid "Paste"
-msgstr "貼上"
-
-#: src/menu.tsx:107 src/dialogs/mkdir.tsx:81
-msgid "Create directory"
-msgstr "建立目錄"
-
-#: src/menu.tsx:112 src/dialogs/create-file.tsx:152
-msgid "Create file"
-msgstr "建立檔案"
-
-#: src/menu.tsx:118 src/menu.tsx:158 src/menu.tsx:225
-msgid "Edit permissions"
-msgstr "編輯權限"
-
-#: src/menu.tsx:127 src/menu.tsx:188
-msgid "Open in terminal"
-msgstr "於終端機開啟"
-
-#: src/menu.tsx:144
-msgid "Open text file"
-msgstr "開啟文字檔案"
-
-#: src/menu.tsx:152 src/menu.tsx:206
-msgid "Copy"
-msgstr "複製"
-
-#: src/menu.tsx:163 src/dialogs/rename.tsx:78
-msgid "Rename"
-msgstr "重新命名"
-
-#: src/menu.tsx:169 src/menu.tsx:211 src/dialogs/delete.tsx:95
-msgid "Delete"
-msgstr "刪除"
-
-#: src/menu.tsx:179
-msgid "Download"
-msgstr "下載"
-
-#: src/menu.tsx:198 src/dialogs/symlink.tsx:228
-msgid "Create link"
-msgstr "建立連結"
-
-#: src/files-folder-view.tsx:156
-msgid "Drop files to upload"
-msgstr "拖曳檔案以上傳"
-
-#: src/files-folder-view.tsx:164
-msgid "Cannot drop files, another upload is already in progress"
-msgstr "正在處理其他上傳作業，無法拖曳檔案至此"
-
-#: src/files-breadcrumbs.tsx:46
-msgid "Home"
-msgstr "家"
-
-#: src/files-breadcrumbs.tsx:94
-msgid "Unable to create bookmark directory"
-msgstr "無法建立書籤的存放目錄"
-
-#: src/files-breadcrumbs.tsx:117
-msgid "Unable to save bookmark file"
-msgstr "無法儲存書籤的存放檔案"
-
-#: src/files-breadcrumbs.tsx:139
-msgid "Remove from bookmarks"
-msgstr "從書籤移除"
-
-#: src/files-breadcrumbs.tsx:141
-msgid "Add to bookmarks"
-msgstr "新增至書籤"
-
-#: src/files-breadcrumbs.tsx:154
-msgid "Bookmarks"
-msgstr "書籤"
-
-#: src/files-breadcrumbs.tsx:161
-msgid "Bookmarked"
-msgstr "書籤"
-
-#: src/files-breadcrumbs.tsx:161
-msgid "Not bookmarked"
-msgstr "尚未加入書籤"
-
-#: src/files-breadcrumbs.tsx:236
-msgid "Filesystem"
-msgstr "檔案系統"
-
-#: src/files-breadcrumbs.tsx:303 src/dialogs/keyboardShortcutsHelp.tsx:87
-msgid "Edit path"
-msgstr "編輯路徑"
-
-#: src/dialogs/delete.tsx:34
-msgid "Force delete $0 items"
-msgstr "強制刪除 $0 個項目"
-
-#: src/dialogs/delete.tsx:34
-msgid "Delete $0 items?"
-msgstr "刪除 $0 個項目？"
-
-#: src/dialogs/delete.tsx:40
-msgid "Force delete file $0?"
-msgstr "強制刪除檔案 $0 ？"
-
-#: src/dialogs/delete.tsx:40
-msgid "Delete file $0?"
-msgstr "刪除檔案 $0 ？"
-
-#: src/dialogs/delete.tsx:44
-msgid "Force delete link $0?"
-msgstr "強制刪除連結 $0 ？"
-
-#: src/dialogs/delete.tsx:44
-msgid "Delete link $0?"
-msgstr "刪除連結 $0 ？"
-
-#: src/dialogs/delete.tsx:48
-msgid "Force delete directory $0?"
-msgstr "強制刪除目錄 $0 ？"
-
-#: src/dialogs/delete.tsx:48
-msgid "Delete directory $0?"
-msgstr "刪除目錄 $0 ？"
-
-#: src/dialogs/delete.tsx:51
-msgid "Force delete $0"
-msgstr "強制刪除 $0"
-
-#: src/dialogs/delete.tsx:51
-msgid "Delete $0?"
-msgstr "刪除 $0?"
-
-#: src/dialogs/permissions.tsx:235
-msgid "No access"
-msgstr "無存取權限"
-
-#: src/dialogs/permissions.tsx:279
-msgid "Missing type"
-msgstr "類型已遺失"
-
-#: src/dialogs/permissions.tsx:285
-msgid "Collapse"
-msgstr "收折"
-
-#: src/dialogs/permissions.tsx:286
-msgid "Show all files"
-msgstr "顯示所有檔案"
-
-#: src/dialogs/permissions.tsx:304
-msgid "$0 permissions"
-msgstr "$0 的權限"
-
-#: src/dialogs/permissions.tsx:305
-msgid "Permissions for $0 files"
-msgstr "變更 $0 個檔案的權限"
-
-#: src/dialogs/permissions.tsx:318
-msgid "Ownership"
-msgstr "所有權"
-
-#: src/dialogs/permissions.tsx:351
-msgid "Access"
-msgstr "存取權限"
-
-#: src/dialogs/permissions.tsx:353
-msgid "Owner access"
-msgstr "擁有者存取權限"
-
-#: src/dialogs/permissions.tsx:365
-msgid "Group access"
-msgstr "群組存取權限"
-
-#: src/dialogs/permissions.tsx:377
-msgid "Others access"
-msgstr "其他人的存取權限"
-
-#: src/dialogs/permissions.tsx:390
-msgid "Security context"
-msgstr "安全性 context"
-
-#: src/dialogs/permissions.tsx:403
-msgid "Set executable as program"
-msgstr "設定為可執行的程式"
-
-#: src/dialogs/permissions.tsx:415
-msgid "Change"
-msgstr "變更"
-
-#: src/dialogs/permissions.tsx:422
-msgid "Change permissions for enclosed files"
-msgstr "變更其中檔案的權限"
 
 #: src/dialogs/symlink.tsx:53
 msgid "link to $0"
@@ -596,6 +191,173 @@ msgstr "絕對"
 msgid "Relative"
 msgstr "相對"
 
+#: src/dialogs/symlink.tsx:228 src/menu.tsx:198
+msgid "Create link"
+msgstr "建立連結"
+
+#: src/dialogs/copyPasteOwnership.tsx:56 src/menu.tsx:51
+msgid "Pasting failed"
+msgstr "貼上失敗"
+
+#: src/dialogs/copyPasteOwnership.tsx:110
+msgid "(original owner)"
+msgstr "（原始擁有者）"
+
+#: src/dialogs/copyPasteOwnership.tsx:119
+msgid "keep original owners"
+msgstr "保留原始擁有者"
+
+#: src/dialogs/copyPasteOwnership.tsx:168 src/menu.tsx:100
+msgid "Paste"
+msgstr "貼上"
+
+#: src/dialogs/copyPasteOwnership.tsx:182
+msgid "Paste as owner"
+msgstr "作為擁有者貼上"
+
+#: src/dialogs/copyPasteOwnership.tsx:187
+msgid ""
+"Files being pasted have a different owner. By default, ownership will be "
+"changed to match the destination directory."
+msgstr ""
+"正要貼上的檔案有不同的擁有者。在預設的情況，擁有權將被變更為與目的地目錄相"
+"符。"
+
+#: src/dialogs/copyPasteOwnership.tsx:190
+msgid "New owner"
+msgstr "新擁有者"
+
+#: src/dialogs/permissions.tsx:225 src/common.ts:55
+msgid "Read and write"
+msgstr "讀取與寫入"
+
+#: src/dialogs/permissions.tsx:230 src/dialogs/editor.tsx:189 src/common.ts:53
+msgid "Read-only"
+msgstr "唯讀"
+
+#: src/dialogs/permissions.tsx:235
+msgid "No access"
+msgstr "無存取權限"
+
+#: src/dialogs/permissions.tsx:245 src/common.ts:51
+msgid "Write-only"
+msgstr "只能寫入"
+
+#: src/dialogs/permissions.tsx:279
+msgid "Missing type"
+msgstr "類型已遺失"
+
+#: src/dialogs/permissions.tsx:285
+msgid "Collapse"
+msgstr "收折"
+
+#: src/dialogs/permissions.tsx:286
+msgid "Show all files"
+msgstr "顯示所有檔案"
+
+#: src/dialogs/permissions.tsx:304
+msgid "$0 permissions"
+msgstr "$0 的權限"
+
+#: src/dialogs/permissions.tsx:305
+msgid "Permissions for $0 files"
+msgstr "變更 $0 個檔案的權限"
+
+#: src/dialogs/permissions.tsx:318
+msgid "Ownership"
+msgstr "所有權"
+
+#: src/dialogs/permissions.tsx:319 src/dialogs/create-file.tsx:185
+#: src/header.tsx:86 src/files-card-body.tsx:588 src/files-card-body.tsx:635
+#: src/files-card-body.tsx:711 src/files-footer-detail.tsx:80
+msgid "Owner"
+msgstr "擁有人"
+
+#: src/dialogs/permissions.tsx:334 src/files-card-body.tsx:635
+#: src/files-footer-detail.tsx:80 src/files-footer-detail.tsx:152
+msgid "Group"
+msgstr "群組"
+
+#: src/dialogs/permissions.tsx:351
+msgid "Access"
+msgstr "存取權限"
+
+#: src/dialogs/permissions.tsx:353
+msgid "Owner access"
+msgstr "擁有者存取權限"
+
+#: src/dialogs/permissions.tsx:365
+msgid "Group access"
+msgstr "群組存取權限"
+
+#: src/dialogs/permissions.tsx:377
+msgid "Others access"
+msgstr "其他人的存取權限"
+
+#: src/dialogs/permissions.tsx:390
+msgid "Security context"
+msgstr "安全性 context"
+
+#: src/dialogs/permissions.tsx:403
+msgid "Set executable as program"
+msgstr "設定為可執行的程式"
+
+#: src/dialogs/permissions.tsx:415
+msgid "Change"
+msgstr "變更"
+
+#: src/dialogs/permissions.tsx:422
+msgid "Change permissions for enclosed files"
+msgstr "變更其中檔案的權限"
+
+#: src/dialogs/delete.tsx:34
+msgid "Force delete $0 items"
+msgstr "強制刪除 $0 個項目"
+
+#: src/dialogs/delete.tsx:34
+msgid "Delete $0 items?"
+msgstr "刪除 $0 個項目？"
+
+#: src/dialogs/delete.tsx:40
+msgid "Force delete file $0?"
+msgstr "強制刪除檔案 $0 ？"
+
+#: src/dialogs/delete.tsx:40
+msgid "Delete file $0?"
+msgstr "刪除檔案 $0 ？"
+
+#: src/dialogs/delete.tsx:44
+msgid "Force delete link $0?"
+msgstr "強制刪除連結 $0 ？"
+
+#: src/dialogs/delete.tsx:44
+msgid "Delete link $0?"
+msgstr "刪除連結 $0 ？"
+
+#: src/dialogs/delete.tsx:48
+msgid "Force delete directory $0?"
+msgstr "強制刪除目錄 $0 ？"
+
+#: src/dialogs/delete.tsx:48
+msgid "Delete directory $0?"
+msgstr "刪除目錄 $0 ？"
+
+#: src/dialogs/delete.tsx:51
+msgid "Force delete $0"
+msgstr "強制刪除 $0"
+
+#: src/dialogs/delete.tsx:51
+msgid "Delete $0?"
+msgstr "刪除 $0?"
+
+#: src/dialogs/delete.tsx:95 src/menu.tsx:169 src/menu.tsx:211
+msgid "Delete"
+msgstr "刪除"
+
+#: src/dialogs/rename.tsx:78 src/menu.tsx:163
+msgid "Rename"
+msgstr "重新命名"
+
 #: src/dialogs/rename.tsx:85 src/dialogs/editor.tsx:250
 #: src/dialogs/editor.tsx:307
 msgid "Overwrite"
@@ -613,53 +375,25 @@ msgstr "新名稱"
 msgid "Rename $0?"
 msgstr "將 $0 重新命名？"
 
-#: src/dialogs/mkdir.tsx:31
-msgid "Directory name cannot be empty"
-msgstr "目錄名稱不能是空值"
+#: src/dialogs/create-file.tsx:152 src/menu.tsx:112
+msgid "Create file"
+msgstr "建立檔案"
 
-#: src/dialogs/mkdir.tsx:33
-msgid "Directory name too long"
-msgstr "目錄名稱太長"
+#: src/dialogs/create-file.tsx:164
+msgid "File name"
+msgstr "檔案名稱"
 
-#: src/dialogs/mkdir.tsx:35
-msgid "Directory name cannot include a /"
-msgstr "目錄名稱不能包含 /"
-
-#: src/dialogs/mkdir.tsx:97
-msgid "Directory name"
-msgstr "目錄名稱"
-
-#: src/dialogs/mkdir.tsx:111
-msgid "Directory owner"
-msgstr "目錄擁有者"
-
-#: src/dialogs/mkdir.tsx:136 src/dialogs/create-file.tsx:208
+#: src/dialogs/create-file.tsx:208 src/dialogs/mkdir.tsx:136
 msgid "Create"
 msgstr "建立"
 
-#: src/dialogs/copyPasteOwnership.tsx:110
-msgid "(original owner)"
-msgstr "（原始擁有者）"
+#: src/dialogs/create-file.tsx:228
+msgid "Cannot create file in current directory"
+msgstr "無法在目前的目錄建立檔案"
 
-#: src/dialogs/copyPasteOwnership.tsx:119
-msgid "keep original owners"
-msgstr "保留原始擁有者"
-
-#: src/dialogs/copyPasteOwnership.tsx:182
-msgid "Paste as owner"
-msgstr "作為擁有者貼上"
-
-#: src/dialogs/copyPasteOwnership.tsx:187
-msgid ""
-"Files being pasted have a different owner. By default, ownership will be "
-"changed to match the destination directory."
-msgstr ""
-"正要貼上的檔案有不同的擁有者。在預設的情況，擁有權將被變更為與目的地目錄相"
-"符。"
-
-#: src/dialogs/copyPasteOwnership.tsx:190
-msgid "New owner"
-msgstr "新擁有者"
+#: src/dialogs/create-file.tsx:230
+msgid "Permission denied"
+msgstr "使用權限被拒"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:33 src/dialogs/editor.tsx:270
 msgid "Close"
@@ -681,6 +415,10 @@ msgstr "前進"
 #: src/dialogs/keyboardShortcutsHelp.tsx:79
 msgid "Activate selected item, enter directory"
 msgstr "觸發所選擇的項目，進入目錄"
+
+#: src/dialogs/keyboardShortcutsHelp.tsx:87 src/files-breadcrumbs.tsx:303
+msgid "Edit path"
+msgstr "編輯路徑"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:95
 msgid "Rename selected file or directory"
@@ -725,6 +463,30 @@ msgstr "正在編輯"
 #: src/dialogs/keyboardShortcutsHelp.tsx:172
 msgid "Editor"
 msgstr "編輯器"
+
+#: src/dialogs/mkdir.tsx:31
+msgid "Directory name cannot be empty"
+msgstr "目錄名稱不能是空值"
+
+#: src/dialogs/mkdir.tsx:33
+msgid "Directory name too long"
+msgstr "目錄名稱太長"
+
+#: src/dialogs/mkdir.tsx:35
+msgid "Directory name cannot include a /"
+msgstr "目錄名稱不能包含 /"
+
+#: src/dialogs/mkdir.tsx:81 src/menu.tsx:107
+msgid "Create directory"
+msgstr "建立目錄"
+
+#: src/dialogs/mkdir.tsx:97
+msgid "Directory name"
+msgstr "目錄名稱"
+
+#: src/dialogs/mkdir.tsx:111
+msgid "Directory owner"
+msgstr "目錄擁有者"
 
 #: src/dialogs/editor.tsx:48 src/dialogs/editor.tsx:221
 msgid "The file has been removed on disk"
@@ -779,17 +541,254 @@ msgstr "$0 有未儲存的變更，若將其棄用，這些變更將會永久遺
 msgid "Discard"
 msgstr "捨棄"
 
-#: src/dialogs/create-file.tsx:164
-msgid "File name"
-msgstr "檔案名稱"
+#: src/header.tsx:53 src/files-card-body.tsx:578
+msgid "Name"
+msgstr "名稱"
 
-#: src/dialogs/create-file.tsx:228
-msgid "Cannot create file in current directory"
-msgstr "無法在目前的目錄建立檔案"
+#: src/header.tsx:56
+msgid "A-Z"
+msgstr "由 A 到 Z"
 
-#: src/dialogs/create-file.tsx:230
-msgid "Permission denied"
-msgstr "使用權限被拒"
+#: src/header.tsx:60
+msgid "Z-A"
+msgstr "由 Z 到 A"
+
+#: src/header.tsx:64 src/files-card-body.tsx:579 src/files-card-body.tsx:696
+msgid "Size"
+msgstr "占用大小"
+
+#: src/header.tsx:67
+msgid "Largest size"
+msgstr "大小最大"
+
+#: src/header.tsx:71
+msgid "Smallest size"
+msgstr "大小最小"
+
+#: src/header.tsx:75 src/files-card-body.tsx:583 src/files-card-body.tsx:703
+msgid "Modified"
+msgstr "被修改"
+
+#: src/header.tsx:78
+msgid "First modified"
+msgstr "初次修改於"
+
+#: src/header.tsx:82
+msgid "Last modified"
+msgstr "最後修改於"
+
+#: src/header.tsx:89
+msgid "Owner ascending"
+msgstr "擁有者遞增排序"
+
+#: src/header.tsx:93
+msgid "Owner descending"
+msgstr "擁有者遞減排序"
+
+#: src/header.tsx:97 src/files-card-body.tsx:593 src/files-card-body.tsx:718
+msgid "Permissions"
+msgstr "權限"
+
+#: src/header.tsx:100
+msgid "Most permissive"
+msgstr "最寬鬆的權限"
+
+#: src/header.tsx:104
+msgid "Least permissive"
+msgstr "最不寬鬆的權限"
+
+#: src/header.tsx:152
+msgid "Show keyboard shortcuts"
+msgstr "顯示鍵盤快速鍵"
+
+#: src/header.tsx:177
+msgid "Filter directory"
+msgstr "篩選目錄"
+
+#: src/header.tsx:240
+msgid "Display as a list"
+msgstr "以清單顯示"
+
+#: src/header.tsx:241
+msgid "Display as a grid"
+msgstr "以網格顯示"
+
+#: src/header.tsx:258
+msgid "Sort"
+msgstr "排序"
+
+#: src/header.tsx:271
+msgid "Hide hidden items"
+msgstr "不顯示隱藏的項目"
+
+#: src/header.tsx:271 src/files-card-body.tsx:566
+msgid "Show hidden items"
+msgstr "顯示隱藏的項目"
+
+#: src/menu.tsx:53
+msgid "\"$0\" exists, not overwriting with paste."
+msgstr "\"$0\" 已存在，將不會貼上以免遭覆寫。"
+
+#: src/menu.tsx:118 src/menu.tsx:158 src/menu.tsx:225
+msgid "Edit permissions"
+msgstr "編輯權限"
+
+#: src/menu.tsx:127 src/menu.tsx:188
+msgid "Open in terminal"
+msgstr "於終端機開啟"
+
+#: src/menu.tsx:144
+msgid "Open text file"
+msgstr "開啟文字檔案"
+
+#: src/menu.tsx:152 src/menu.tsx:206
+msgid "Copy"
+msgstr "複製"
+
+#: src/menu.tsx:179
+msgid "Download"
+msgstr "下載"
+
+#: src/common.ts:49
+msgid "None"
+msgstr "無"
+
+#: src/common.ts:50
+msgid "Execute-only"
+msgstr "只能執行"
+
+#: src/common.ts:52
+msgid "Write and execute"
+msgstr "寫入與執行"
+
+#: src/common.ts:54
+msgid "Read and execute"
+msgstr "讀取與執行"
+
+#: src/common.ts:56
+msgid "Read, write, and execute"
+msgstr "讀取、寫入與執行"
+
+#: src/common.ts:60
+msgid "Block device"
+msgstr "區塊裝置"
+
+#: src/common.ts:61
+msgid "Character device"
+msgstr "字元裝置"
+
+#: src/common.ts:62
+msgid "Directory"
+msgstr "目錄"
+
+#: src/common.ts:63
+msgid "Named pipe"
+msgstr "Named pipe"
+
+#: src/common.ts:64
+msgid "Symbolic link"
+msgstr "符號連結"
+
+#: src/common.ts:65
+msgid "Regular file"
+msgstr "一般檔案"
+
+#: src/common.ts:66
+msgid "Socket"
+msgstr "Socket"
+
+#: src/common.ts:106
+msgid "Name too long"
+msgstr "名稱太長"
+
+#: src/common.ts:108
+msgid "Name cannot include a /"
+msgstr "名稱不能包含 /"
+
+#: src/common.ts:110
+msgid "Filename is the same as original name"
+msgstr "檔案名稱與原本相同"
+
+#: src/files-breadcrumbs.tsx:46
+msgid "Home"
+msgstr "家"
+
+#: src/files-breadcrumbs.tsx:94
+msgid "Unable to create bookmark directory"
+msgstr "無法建立書籤的存放目錄"
+
+#: src/files-breadcrumbs.tsx:117
+msgid "Unable to save bookmark file"
+msgstr "無法儲存書籤的存放檔案"
+
+#: src/files-breadcrumbs.tsx:139
+msgid "Remove from bookmarks"
+msgstr "從書籤移除"
+
+#: src/files-breadcrumbs.tsx:141
+msgid "Add to bookmarks"
+msgstr "新增至書籤"
+
+#: src/files-breadcrumbs.tsx:154
+msgid "Bookmarks"
+msgstr "書籤"
+
+#: src/files-breadcrumbs.tsx:161
+msgid "Bookmarked"
+msgstr "書籤"
+
+#: src/files-breadcrumbs.tsx:161
+msgid "Not bookmarked"
+msgstr "尚未加入書籤"
+
+#: src/files-breadcrumbs.tsx:236
+msgid "Filesystem"
+msgstr "檔案系統"
+
+#: src/files-card-body.tsx:550
+msgid "No matching results"
+msgstr "沒有找到相符的結果"
+
+#: src/files-card-body.tsx:551
+msgid "Clear filter"
+msgstr "清除篩選器"
+
+#: src/files-card-body.tsx:558
+msgid "Directory is empty"
+msgstr "ssh伺服器是空的"
+
+#: src/files-card-body.tsx:563
+msgid "$0 item is hidden"
+msgid_plural "$0 items are hidden"
+msgstr[0] "$0 個已隱藏的項目"
+
+#: src/files-card-body.tsx:622
+msgid "Folder"
+msgstr "折疊"
+
+#: src/files-card-body.tsx:624
+msgid "File"
+msgstr "檔案"
+
+#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
+msgid "Others"
+msgstr "其他人"
+
+#: src/files-footer-detail.tsx:36
+msgid "$0 files selected"
+msgstr "已選擇 $0 個檔案"
+
+#: src/files-footer-detail.tsx:64
+msgid "Directory contains $0 directories, $1 files"
+msgstr "此目錄包含 $0 個目錄、$1 個檔案"
+
+#: src/files-footer-detail.tsx:65
+msgid "Directory contains $0 directories, $1 files, $2 hidden"
+msgstr "此目錄包含 $0 個目錄、$1 個檔案、$2 個隱藏項目"
+
+#: src/files-footer-detail.tsx:144
+msgid "User"
+msgstr "使用者"
 
 #: src/manifest.json:0
 msgid "File browser"

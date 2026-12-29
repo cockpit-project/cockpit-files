@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 17:58+0000\n"
+"POT-Creation-Date: 2026-12-28 10:21+0000\n"
 "PO-Revision-Date: 2026-12-15 07:18+0000\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <https://translate.fedoraproject.org/projects/"
@@ -31,147 +31,13 @@ msgstr ""
 msgid "Cockpit Files"
 msgstr "Файли Cockpit"
 
-#: src/files-card-body.tsx:550
-msgid "No matching results"
-msgstr "Нічого не знайдено"
+#: src/files-folder-view.tsx:156
+msgid "Drop files to upload"
+msgstr "Скиньте файли для вивантаження"
 
-#: src/files-card-body.tsx:551
-msgid "Clear filter"
-msgstr "Зняти фільтрування"
-
-#: src/files-card-body.tsx:558
-msgid "Directory is empty"
-msgstr "Каталог є порожнім"
-
-#: src/files-card-body.tsx:563
-msgid "$0 item is hidden"
-msgid_plural "$0 items are hidden"
-msgstr[0] "$0 запис приховано"
-msgstr[1] "$0 записи приховано"
-msgstr[2] "$0 записів приховано"
-
-#: src/files-card-body.tsx:566 src/header.tsx:271
-msgid "Show hidden items"
-msgstr "Показати приховані записи"
-
-#: src/files-card-body.tsx:578 src/header.tsx:53
-msgid "Name"
-msgstr "Назва"
-
-#: src/files-card-body.tsx:579 src/files-card-body.tsx:696 src/header.tsx:64
-msgid "Size"
-msgstr "Розмір"
-
-#: src/files-card-body.tsx:583 src/files-card-body.tsx:703 src/header.tsx:75
-msgid "Modified"
-msgstr "Змінено"
-
-#: src/files-card-body.tsx:588 src/files-card-body.tsx:635
-#: src/files-card-body.tsx:711 src/header.tsx:86 src/files-footer-detail.tsx:80
-#: src/dialogs/permissions.tsx:319 src/dialogs/create-file.tsx:185
-msgid "Owner"
-msgstr "Власник"
-
-#: src/files-card-body.tsx:593 src/files-card-body.tsx:718 src/header.tsx:97
-msgid "Permissions"
-msgstr "Права доступу"
-
-#: src/files-card-body.tsx:622
-msgid "Folder"
-msgstr "Тека"
-
-#: src/files-card-body.tsx:624
-msgid "File"
-msgstr "Файл"
-
-#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
-#: src/files-footer-detail.tsx:152 src/dialogs/permissions.tsx:334
-msgid "Group"
-msgstr "Група"
-
-#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
-msgid "Others"
-msgstr "Інші"
-
-#: src/header.tsx:56
-msgid "A-Z"
-msgstr "А-Я"
-
-#: src/header.tsx:60
-msgid "Z-A"
-msgstr "Я-А"
-
-#: src/header.tsx:67
-msgid "Largest size"
-msgstr "Найбільший розмір"
-
-#: src/header.tsx:71
-msgid "Smallest size"
-msgstr "Найменший розмір"
-
-#: src/header.tsx:78
-msgid "First modified"
-msgstr "Перший змінений"
-
-#: src/header.tsx:82
-msgid "Last modified"
-msgstr "Востаннє змінено"
-
-#: src/header.tsx:89
-msgid "Owner ascending"
-msgstr "Власник за зростанням"
-
-#: src/header.tsx:93
-msgid "Owner descending"
-msgstr "Власник за спаданням"
-
-#: src/header.tsx:100
-msgid "Most permissive"
-msgstr "Найширший доступ"
-
-#: src/header.tsx:104
-msgid "Least permissive"
-msgstr "Найвужчий доступ"
-
-#: src/header.tsx:152
-msgid "Show keyboard shortcuts"
-msgstr "Показати клавіатурні скорочення"
-
-#: src/header.tsx:177
-msgid "Filter directory"
-msgstr "Фільтрувати каталог"
-
-#: src/header.tsx:240
-msgid "Display as a list"
-msgstr "Показати як список"
-
-#: src/header.tsx:241
-msgid "Display as a grid"
-msgstr "Показати як таблицю"
-
-#: src/header.tsx:258
-msgid "Sort"
-msgstr "Упорядкувати"
-
-#: src/header.tsx:271
-msgid "Hide hidden items"
-msgstr "Приховати приховані записи"
-
-#: src/files-footer-detail.tsx:36
-msgid "$0 files selected"
-msgstr "Позначено $0 файлів"
-
-#: src/files-footer-detail.tsx:64
-msgid "Directory contains $0 directories, $1 files"
-msgstr "У каталозі міститься $0 каталогів, $1 файлів"
-
-#: src/files-footer-detail.tsx:65
-msgid "Directory contains $0 directories, $1 files, $2 hidden"
-msgstr "У каталозі міститься $0 каталогів, $1 файлів, $2 прихованих записів"
-
-#: src/files-footer-detail.tsx:144
-msgid "User"
-msgstr "Користувач"
+#: src/files-folder-view.tsx:164
+msgid "Cannot drop files, another upload is already in progress"
+msgstr "Скидання файлів неможливе, виконуємо інше вивантаження"
 
 #: src/upload-button.tsx:56
 msgid "$0 files"
@@ -213,11 +79,11 @@ msgstr "Замінити"
 msgid "Keep original"
 msgstr "Зберегти початкове"
 
-#: src/upload-button.tsx:146 src/dialogs/delete.tsx:97
-#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:230
-#: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:138
-#: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/editor.tsx:270
-#: src/dialogs/editor.tsx:336 src/dialogs/create-file.tsx:211
+#: src/upload-button.tsx:146 src/dialogs/symlink.tsx:230
+#: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/permissions.tsx:424
+#: src/dialogs/delete.tsx:97 src/dialogs/rename.tsx:87
+#: src/dialogs/create-file.tsx:211 src/dialogs/mkdir.tsx:138
+#: src/dialogs/editor.tsx:270 src/dialogs/editor.tsx:336
 msgid "Cancel"
 msgstr "Скасувати"
 
@@ -269,289 +135,17 @@ msgstr "Вивантаження завершено на $0%"
 msgid "Upload"
 msgstr "Вивантажити"
 
-#: src/common.ts:49
-msgid "None"
-msgstr "Немає"
-
-#: src/common.ts:50
-msgid "Execute-only"
-msgstr "Лише виконання"
-
-#: src/common.ts:51 src/dialogs/permissions.tsx:245
-msgid "Write-only"
-msgstr "Тільки запис"
-
-#: src/common.ts:52
-msgid "Write and execute"
-msgstr "Записати і виконати"
-
-#: src/common.ts:53 src/dialogs/permissions.tsx:230 src/dialogs/editor.tsx:189
-msgid "Read-only"
-msgstr "Лише читання"
-
-#: src/common.ts:54
-msgid "Read and execute"
-msgstr "Читання і виконання"
-
-#: src/common.ts:55 src/dialogs/permissions.tsx:225
-msgid "Read and write"
-msgstr "Читання та запис"
-
-#: src/common.ts:56
-msgid "Read, write, and execute"
-msgstr "Читання, запис і виконання"
-
-#: src/common.ts:60
-msgid "Block device"
-msgstr "Блоковий пристрій"
-
-#: src/common.ts:61
-msgid "Character device"
-msgstr "Символьний пристрій"
-
-#: src/common.ts:62
-msgid "Directory"
-msgstr "Каталог"
-
-#: src/common.ts:63
-msgid "Named pipe"
-msgstr "Іменований канал"
-
-#: src/common.ts:64
-msgid "Symbolic link"
-msgstr "Символічне посилання"
-
-#: src/common.ts:65
-msgid "Regular file"
-msgstr "Звичайний файл"
-
-#: src/common.ts:66
-msgid "Socket"
-msgstr "Сокет"
-
-#: src/common.ts:104 src/dialogs/symlink.tsx:36
+#: src/dialogs/symlink.tsx:36 src/common.ts:104
 msgid "Name cannot be empty"
 msgstr "Назва не може бути порожньою"
 
-#: src/common.ts:106
-msgid "Name too long"
-msgstr "Назва є надто довгою"
-
-#: src/common.ts:108
-msgid "Name cannot include a /"
-msgstr "у назві не може бути /"
-
-#: src/common.ts:110
-msgid "Filename is the same as original name"
-msgstr "Назва файла збігається із початковою назвою"
-
-#: src/common.ts:113 src/dialogs/symlink.tsx:39
+#: src/dialogs/symlink.tsx:39 src/common.ts:113
 msgid "Directory with the same name exists"
 msgstr "Каталог із такою назвою вже існує"
 
-#: src/common.ts:115 src/dialogs/symlink.tsx:41
+#: src/dialogs/symlink.tsx:41 src/common.ts:115
 msgid "File exists"
 msgstr "Файл існує"
-
-#: src/menu.tsx:51 src/dialogs/copyPasteOwnership.tsx:56
-msgid "Pasting failed"
-msgstr "Не вдалося вставити"
-
-#: src/menu.tsx:53
-msgid "\"$0\" exists, not overwriting with paste."
-msgstr "«$0» існує, не переписуємо вставлянням."
-
-#: src/menu.tsx:100 src/dialogs/copyPasteOwnership.tsx:168
-msgid "Paste"
-msgstr "Вставити"
-
-#: src/menu.tsx:107 src/dialogs/mkdir.tsx:81
-msgid "Create directory"
-msgstr "Створити каталог"
-
-#: src/menu.tsx:112 src/dialogs/create-file.tsx:152
-msgid "Create file"
-msgstr "Створити файл"
-
-#: src/menu.tsx:118 src/menu.tsx:158 src/menu.tsx:225
-msgid "Edit permissions"
-msgstr "Редагувати права доступу"
-
-#: src/menu.tsx:127 src/menu.tsx:188
-msgid "Open in terminal"
-msgstr "Відкрити в терміналі"
-
-#: src/menu.tsx:144
-msgid "Open text file"
-msgstr "Відкрити текстовий файл"
-
-#: src/menu.tsx:152 src/menu.tsx:206
-msgid "Copy"
-msgstr "Копіювати"
-
-#: src/menu.tsx:163 src/dialogs/rename.tsx:78
-msgid "Rename"
-msgstr "Перейменувати"
-
-#: src/menu.tsx:169 src/menu.tsx:211 src/dialogs/delete.tsx:95
-msgid "Delete"
-msgstr "Вилучити"
-
-#: src/menu.tsx:179
-msgid "Download"
-msgstr "Отримати"
-
-#: src/menu.tsx:198 src/dialogs/symlink.tsx:228
-msgid "Create link"
-msgstr "Створити посилання"
-
-#: src/files-folder-view.tsx:156
-msgid "Drop files to upload"
-msgstr "Скиньте файли для вивантаження"
-
-#: src/files-folder-view.tsx:164
-msgid "Cannot drop files, another upload is already in progress"
-msgstr "Скидання файлів неможливе, виконуємо інше вивантаження"
-
-#: src/files-breadcrumbs.tsx:46
-msgid "Home"
-msgstr "Домівка"
-
-#: src/files-breadcrumbs.tsx:94
-msgid "Unable to create bookmark directory"
-msgstr "Не вдалося створити закладку на каталог"
-
-#: src/files-breadcrumbs.tsx:117
-msgid "Unable to save bookmark file"
-msgstr "Не вдалося зберегти файл закладки"
-
-#: src/files-breadcrumbs.tsx:139
-msgid "Remove from bookmarks"
-msgstr "Вилучити із закладок"
-
-#: src/files-breadcrumbs.tsx:141
-msgid "Add to bookmarks"
-msgstr "Додати до закладок"
-
-#: src/files-breadcrumbs.tsx:154
-msgid "Bookmarks"
-msgstr "Закладки"
-
-#: src/files-breadcrumbs.tsx:161
-msgid "Bookmarked"
-msgstr "Має закладку"
-
-#: src/files-breadcrumbs.tsx:161
-msgid "Not bookmarked"
-msgstr "Не має закладки"
-
-#: src/files-breadcrumbs.tsx:236
-msgid "Filesystem"
-msgstr "Файлова система"
-
-#: src/files-breadcrumbs.tsx:303 src/dialogs/keyboardShortcutsHelp.tsx:87
-msgid "Edit path"
-msgstr "Редагувати шлях"
-
-#: src/dialogs/delete.tsx:34
-msgid "Force delete $0 items"
-msgstr "Примусово вилучити $0 записів"
-
-#: src/dialogs/delete.tsx:34
-msgid "Delete $0 items?"
-msgstr "Вилучити $0 записів?"
-
-#: src/dialogs/delete.tsx:40
-msgid "Force delete file $0?"
-msgstr "Примусово вилучити файл $0?"
-
-#: src/dialogs/delete.tsx:40
-msgid "Delete file $0?"
-msgstr "Вилучити файл $0?"
-
-#: src/dialogs/delete.tsx:44
-msgid "Force delete link $0?"
-msgstr "Примусово вилучити посилання $0?"
-
-#: src/dialogs/delete.tsx:44
-msgid "Delete link $0?"
-msgstr "Вилучити посилання $0?"
-
-#: src/dialogs/delete.tsx:48
-msgid "Force delete directory $0?"
-msgstr "Примусово вилучити каталог $0?"
-
-#: src/dialogs/delete.tsx:48
-msgid "Delete directory $0?"
-msgstr "Вилучити каталог $0?"
-
-#: src/dialogs/delete.tsx:51
-msgid "Force delete $0"
-msgstr "Примусове вилучення $0"
-
-#: src/dialogs/delete.tsx:51
-msgid "Delete $0?"
-msgstr "Вилучити $0?"
-
-#: src/dialogs/permissions.tsx:235
-msgid "No access"
-msgstr "Немає доступу"
-
-#: src/dialogs/permissions.tsx:279
-msgid "Missing type"
-msgstr "Пропущено тип"
-
-#: src/dialogs/permissions.tsx:285
-msgid "Collapse"
-msgstr "Згорнути"
-
-#: src/dialogs/permissions.tsx:286
-msgid "Show all files"
-msgstr "Показати усі файли"
-
-#: src/dialogs/permissions.tsx:304
-msgid "$0 permissions"
-msgstr "Права доступу $0"
-
-#: src/dialogs/permissions.tsx:305
-msgid "Permissions for $0 files"
-msgstr "Права доступу для $0 файлів"
-
-#: src/dialogs/permissions.tsx:318
-msgid "Ownership"
-msgstr "Власність"
-
-#: src/dialogs/permissions.tsx:351
-msgid "Access"
-msgstr "Доступ"
-
-#: src/dialogs/permissions.tsx:353
-msgid "Owner access"
-msgstr "Доступ власника"
-
-#: src/dialogs/permissions.tsx:365
-msgid "Group access"
-msgstr "Груповий доступ"
-
-#: src/dialogs/permissions.tsx:377
-msgid "Others access"
-msgstr "Доступ інших"
-
-#: src/dialogs/permissions.tsx:390
-msgid "Security context"
-msgstr "Контекст безпеки"
-
-#: src/dialogs/permissions.tsx:403
-msgid "Set executable as program"
-msgstr "Встановити виконуваність як програми"
-
-#: src/dialogs/permissions.tsx:415
-msgid "Change"
-msgstr "Змінити"
-
-#: src/dialogs/permissions.tsx:422
-msgid "Change permissions for enclosed files"
-msgstr "Змінити права для вкладених файлів"
 
 #: src/dialogs/symlink.tsx:53
 msgid "link to $0"
@@ -602,6 +196,173 @@ msgstr "Абсолютні"
 msgid "Relative"
 msgstr "Відносний"
 
+#: src/dialogs/symlink.tsx:228 src/menu.tsx:198
+msgid "Create link"
+msgstr "Створити посилання"
+
+#: src/dialogs/copyPasteOwnership.tsx:56 src/menu.tsx:51
+msgid "Pasting failed"
+msgstr "Не вдалося вставити"
+
+#: src/dialogs/copyPasteOwnership.tsx:110
+msgid "(original owner)"
+msgstr "(початковий власник)"
+
+#: src/dialogs/copyPasteOwnership.tsx:119
+msgid "keep original owners"
+msgstr "зберегти початкового власника"
+
+#: src/dialogs/copyPasteOwnership.tsx:168 src/menu.tsx:100
+msgid "Paste"
+msgstr "Вставити"
+
+#: src/dialogs/copyPasteOwnership.tsx:182
+msgid "Paste as owner"
+msgstr "Вставити як власник"
+
+#: src/dialogs/copyPasteOwnership.tsx:187
+msgid ""
+"Files being pasted have a different owner. By default, ownership will be "
+"changed to match the destination directory."
+msgstr ""
+"Файли, які ви вставляєте мають іншого власника. Типово, права власності буде "
+"змінено так, щоб вони відповідали каталогу призначення."
+
+#: src/dialogs/copyPasteOwnership.tsx:190
+msgid "New owner"
+msgstr "Новий власник"
+
+#: src/dialogs/permissions.tsx:225 src/common.ts:55
+msgid "Read and write"
+msgstr "Читання та запис"
+
+#: src/dialogs/permissions.tsx:230 src/dialogs/editor.tsx:189 src/common.ts:53
+msgid "Read-only"
+msgstr "Лише читання"
+
+#: src/dialogs/permissions.tsx:235
+msgid "No access"
+msgstr "Немає доступу"
+
+#: src/dialogs/permissions.tsx:245 src/common.ts:51
+msgid "Write-only"
+msgstr "Тільки запис"
+
+#: src/dialogs/permissions.tsx:279
+msgid "Missing type"
+msgstr "Пропущено тип"
+
+#: src/dialogs/permissions.tsx:285
+msgid "Collapse"
+msgstr "Згорнути"
+
+#: src/dialogs/permissions.tsx:286
+msgid "Show all files"
+msgstr "Показати усі файли"
+
+#: src/dialogs/permissions.tsx:304
+msgid "$0 permissions"
+msgstr "Права доступу $0"
+
+#: src/dialogs/permissions.tsx:305
+msgid "Permissions for $0 files"
+msgstr "Права доступу для $0 файлів"
+
+#: src/dialogs/permissions.tsx:318
+msgid "Ownership"
+msgstr "Власність"
+
+#: src/dialogs/permissions.tsx:319 src/dialogs/create-file.tsx:185
+#: src/header.tsx:86 src/files-card-body.tsx:588 src/files-card-body.tsx:635
+#: src/files-card-body.tsx:711 src/files-footer-detail.tsx:80
+msgid "Owner"
+msgstr "Власник"
+
+#: src/dialogs/permissions.tsx:334 src/files-card-body.tsx:635
+#: src/files-footer-detail.tsx:80 src/files-footer-detail.tsx:152
+msgid "Group"
+msgstr "Група"
+
+#: src/dialogs/permissions.tsx:351
+msgid "Access"
+msgstr "Доступ"
+
+#: src/dialogs/permissions.tsx:353
+msgid "Owner access"
+msgstr "Доступ власника"
+
+#: src/dialogs/permissions.tsx:365
+msgid "Group access"
+msgstr "Груповий доступ"
+
+#: src/dialogs/permissions.tsx:377
+msgid "Others access"
+msgstr "Доступ інших"
+
+#: src/dialogs/permissions.tsx:390
+msgid "Security context"
+msgstr "Контекст безпеки"
+
+#: src/dialogs/permissions.tsx:403
+msgid "Set executable as program"
+msgstr "Встановити виконуваність як програми"
+
+#: src/dialogs/permissions.tsx:415
+msgid "Change"
+msgstr "Змінити"
+
+#: src/dialogs/permissions.tsx:422
+msgid "Change permissions for enclosed files"
+msgstr "Змінити права для вкладених файлів"
+
+#: src/dialogs/delete.tsx:34
+msgid "Force delete $0 items"
+msgstr "Примусово вилучити $0 записів"
+
+#: src/dialogs/delete.tsx:34
+msgid "Delete $0 items?"
+msgstr "Вилучити $0 записів?"
+
+#: src/dialogs/delete.tsx:40
+msgid "Force delete file $0?"
+msgstr "Примусово вилучити файл $0?"
+
+#: src/dialogs/delete.tsx:40
+msgid "Delete file $0?"
+msgstr "Вилучити файл $0?"
+
+#: src/dialogs/delete.tsx:44
+msgid "Force delete link $0?"
+msgstr "Примусово вилучити посилання $0?"
+
+#: src/dialogs/delete.tsx:44
+msgid "Delete link $0?"
+msgstr "Вилучити посилання $0?"
+
+#: src/dialogs/delete.tsx:48
+msgid "Force delete directory $0?"
+msgstr "Примусово вилучити каталог $0?"
+
+#: src/dialogs/delete.tsx:48
+msgid "Delete directory $0?"
+msgstr "Вилучити каталог $0?"
+
+#: src/dialogs/delete.tsx:51
+msgid "Force delete $0"
+msgstr "Примусове вилучення $0"
+
+#: src/dialogs/delete.tsx:51
+msgid "Delete $0?"
+msgstr "Вилучити $0?"
+
+#: src/dialogs/delete.tsx:95 src/menu.tsx:169 src/menu.tsx:211
+msgid "Delete"
+msgstr "Вилучити"
+
+#: src/dialogs/rename.tsx:78 src/menu.tsx:163
+msgid "Rename"
+msgstr "Перейменувати"
+
 #: src/dialogs/rename.tsx:85 src/dialogs/editor.tsx:250
 #: src/dialogs/editor.tsx:307
 msgid "Overwrite"
@@ -619,53 +380,25 @@ msgstr "Нова назва"
 msgid "Rename $0?"
 msgstr "Перейменувати $0?"
 
-#: src/dialogs/mkdir.tsx:31
-msgid "Directory name cannot be empty"
-msgstr "Назва каталогу має бути непорожньою"
+#: src/dialogs/create-file.tsx:152 src/menu.tsx:112
+msgid "Create file"
+msgstr "Створити файл"
 
-#: src/dialogs/mkdir.tsx:33
-msgid "Directory name too long"
-msgstr "Назва каталогу занадто довга"
+#: src/dialogs/create-file.tsx:164
+msgid "File name"
+msgstr "Назва файла"
 
-#: src/dialogs/mkdir.tsx:35
-msgid "Directory name cannot include a /"
-msgstr "У назві каталогу не може бути /"
-
-#: src/dialogs/mkdir.tsx:97
-msgid "Directory name"
-msgstr "Назва каталогу"
-
-#: src/dialogs/mkdir.tsx:111
-msgid "Directory owner"
-msgstr "Власник каталогу"
-
-#: src/dialogs/mkdir.tsx:136 src/dialogs/create-file.tsx:208
+#: src/dialogs/create-file.tsx:208 src/dialogs/mkdir.tsx:136
 msgid "Create"
 msgstr "Створити"
 
-#: src/dialogs/copyPasteOwnership.tsx:110
-msgid "(original owner)"
-msgstr "(початковий власник)"
+#: src/dialogs/create-file.tsx:228
+msgid "Cannot create file in current directory"
+msgstr "Не вдалося створити файл у поточному каталозі"
 
-#: src/dialogs/copyPasteOwnership.tsx:119
-msgid "keep original owners"
-msgstr "зберегти початкового власника"
-
-#: src/dialogs/copyPasteOwnership.tsx:182
-msgid "Paste as owner"
-msgstr "Вставити як власник"
-
-#: src/dialogs/copyPasteOwnership.tsx:187
-msgid ""
-"Files being pasted have a different owner. By default, ownership will be "
-"changed to match the destination directory."
-msgstr ""
-"Файли, які ви вставляєте мають іншого власника. Типово, права власності буде "
-"змінено так, щоб вони відповідали каталогу призначення."
-
-#: src/dialogs/copyPasteOwnership.tsx:190
-msgid "New owner"
-msgstr "Новий власник"
+#: src/dialogs/create-file.tsx:230
+msgid "Permission denied"
+msgstr "Відмовлено у доступі"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:33 src/dialogs/editor.tsx:270
 msgid "Close"
@@ -687,6 +420,10 @@ msgstr "Вперед"
 #: src/dialogs/keyboardShortcutsHelp.tsx:79
 msgid "Activate selected item, enter directory"
 msgstr "Активувати позначений запис, увійти до каталогу"
+
+#: src/dialogs/keyboardShortcutsHelp.tsx:87 src/files-breadcrumbs.tsx:303
+msgid "Edit path"
+msgstr "Редагувати шлях"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:95
 msgid "Rename selected file or directory"
@@ -731,6 +468,30 @@ msgstr "Редагування"
 #: src/dialogs/keyboardShortcutsHelp.tsx:172
 msgid "Editor"
 msgstr "Редактор"
+
+#: src/dialogs/mkdir.tsx:31
+msgid "Directory name cannot be empty"
+msgstr "Назва каталогу має бути непорожньою"
+
+#: src/dialogs/mkdir.tsx:33
+msgid "Directory name too long"
+msgstr "Назва каталогу занадто довга"
+
+#: src/dialogs/mkdir.tsx:35
+msgid "Directory name cannot include a /"
+msgstr "У назві каталогу не може бути /"
+
+#: src/dialogs/mkdir.tsx:81 src/menu.tsx:107
+msgid "Create directory"
+msgstr "Створити каталог"
+
+#: src/dialogs/mkdir.tsx:97
+msgid "Directory name"
+msgstr "Назва каталогу"
+
+#: src/dialogs/mkdir.tsx:111
+msgid "Directory owner"
+msgstr "Власник каталогу"
 
 #: src/dialogs/editor.tsx:48 src/dialogs/editor.tsx:221
 msgid "The file has been removed on disk"
@@ -789,17 +550,256 @@ msgstr ""
 msgid "Discard"
 msgstr "Відкинути"
 
-#: src/dialogs/create-file.tsx:164
-msgid "File name"
-msgstr "Назва файла"
+#: src/header.tsx:53 src/files-card-body.tsx:578
+msgid "Name"
+msgstr "Назва"
 
-#: src/dialogs/create-file.tsx:228
-msgid "Cannot create file in current directory"
-msgstr "Не вдалося створити файл у поточному каталозі"
+#: src/header.tsx:56
+msgid "A-Z"
+msgstr "А-Я"
 
-#: src/dialogs/create-file.tsx:230
-msgid "Permission denied"
-msgstr "Відмовлено у доступі"
+#: src/header.tsx:60
+msgid "Z-A"
+msgstr "Я-А"
+
+#: src/header.tsx:64 src/files-card-body.tsx:579 src/files-card-body.tsx:696
+msgid "Size"
+msgstr "Розмір"
+
+#: src/header.tsx:67
+msgid "Largest size"
+msgstr "Найбільший розмір"
+
+#: src/header.tsx:71
+msgid "Smallest size"
+msgstr "Найменший розмір"
+
+#: src/header.tsx:75 src/files-card-body.tsx:583 src/files-card-body.tsx:703
+msgid "Modified"
+msgstr "Змінено"
+
+#: src/header.tsx:78
+msgid "First modified"
+msgstr "Перший змінений"
+
+#: src/header.tsx:82
+msgid "Last modified"
+msgstr "Востаннє змінено"
+
+#: src/header.tsx:89
+msgid "Owner ascending"
+msgstr "Власник за зростанням"
+
+#: src/header.tsx:93
+msgid "Owner descending"
+msgstr "Власник за спаданням"
+
+#: src/header.tsx:97 src/files-card-body.tsx:593 src/files-card-body.tsx:718
+msgid "Permissions"
+msgstr "Права доступу"
+
+#: src/header.tsx:100
+msgid "Most permissive"
+msgstr "Найширший доступ"
+
+#: src/header.tsx:104
+msgid "Least permissive"
+msgstr "Найвужчий доступ"
+
+#: src/header.tsx:152
+msgid "Show keyboard shortcuts"
+msgstr "Показати клавіатурні скорочення"
+
+#: src/header.tsx:177
+msgid "Filter directory"
+msgstr "Фільтрувати каталог"
+
+#: src/header.tsx:240
+msgid "Display as a list"
+msgstr "Показати як список"
+
+#: src/header.tsx:241
+msgid "Display as a grid"
+msgstr "Показати як таблицю"
+
+#: src/header.tsx:258
+msgid "Sort"
+msgstr "Упорядкувати"
+
+#: src/header.tsx:271
+msgid "Hide hidden items"
+msgstr "Приховати приховані записи"
+
+#: src/header.tsx:271 src/files-card-body.tsx:566
+msgid "Show hidden items"
+msgstr "Показати приховані записи"
+
+#: src/menu.tsx:53
+msgid "\"$0\" exists, not overwriting with paste."
+msgstr "«$0» існує, не переписуємо вставлянням."
+
+#: src/menu.tsx:118 src/menu.tsx:158 src/menu.tsx:225
+msgid "Edit permissions"
+msgstr "Редагувати права доступу"
+
+#: src/menu.tsx:127 src/menu.tsx:188
+msgid "Open in terminal"
+msgstr "Відкрити в терміналі"
+
+#: src/menu.tsx:144
+msgid "Open text file"
+msgstr "Відкрити текстовий файл"
+
+#: src/menu.tsx:152 src/menu.tsx:206
+msgid "Copy"
+msgstr "Копіювати"
+
+#: src/menu.tsx:179
+msgid "Download"
+msgstr "Отримати"
+
+#: src/common.ts:49
+msgid "None"
+msgstr "Немає"
+
+#: src/common.ts:50
+msgid "Execute-only"
+msgstr "Лише виконання"
+
+#: src/common.ts:52
+msgid "Write and execute"
+msgstr "Записати і виконати"
+
+#: src/common.ts:54
+msgid "Read and execute"
+msgstr "Читання і виконання"
+
+#: src/common.ts:56
+msgid "Read, write, and execute"
+msgstr "Читання, запис і виконання"
+
+#: src/common.ts:60
+msgid "Block device"
+msgstr "Блоковий пристрій"
+
+#: src/common.ts:61
+msgid "Character device"
+msgstr "Символьний пристрій"
+
+#: src/common.ts:62
+msgid "Directory"
+msgstr "Каталог"
+
+#: src/common.ts:63
+msgid "Named pipe"
+msgstr "Іменований канал"
+
+#: src/common.ts:64
+msgid "Symbolic link"
+msgstr "Символічне посилання"
+
+#: src/common.ts:65
+msgid "Regular file"
+msgstr "Звичайний файл"
+
+#: src/common.ts:66
+msgid "Socket"
+msgstr "Сокет"
+
+#: src/common.ts:106
+msgid "Name too long"
+msgstr "Назва є надто довгою"
+
+#: src/common.ts:108
+msgid "Name cannot include a /"
+msgstr "у назві не може бути /"
+
+#: src/common.ts:110
+msgid "Filename is the same as original name"
+msgstr "Назва файла збігається із початковою назвою"
+
+#: src/files-breadcrumbs.tsx:46
+msgid "Home"
+msgstr "Домівка"
+
+#: src/files-breadcrumbs.tsx:94
+msgid "Unable to create bookmark directory"
+msgstr "Не вдалося створити закладку на каталог"
+
+#: src/files-breadcrumbs.tsx:117
+msgid "Unable to save bookmark file"
+msgstr "Не вдалося зберегти файл закладки"
+
+#: src/files-breadcrumbs.tsx:139
+msgid "Remove from bookmarks"
+msgstr "Вилучити із закладок"
+
+#: src/files-breadcrumbs.tsx:141
+msgid "Add to bookmarks"
+msgstr "Додати до закладок"
+
+#: src/files-breadcrumbs.tsx:154
+msgid "Bookmarks"
+msgstr "Закладки"
+
+#: src/files-breadcrumbs.tsx:161
+msgid "Bookmarked"
+msgstr "Має закладку"
+
+#: src/files-breadcrumbs.tsx:161
+msgid "Not bookmarked"
+msgstr "Не має закладки"
+
+#: src/files-breadcrumbs.tsx:236
+msgid "Filesystem"
+msgstr "Файлова система"
+
+#: src/files-card-body.tsx:550
+msgid "No matching results"
+msgstr "Нічого не знайдено"
+
+#: src/files-card-body.tsx:551
+msgid "Clear filter"
+msgstr "Зняти фільтрування"
+
+#: src/files-card-body.tsx:558
+msgid "Directory is empty"
+msgstr "Каталог є порожнім"
+
+#: src/files-card-body.tsx:563
+msgid "$0 item is hidden"
+msgid_plural "$0 items are hidden"
+msgstr[0] "$0 запис приховано"
+msgstr[1] "$0 записи приховано"
+msgstr[2] "$0 записів приховано"
+
+#: src/files-card-body.tsx:622
+msgid "Folder"
+msgstr "Тека"
+
+#: src/files-card-body.tsx:624
+msgid "File"
+msgstr "Файл"
+
+#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
+msgid "Others"
+msgstr "Інші"
+
+#: src/files-footer-detail.tsx:36
+msgid "$0 files selected"
+msgstr "Позначено $0 файлів"
+
+#: src/files-footer-detail.tsx:64
+msgid "Directory contains $0 directories, $1 files"
+msgstr "У каталозі міститься $0 каталогів, $1 файлів"
+
+#: src/files-footer-detail.tsx:65
+msgid "Directory contains $0 directories, $1 files, $2 hidden"
+msgstr "У каталозі міститься $0 каталогів, $1 файлів, $2 прихованих записів"
+
+#: src/files-footer-detail.tsx:144
+msgid "User"
+msgstr "Користувач"
 
 #: src/manifest.json:0
 msgid "File browser"

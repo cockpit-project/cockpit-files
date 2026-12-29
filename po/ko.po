@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 17:58+0000\n"
+"POT-Creation-Date: 2026-12-28 10:21+0000\n"
 "PO-Revision-Date: 2026-12-04 20:18+0000\n"
 "Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
 "memory@weblate.org>\n"
@@ -31,145 +31,13 @@ msgstr ""
 msgid "Cockpit Files"
 msgstr "Cockpit 파일"
 
-#: src/files-card-body.tsx:550
-msgid "No matching results"
-msgstr "일치하는 결과를 찾을 수 없습니다"
+#: src/files-folder-view.tsx:156
+msgid "Drop files to upload"
+msgstr "올려지는 파일을 삭제합니다"
 
-#: src/files-card-body.tsx:551
-msgid "Clear filter"
-msgstr "필터 지우기"
-
-#: src/files-card-body.tsx:558
-msgid "Directory is empty"
-msgstr "디렉토리가 비어 있습니다"
-
-#: src/files-card-body.tsx:563
-msgid "$0 item is hidden"
-msgid_plural "$0 items are hidden"
-msgstr[0] "$0 항목이 숨겨졌습니다"
-
-#: src/files-card-body.tsx:566 src/header.tsx:271
-msgid "Show hidden items"
-msgstr "숨겨진 항목 표시"
-
-#: src/files-card-body.tsx:578 src/header.tsx:53
-msgid "Name"
-msgstr "이름"
-
-#: src/files-card-body.tsx:579 src/files-card-body.tsx:696 src/header.tsx:64
-msgid "Size"
-msgstr "크기"
-
-#: src/files-card-body.tsx:583 src/files-card-body.tsx:703 src/header.tsx:75
-msgid "Modified"
-msgstr "수정됨"
-
-#: src/files-card-body.tsx:588 src/files-card-body.tsx:635
-#: src/files-card-body.tsx:711 src/header.tsx:86 src/files-footer-detail.tsx:80
-#: src/dialogs/permissions.tsx:319 src/dialogs/create-file.tsx:185
-msgid "Owner"
-msgstr "소유자"
-
-#: src/files-card-body.tsx:593 src/files-card-body.tsx:718 src/header.tsx:97
-msgid "Permissions"
-msgstr "권한"
-
-#: src/files-card-body.tsx:622
-msgid "Folder"
-msgstr "폴더"
-
-#: src/files-card-body.tsx:624
-msgid "File"
-msgstr "파일"
-
-#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
-#: src/files-footer-detail.tsx:152 src/dialogs/permissions.tsx:334
-msgid "Group"
-msgstr "그룹"
-
-#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
-msgid "Others"
-msgstr "기타"
-
-#: src/header.tsx:56
-msgid "A-Z"
-msgstr "A-Z"
-
-#: src/header.tsx:60
-msgid "Z-A"
-msgstr "Z-A"
-
-#: src/header.tsx:67
-msgid "Largest size"
-msgstr "최대 크기"
-
-#: src/header.tsx:71
-msgid "Smallest size"
-msgstr "최소 크기"
-
-#: src/header.tsx:78
-msgid "First modified"
-msgstr "처음 수정됨"
-
-#: src/header.tsx:82
-msgid "Last modified"
-msgstr "마지막으로 수정됨"
-
-#: src/header.tsx:89
-msgid "Owner ascending"
-msgstr "소유자 오름차순"
-
-#: src/header.tsx:93
-msgid "Owner descending"
-msgstr "소유자 내림차순"
-
-#: src/header.tsx:100
-msgid "Most permissive"
-msgstr "관대한 허용"
-
-#: src/header.tsx:104
-msgid "Least permissive"
-msgstr "최소 허용"
-
-#: src/header.tsx:152
-msgid "Show keyboard shortcuts"
-msgstr "키보드 단축키 표시"
-
-#: src/header.tsx:177
-msgid "Filter directory"
-msgstr "필터 디렉토리"
-
-#: src/header.tsx:240
-msgid "Display as a list"
-msgstr "목록으로 표시"
-
-#: src/header.tsx:241
-msgid "Display as a grid"
-msgstr "그리드로 표시"
-
-#: src/header.tsx:258
-msgid "Sort"
-msgstr "정렬"
-
-#: src/header.tsx:271
-msgid "Hide hidden items"
-msgstr "숨겨진 항목 감추기"
-
-#: src/files-footer-detail.tsx:36
-msgid "$0 files selected"
-msgstr "$0 파일을 선택함"
-
-#: src/files-footer-detail.tsx:64
-msgid "Directory contains $0 directories, $1 files"
-msgstr "디렉토리는 $0 디렉토리, $1 파일을 포함합니다"
-
-#: src/files-footer-detail.tsx:65
-msgid "Directory contains $0 directories, $1 files, $2 hidden"
-msgstr "디렉토리는 $0 디렉토리, $1 파일, $2 숨김 파일을 포함합니다"
-
-#: src/files-footer-detail.tsx:144
-msgid "User"
-msgstr "사용자"
+#: src/files-folder-view.tsx:164
+msgid "Cannot drop files, another upload is already in progress"
+msgstr "다른 파일이 이미 진행 중이기 때문에 파일을 삭제 할 수 없습니다"
 
 #: src/upload-button.tsx:56
 msgid "$0 files"
@@ -211,11 +79,11 @@ msgstr "교체"
 msgid "Keep original"
 msgstr "원본 유지"
 
-#: src/upload-button.tsx:146 src/dialogs/delete.tsx:97
-#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:230
-#: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:138
-#: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/editor.tsx:270
-#: src/dialogs/editor.tsx:336 src/dialogs/create-file.tsx:211
+#: src/upload-button.tsx:146 src/dialogs/symlink.tsx:230
+#: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/permissions.tsx:424
+#: src/dialogs/delete.tsx:97 src/dialogs/rename.tsx:87
+#: src/dialogs/create-file.tsx:211 src/dialogs/mkdir.tsx:138
+#: src/dialogs/editor.tsx:270 src/dialogs/editor.tsx:336
 msgid "Cancel"
 msgstr "취소"
 
@@ -267,289 +135,17 @@ msgstr "올려주기 $0% c완료"
 msgid "Upload"
 msgstr "올려주기"
 
-#: src/common.ts:49
-msgid "None"
-msgstr "없음"
-
-#: src/common.ts:50
-msgid "Execute-only"
-msgstr "실행-전용"
-
-#: src/common.ts:51 src/dialogs/permissions.tsx:245
-msgid "Write-only"
-msgstr "쓰기-전용"
-
-#: src/common.ts:52
-msgid "Write and execute"
-msgstr "쓰기 및 실행"
-
-#: src/common.ts:53 src/dialogs/permissions.tsx:230 src/dialogs/editor.tsx:189
-msgid "Read-only"
-msgstr "읽기-전용"
-
-#: src/common.ts:54
-msgid "Read and execute"
-msgstr "읽기 및 실행"
-
-#: src/common.ts:55 src/dialogs/permissions.tsx:225
-msgid "Read and write"
-msgstr "읽기 및 쓰기"
-
-#: src/common.ts:56
-msgid "Read, write, and execute"
-msgstr "읽기, 쓰기 및 실행"
-
-#: src/common.ts:60
-msgid "Block device"
-msgstr "블록 장치"
-
-#: src/common.ts:61
-msgid "Character device"
-msgstr "문자 장치"
-
-#: src/common.ts:62
-msgid "Directory"
-msgstr "디렉토리"
-
-#: src/common.ts:63
-msgid "Named pipe"
-msgstr "이름이 지정된 파이프"
-
-#: src/common.ts:64
-msgid "Symbolic link"
-msgstr "심볼릭 링크"
-
-#: src/common.ts:65
-msgid "Regular file"
-msgstr "일반 파일"
-
-#: src/common.ts:66
-msgid "Socket"
-msgstr "소켓"
-
-#: src/common.ts:104 src/dialogs/symlink.tsx:36
+#: src/dialogs/symlink.tsx:36 src/common.ts:104
 msgid "Name cannot be empty"
 msgstr "이름은 비워 둘 수 없습니다"
 
-#: src/common.ts:106
-msgid "Name too long"
-msgstr "이름이 너무 길어요"
-
-#: src/common.ts:108
-msgid "Name cannot include a /"
-msgstr "이름은 /를 포함 할 수 없습니다"
-
-#: src/common.ts:110
-msgid "Filename is the same as original name"
-msgstr "파일이름이 원래의 이름과 동일합니다"
-
-#: src/common.ts:113 src/dialogs/symlink.tsx:39
+#: src/dialogs/symlink.tsx:39 src/common.ts:113
 msgid "Directory with the same name exists"
 msgstr "동일한 이름을 갖는 디렉토리가 존재합니다"
 
-#: src/common.ts:115 src/dialogs/symlink.tsx:41
+#: src/dialogs/symlink.tsx:41 src/common.ts:115
 msgid "File exists"
 msgstr "파일이 존재합니다"
-
-#: src/menu.tsx:51 src/dialogs/copyPasteOwnership.tsx:56
-msgid "Pasting failed"
-msgstr "붙여넣기 실패함"
-
-#: src/menu.tsx:53
-msgid "\"$0\" exists, not overwriting with paste."
-msgstr "\"$0\" 존재하며, 붙여서 덮어쓰지 않습니다."
-
-#: src/menu.tsx:100 src/dialogs/copyPasteOwnership.tsx:168
-msgid "Paste"
-msgstr "붙여넣기"
-
-#: src/menu.tsx:107 src/dialogs/mkdir.tsx:81
-msgid "Create directory"
-msgstr "디렉토리 생성"
-
-#: src/menu.tsx:112 src/dialogs/create-file.tsx:152
-msgid "Create file"
-msgstr "파일 생성"
-
-#: src/menu.tsx:118 src/menu.tsx:158 src/menu.tsx:225
-msgid "Edit permissions"
-msgstr "권한을 편집합니다"
-
-#: src/menu.tsx:127 src/menu.tsx:188
-msgid "Open in terminal"
-msgstr "터미널에서 열기"
-
-#: src/menu.tsx:144
-msgid "Open text file"
-msgstr "텍스트 파일 열기"
-
-#: src/menu.tsx:152 src/menu.tsx:206
-msgid "Copy"
-msgstr "복사"
-
-#: src/menu.tsx:163 src/dialogs/rename.tsx:78
-msgid "Rename"
-msgstr "이름변경"
-
-#: src/menu.tsx:169 src/menu.tsx:211 src/dialogs/delete.tsx:95
-msgid "Delete"
-msgstr "삭제"
-
-#: src/menu.tsx:179
-msgid "Download"
-msgstr "내려받기"
-
-#: src/menu.tsx:198 src/dialogs/symlink.tsx:228
-msgid "Create link"
-msgstr "연결 생성"
-
-#: src/files-folder-view.tsx:156
-msgid "Drop files to upload"
-msgstr "올려지는 파일을 삭제합니다"
-
-#: src/files-folder-view.tsx:164
-msgid "Cannot drop files, another upload is already in progress"
-msgstr "다른 파일이 이미 진행 중이기 때문에 파일을 삭제 할 수 없습니다"
-
-#: src/files-breadcrumbs.tsx:46
-msgid "Home"
-msgstr "홈"
-
-#: src/files-breadcrumbs.tsx:94
-msgid "Unable to create bookmark directory"
-msgstr "즐겨찾기 디렉토리를 생성 할 수 없음"
-
-#: src/files-breadcrumbs.tsx:117
-msgid "Unable to save bookmark file"
-msgstr "즐겨찾기 파일을 저장 할 수 없음"
-
-#: src/files-breadcrumbs.tsx:139
-msgid "Remove from bookmarks"
-msgstr "즐겨찾기에서 제거"
-
-#: src/files-breadcrumbs.tsx:141
-msgid "Add to bookmarks"
-msgstr "즐겨찾기에 추가"
-
-#: src/files-breadcrumbs.tsx:154
-msgid "Bookmarks"
-msgstr "즐겨찾기"
-
-#: src/files-breadcrumbs.tsx:161
-msgid "Bookmarked"
-msgstr "즐겨찾기 됨"
-
-#: src/files-breadcrumbs.tsx:161
-msgid "Not bookmarked"
-msgstr "즐겨찾기 안 됨"
-
-#: src/files-breadcrumbs.tsx:236
-msgid "Filesystem"
-msgstr "파일시스템"
-
-#: src/files-breadcrumbs.tsx:303 src/dialogs/keyboardShortcutsHelp.tsx:87
-msgid "Edit path"
-msgstr "경로 편집"
-
-#: src/dialogs/delete.tsx:34
-msgid "Force delete $0 items"
-msgstr "$0 항목 삭제를 강제합니다"
-
-#: src/dialogs/delete.tsx:34
-msgid "Delete $0 items?"
-msgstr "$0 항목을 삭제할까요?"
-
-#: src/dialogs/delete.tsx:40
-msgid "Force delete file $0?"
-msgstr "파일 $0 삭제를 강제할까요?"
-
-#: src/dialogs/delete.tsx:40
-msgid "Delete file $0?"
-msgstr "파일 $0를 삭제할까요?"
-
-#: src/dialogs/delete.tsx:44
-msgid "Force delete link $0?"
-msgstr "링크 $0 삭제를 강제할까요?"
-
-#: src/dialogs/delete.tsx:44
-msgid "Delete link $0?"
-msgstr "링크 $0를 삭제할까요?"
-
-#: src/dialogs/delete.tsx:48
-msgid "Force delete directory $0?"
-msgstr "디렉토리 $0 삭제를 강제할까요?"
-
-#: src/dialogs/delete.tsx:48
-msgid "Delete directory $0?"
-msgstr "디렉토리 $0를 삭제할까요?"
-
-#: src/dialogs/delete.tsx:51
-msgid "Force delete $0"
-msgstr "$0를 삭제를 강제합니다"
-
-#: src/dialogs/delete.tsx:51
-msgid "Delete $0?"
-msgstr "$0 삭제?"
-
-#: src/dialogs/permissions.tsx:235
-msgid "No access"
-msgstr "접근 불가"
-
-#: src/dialogs/permissions.tsx:279
-msgid "Missing type"
-msgstr "누락 유형"
-
-#: src/dialogs/permissions.tsx:285
-msgid "Collapse"
-msgstr "붕괴"
-
-#: src/dialogs/permissions.tsx:286
-msgid "Show all files"
-msgstr "모든 파일 표시"
-
-#: src/dialogs/permissions.tsx:304
-msgid "$0 permissions"
-msgstr "$0 권한"
-
-#: src/dialogs/permissions.tsx:305
-msgid "Permissions for $0 files"
-msgstr "$0 파일을 위한 권한"
-
-#: src/dialogs/permissions.tsx:318
-msgid "Ownership"
-msgstr "소유권"
-
-#: src/dialogs/permissions.tsx:351
-msgid "Access"
-msgstr "접근"
-
-#: src/dialogs/permissions.tsx:353
-msgid "Owner access"
-msgstr "소유자 접근"
-
-#: src/dialogs/permissions.tsx:365
-msgid "Group access"
-msgstr "그룹 접근"
-
-#: src/dialogs/permissions.tsx:377
-msgid "Others access"
-msgstr "기타 접근"
-
-#: src/dialogs/permissions.tsx:390
-msgid "Security context"
-msgstr "보안 문맥"
-
-#: src/dialogs/permissions.tsx:403
-msgid "Set executable as program"
-msgstr "실행 할 수 있는 프로그램 설정"
-
-#: src/dialogs/permissions.tsx:415
-msgid "Change"
-msgstr "변경"
-
-#: src/dialogs/permissions.tsx:422
-msgid "Change permissions for enclosed files"
-msgstr "첨부된 파일을 위한 권한 변경"
 
 #: src/dialogs/symlink.tsx:53
 msgid "link to $0"
@@ -599,6 +195,173 @@ msgstr "절대적인"
 msgid "Relative"
 msgstr "상대적인"
 
+#: src/dialogs/symlink.tsx:228 src/menu.tsx:198
+msgid "Create link"
+msgstr "연결 생성"
+
+#: src/dialogs/copyPasteOwnership.tsx:56 src/menu.tsx:51
+msgid "Pasting failed"
+msgstr "붙여넣기 실패함"
+
+#: src/dialogs/copyPasteOwnership.tsx:110
+msgid "(original owner)"
+msgstr "(원소유자)"
+
+#: src/dialogs/copyPasteOwnership.tsx:119
+msgid "keep original owners"
+msgstr "원소유자 유지"
+
+#: src/dialogs/copyPasteOwnership.tsx:168 src/menu.tsx:100
+msgid "Paste"
+msgstr "붙여넣기"
+
+#: src/dialogs/copyPasteOwnership.tsx:182
+msgid "Paste as owner"
+msgstr "소유자로 붙여넣기"
+
+#: src/dialogs/copyPasteOwnership.tsx:187
+msgid ""
+"Files being pasted have a different owner. By default, ownership will be "
+"changed to match the destination directory."
+msgstr ""
+"붙여 넣기 중인 파일에 다른 소유자가 있습니다. 기본 값으로, 소유권은 대상 디렉"
+"토리와 일치하도록 변경됩니다."
+
+#: src/dialogs/copyPasteOwnership.tsx:190
+msgid "New owner"
+msgstr "새로운 소유자"
+
+#: src/dialogs/permissions.tsx:225 src/common.ts:55
+msgid "Read and write"
+msgstr "읽기 및 쓰기"
+
+#: src/dialogs/permissions.tsx:230 src/dialogs/editor.tsx:189 src/common.ts:53
+msgid "Read-only"
+msgstr "읽기-전용"
+
+#: src/dialogs/permissions.tsx:235
+msgid "No access"
+msgstr "접근 불가"
+
+#: src/dialogs/permissions.tsx:245 src/common.ts:51
+msgid "Write-only"
+msgstr "쓰기-전용"
+
+#: src/dialogs/permissions.tsx:279
+msgid "Missing type"
+msgstr "누락 유형"
+
+#: src/dialogs/permissions.tsx:285
+msgid "Collapse"
+msgstr "붕괴"
+
+#: src/dialogs/permissions.tsx:286
+msgid "Show all files"
+msgstr "모든 파일 표시"
+
+#: src/dialogs/permissions.tsx:304
+msgid "$0 permissions"
+msgstr "$0 권한"
+
+#: src/dialogs/permissions.tsx:305
+msgid "Permissions for $0 files"
+msgstr "$0 파일을 위한 권한"
+
+#: src/dialogs/permissions.tsx:318
+msgid "Ownership"
+msgstr "소유권"
+
+#: src/dialogs/permissions.tsx:319 src/dialogs/create-file.tsx:185
+#: src/header.tsx:86 src/files-card-body.tsx:588 src/files-card-body.tsx:635
+#: src/files-card-body.tsx:711 src/files-footer-detail.tsx:80
+msgid "Owner"
+msgstr "소유자"
+
+#: src/dialogs/permissions.tsx:334 src/files-card-body.tsx:635
+#: src/files-footer-detail.tsx:80 src/files-footer-detail.tsx:152
+msgid "Group"
+msgstr "그룹"
+
+#: src/dialogs/permissions.tsx:351
+msgid "Access"
+msgstr "접근"
+
+#: src/dialogs/permissions.tsx:353
+msgid "Owner access"
+msgstr "소유자 접근"
+
+#: src/dialogs/permissions.tsx:365
+msgid "Group access"
+msgstr "그룹 접근"
+
+#: src/dialogs/permissions.tsx:377
+msgid "Others access"
+msgstr "기타 접근"
+
+#: src/dialogs/permissions.tsx:390
+msgid "Security context"
+msgstr "보안 문맥"
+
+#: src/dialogs/permissions.tsx:403
+msgid "Set executable as program"
+msgstr "실행 할 수 있는 프로그램 설정"
+
+#: src/dialogs/permissions.tsx:415
+msgid "Change"
+msgstr "변경"
+
+#: src/dialogs/permissions.tsx:422
+msgid "Change permissions for enclosed files"
+msgstr "첨부된 파일을 위한 권한 변경"
+
+#: src/dialogs/delete.tsx:34
+msgid "Force delete $0 items"
+msgstr "$0 항목 삭제를 강제합니다"
+
+#: src/dialogs/delete.tsx:34
+msgid "Delete $0 items?"
+msgstr "$0 항목을 삭제할까요?"
+
+#: src/dialogs/delete.tsx:40
+msgid "Force delete file $0?"
+msgstr "파일 $0 삭제를 강제할까요?"
+
+#: src/dialogs/delete.tsx:40
+msgid "Delete file $0?"
+msgstr "파일 $0를 삭제할까요?"
+
+#: src/dialogs/delete.tsx:44
+msgid "Force delete link $0?"
+msgstr "링크 $0 삭제를 강제할까요?"
+
+#: src/dialogs/delete.tsx:44
+msgid "Delete link $0?"
+msgstr "링크 $0를 삭제할까요?"
+
+#: src/dialogs/delete.tsx:48
+msgid "Force delete directory $0?"
+msgstr "디렉토리 $0 삭제를 강제할까요?"
+
+#: src/dialogs/delete.tsx:48
+msgid "Delete directory $0?"
+msgstr "디렉토리 $0를 삭제할까요?"
+
+#: src/dialogs/delete.tsx:51
+msgid "Force delete $0"
+msgstr "$0를 삭제를 강제합니다"
+
+#: src/dialogs/delete.tsx:51
+msgid "Delete $0?"
+msgstr "$0 삭제?"
+
+#: src/dialogs/delete.tsx:95 src/menu.tsx:169 src/menu.tsx:211
+msgid "Delete"
+msgstr "삭제"
+
+#: src/dialogs/rename.tsx:78 src/menu.tsx:163
+msgid "Rename"
+msgstr "이름변경"
+
 #: src/dialogs/rename.tsx:85 src/dialogs/editor.tsx:250
 #: src/dialogs/editor.tsx:307
 msgid "Overwrite"
@@ -616,53 +379,25 @@ msgstr "새로운 이름"
 msgid "Rename $0?"
 msgstr "$0 이름변경?"
 
-#: src/dialogs/mkdir.tsx:31
-msgid "Directory name cannot be empty"
-msgstr "디렉토리 이름은 비워 둘 수 없습니다"
+#: src/dialogs/create-file.tsx:152 src/menu.tsx:112
+msgid "Create file"
+msgstr "파일 생성"
 
-#: src/dialogs/mkdir.tsx:33
-msgid "Directory name too long"
-msgstr "디렉토리 이름이 너무 길어요"
+#: src/dialogs/create-file.tsx:164
+msgid "File name"
+msgstr "파일 이름"
 
-#: src/dialogs/mkdir.tsx:35
-msgid "Directory name cannot include a /"
-msgstr "디렉토리 이름은 /를 포함 할 수 없습니다"
-
-#: src/dialogs/mkdir.tsx:97
-msgid "Directory name"
-msgstr "디렉토리 이름"
-
-#: src/dialogs/mkdir.tsx:111
-msgid "Directory owner"
-msgstr "디렉토리 소유자"
-
-#: src/dialogs/mkdir.tsx:136 src/dialogs/create-file.tsx:208
+#: src/dialogs/create-file.tsx:208 src/dialogs/mkdir.tsx:136
 msgid "Create"
 msgstr "생성"
 
-#: src/dialogs/copyPasteOwnership.tsx:110
-msgid "(original owner)"
-msgstr "(원소유자)"
+#: src/dialogs/create-file.tsx:228
+msgid "Cannot create file in current directory"
+msgstr "현재 디렉토리에서 파일을 생성 할 수 없습니다"
 
-#: src/dialogs/copyPasteOwnership.tsx:119
-msgid "keep original owners"
-msgstr "원소유자 유지"
-
-#: src/dialogs/copyPasteOwnership.tsx:182
-msgid "Paste as owner"
-msgstr "소유자로 붙여넣기"
-
-#: src/dialogs/copyPasteOwnership.tsx:187
-msgid ""
-"Files being pasted have a different owner. By default, ownership will be "
-"changed to match the destination directory."
-msgstr ""
-"붙여 넣기 중인 파일에 다른 소유자가 있습니다. 기본 값으로, 소유권은 대상 디렉"
-"토리와 일치하도록 변경됩니다."
-
-#: src/dialogs/copyPasteOwnership.tsx:190
-msgid "New owner"
-msgstr "새로운 소유자"
+#: src/dialogs/create-file.tsx:230
+msgid "Permission denied"
+msgstr "권한이 거부되었습니다"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:33 src/dialogs/editor.tsx:270
 msgid "Close"
@@ -684,6 +419,10 @@ msgstr "앞으로 가기"
 #: src/dialogs/keyboardShortcutsHelp.tsx:79
 msgid "Activate selected item, enter directory"
 msgstr "선택된 항목을 활성화 하고, 디렉토리를 입력합니다"
+
+#: src/dialogs/keyboardShortcutsHelp.tsx:87 src/files-breadcrumbs.tsx:303
+msgid "Edit path"
+msgstr "경로 편집"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:95
 msgid "Rename selected file or directory"
@@ -728,6 +467,30 @@ msgstr "편집하기"
 #: src/dialogs/keyboardShortcutsHelp.tsx:172
 msgid "Editor"
 msgstr "편집기"
+
+#: src/dialogs/mkdir.tsx:31
+msgid "Directory name cannot be empty"
+msgstr "디렉토리 이름은 비워 둘 수 없습니다"
+
+#: src/dialogs/mkdir.tsx:33
+msgid "Directory name too long"
+msgstr "디렉토리 이름이 너무 길어요"
+
+#: src/dialogs/mkdir.tsx:35
+msgid "Directory name cannot include a /"
+msgstr "디렉토리 이름은 /를 포함 할 수 없습니다"
+
+#: src/dialogs/mkdir.tsx:81 src/menu.tsx:107
+msgid "Create directory"
+msgstr "디렉토리 생성"
+
+#: src/dialogs/mkdir.tsx:97
+msgid "Directory name"
+msgstr "디렉토리 이름"
+
+#: src/dialogs/mkdir.tsx:111
+msgid "Directory owner"
+msgstr "디렉토리 소유자"
 
 #: src/dialogs/editor.tsx:48 src/dialogs/editor.tsx:221
 msgid "The file has been removed on disk"
@@ -782,17 +545,254 @@ msgstr "$0 는 변경이 저장되지 않았고 이는 만약 삭제되었다면
 msgid "Discard"
 msgstr "버림"
 
-#: src/dialogs/create-file.tsx:164
-msgid "File name"
-msgstr "파일 이름"
+#: src/header.tsx:53 src/files-card-body.tsx:578
+msgid "Name"
+msgstr "이름"
 
-#: src/dialogs/create-file.tsx:228
-msgid "Cannot create file in current directory"
-msgstr "현재 디렉토리에서 파일을 생성 할 수 없습니다"
+#: src/header.tsx:56
+msgid "A-Z"
+msgstr "A-Z"
 
-#: src/dialogs/create-file.tsx:230
-msgid "Permission denied"
-msgstr "권한이 거부되었습니다"
+#: src/header.tsx:60
+msgid "Z-A"
+msgstr "Z-A"
+
+#: src/header.tsx:64 src/files-card-body.tsx:579 src/files-card-body.tsx:696
+msgid "Size"
+msgstr "크기"
+
+#: src/header.tsx:67
+msgid "Largest size"
+msgstr "최대 크기"
+
+#: src/header.tsx:71
+msgid "Smallest size"
+msgstr "최소 크기"
+
+#: src/header.tsx:75 src/files-card-body.tsx:583 src/files-card-body.tsx:703
+msgid "Modified"
+msgstr "수정됨"
+
+#: src/header.tsx:78
+msgid "First modified"
+msgstr "처음 수정됨"
+
+#: src/header.tsx:82
+msgid "Last modified"
+msgstr "마지막으로 수정됨"
+
+#: src/header.tsx:89
+msgid "Owner ascending"
+msgstr "소유자 오름차순"
+
+#: src/header.tsx:93
+msgid "Owner descending"
+msgstr "소유자 내림차순"
+
+#: src/header.tsx:97 src/files-card-body.tsx:593 src/files-card-body.tsx:718
+msgid "Permissions"
+msgstr "권한"
+
+#: src/header.tsx:100
+msgid "Most permissive"
+msgstr "관대한 허용"
+
+#: src/header.tsx:104
+msgid "Least permissive"
+msgstr "최소 허용"
+
+#: src/header.tsx:152
+msgid "Show keyboard shortcuts"
+msgstr "키보드 단축키 표시"
+
+#: src/header.tsx:177
+msgid "Filter directory"
+msgstr "필터 디렉토리"
+
+#: src/header.tsx:240
+msgid "Display as a list"
+msgstr "목록으로 표시"
+
+#: src/header.tsx:241
+msgid "Display as a grid"
+msgstr "그리드로 표시"
+
+#: src/header.tsx:258
+msgid "Sort"
+msgstr "정렬"
+
+#: src/header.tsx:271
+msgid "Hide hidden items"
+msgstr "숨겨진 항목 감추기"
+
+#: src/header.tsx:271 src/files-card-body.tsx:566
+msgid "Show hidden items"
+msgstr "숨겨진 항목 표시"
+
+#: src/menu.tsx:53
+msgid "\"$0\" exists, not overwriting with paste."
+msgstr "\"$0\" 존재하며, 붙여서 덮어쓰지 않습니다."
+
+#: src/menu.tsx:118 src/menu.tsx:158 src/menu.tsx:225
+msgid "Edit permissions"
+msgstr "권한을 편집합니다"
+
+#: src/menu.tsx:127 src/menu.tsx:188
+msgid "Open in terminal"
+msgstr "터미널에서 열기"
+
+#: src/menu.tsx:144
+msgid "Open text file"
+msgstr "텍스트 파일 열기"
+
+#: src/menu.tsx:152 src/menu.tsx:206
+msgid "Copy"
+msgstr "복사"
+
+#: src/menu.tsx:179
+msgid "Download"
+msgstr "내려받기"
+
+#: src/common.ts:49
+msgid "None"
+msgstr "없음"
+
+#: src/common.ts:50
+msgid "Execute-only"
+msgstr "실행-전용"
+
+#: src/common.ts:52
+msgid "Write and execute"
+msgstr "쓰기 및 실행"
+
+#: src/common.ts:54
+msgid "Read and execute"
+msgstr "읽기 및 실행"
+
+#: src/common.ts:56
+msgid "Read, write, and execute"
+msgstr "읽기, 쓰기 및 실행"
+
+#: src/common.ts:60
+msgid "Block device"
+msgstr "블록 장치"
+
+#: src/common.ts:61
+msgid "Character device"
+msgstr "문자 장치"
+
+#: src/common.ts:62
+msgid "Directory"
+msgstr "디렉토리"
+
+#: src/common.ts:63
+msgid "Named pipe"
+msgstr "이름이 지정된 파이프"
+
+#: src/common.ts:64
+msgid "Symbolic link"
+msgstr "심볼릭 링크"
+
+#: src/common.ts:65
+msgid "Regular file"
+msgstr "일반 파일"
+
+#: src/common.ts:66
+msgid "Socket"
+msgstr "소켓"
+
+#: src/common.ts:106
+msgid "Name too long"
+msgstr "이름이 너무 길어요"
+
+#: src/common.ts:108
+msgid "Name cannot include a /"
+msgstr "이름은 /를 포함 할 수 없습니다"
+
+#: src/common.ts:110
+msgid "Filename is the same as original name"
+msgstr "파일이름이 원래의 이름과 동일합니다"
+
+#: src/files-breadcrumbs.tsx:46
+msgid "Home"
+msgstr "홈"
+
+#: src/files-breadcrumbs.tsx:94
+msgid "Unable to create bookmark directory"
+msgstr "즐겨찾기 디렉토리를 생성 할 수 없음"
+
+#: src/files-breadcrumbs.tsx:117
+msgid "Unable to save bookmark file"
+msgstr "즐겨찾기 파일을 저장 할 수 없음"
+
+#: src/files-breadcrumbs.tsx:139
+msgid "Remove from bookmarks"
+msgstr "즐겨찾기에서 제거"
+
+#: src/files-breadcrumbs.tsx:141
+msgid "Add to bookmarks"
+msgstr "즐겨찾기에 추가"
+
+#: src/files-breadcrumbs.tsx:154
+msgid "Bookmarks"
+msgstr "즐겨찾기"
+
+#: src/files-breadcrumbs.tsx:161
+msgid "Bookmarked"
+msgstr "즐겨찾기 됨"
+
+#: src/files-breadcrumbs.tsx:161
+msgid "Not bookmarked"
+msgstr "즐겨찾기 안 됨"
+
+#: src/files-breadcrumbs.tsx:236
+msgid "Filesystem"
+msgstr "파일시스템"
+
+#: src/files-card-body.tsx:550
+msgid "No matching results"
+msgstr "일치하는 결과를 찾을 수 없습니다"
+
+#: src/files-card-body.tsx:551
+msgid "Clear filter"
+msgstr "필터 지우기"
+
+#: src/files-card-body.tsx:558
+msgid "Directory is empty"
+msgstr "디렉토리가 비어 있습니다"
+
+#: src/files-card-body.tsx:563
+msgid "$0 item is hidden"
+msgid_plural "$0 items are hidden"
+msgstr[0] "$0 항목이 숨겨졌습니다"
+
+#: src/files-card-body.tsx:622
+msgid "Folder"
+msgstr "폴더"
+
+#: src/files-card-body.tsx:624
+msgid "File"
+msgstr "파일"
+
+#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
+msgid "Others"
+msgstr "기타"
+
+#: src/files-footer-detail.tsx:36
+msgid "$0 files selected"
+msgstr "$0 파일을 선택함"
+
+#: src/files-footer-detail.tsx:64
+msgid "Directory contains $0 directories, $1 files"
+msgstr "디렉토리는 $0 디렉토리, $1 파일을 포함합니다"
+
+#: src/files-footer-detail.tsx:65
+msgid "Directory contains $0 directories, $1 files, $2 hidden"
+msgstr "디렉토리는 $0 디렉토리, $1 파일, $2 숨김 파일을 포함합니다"
+
+#: src/files-footer-detail.tsx:144
+msgid "User"
+msgstr "사용자"
 
 #: src/manifest.json:0
 msgid "File browser"
